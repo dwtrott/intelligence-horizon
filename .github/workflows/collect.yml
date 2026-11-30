@@ -29,7 +29,7 @@ jobs:
           python-version: '3.11'
       - run: pip install numpy==1.26.4 pandas==2.2.3 scipy==1.13.1
       - run: python scripts/collect_pythia.py upstream pythia_metrics.csv
-      - run: python scripts/backtest.py pythia_metrics.csv --shots 0
+      - run: python scripts/backtest.py pythia_metrics.csv --shots 0 --loss lambada
       - uses: actions/upload-artifact@v4
         if: always()
         with:
