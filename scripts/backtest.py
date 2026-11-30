@@ -15,7 +15,7 @@ from scipy.special import expit
 HORIZON = 10000
 CUTOFF = 70000
 TARGET = ("arc_challenge", "acc_norm")
-LOSS = ("wikitext", "bits_per_byte")
+LOSSES = {"wikitext": ("wikitext", "bits_per_byte"), "lambada": ("lambada_openai", "ppl")}
 PRECURSORS = [("arc_easy", "acc_norm"), ("piqa", "acc_norm"), ("sciq", "acc_norm")]
 FEATURES = {
     "A": ["loss"],
@@ -30,8 +30,9 @@ def size(model):
         raise ValueError(f"Unknown model size: {model}")
     return float(match[1]) * (1e6 if match[2] == "m" else 1e9)
 
-def assemble(raw, shots):
-    selected = raw[raw.shots == shots]
+def assemble(raw, shots, loss_kind="wikitext"):
+    LOSS = LOSSES[loss_kind]
+    selected = raw[(raw.shots == shots) & raw.model.str.fullmatch(r"pythia-(?:70m|160m|410m|1b|1\.4b|2\.8b|6\.9b|12b)(?:-deduped)?", case=False)]
     if selected.source_sha.nunique() != 1:
         raise ValueError("Expected one source revision")
     wide = selected.pivot(index=["model", "step"], columns=["task", "metric"], values="value")
@@ -56,6 +57,8 @@ def assemble(raw, shots):
             raise ValueError(f"Invalid accuracy: {c}")
     if not len(data) or (data.loss <= 0).any():
         raise ValueError("Empty panel or invalid bits per byte")
+    if loss_kind == "lambada":
+        data["loss"] = np.log(data.loss)  # Final-word prediction proxy, not general LM cross-entropy.
     return data
 
 def fit(train, test, names):
@@ -129,12 +132,13 @@ def main():
     p.add_argument("csv")
     p.add_argument("--shots",type=int,choices=[0,5],default=0)
     p.add_argument("--output",default="backtest")
+    p.add_argument("--loss",choices=list(LOSSES),default="wikitext")
     args=p.parse_args()
     raw=pd.read_csv(args.csv)
-    data=assemble(raw,args.shots)
+    data=assemble(raw,args.shots,args.loss)
     result,out=evaluate(data)
-    result.update({"source_sha":str(raw.source_sha.iloc[0]),"shots":args.shots,"eligible_rows":len(data),
-                   "warning":"Exploratory proxy tasks; size bootstrap conditional on overlapping fits and shared data, not independent-family inference."})
+    result.update({"source_sha":str(raw.source_sha.iloc[0]),"shots":args.shots,"loss_kind":args.loss,"eligible_rows":len(data),
+                   "warning":"Exploratory proxy tasks; LAMBADA if selected is task-specific loss, not general pretraining loss; size bootstrap conditional on overlapping fits and shared data, not independent-family inference."})
     Path(args.output+".json").write_text(json.dumps(result,indent=2,allow_nan=False)+"\n")
     out.to_csv(args.output+"_predictions.csv",index=False)
     print(json.dumps({k:v for k,v in result.items() if k!="calibration"},indent=2))
