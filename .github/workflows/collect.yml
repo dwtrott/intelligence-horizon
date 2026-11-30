@@ -3,15 +3,40 @@ on:
   push:
     paths:
       - 'scripts/**'
+      - 'data/**'
+      - 'results/**'
       - '.github/workflows/collect.yml'
   pull_request:
     paths:
       - 'scripts/**'
+      - 'data/**'
+      - 'results/**'
       - '.github/workflows/collect.yml'
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
+  archived-pilot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/verify_archived_panel.mjs archived_pilot.json
+      - run: |
+          python - <<'PY'
+          import json, math
+          observed=json.load(open("archived_pilot.json"))
+          expected=json.load(open("results/archived_pilot.json"))
+          assert observed["source_sha"]==expected["source_sha"]
+          for key in ("source_rows","eligible_rows","test_rows","size_groups"):
+              assert observed[key]==expected[key]
+          for key,value in expected["scores"].items():
+              assert math.isclose(observed["scores"][key],value,rel_tol=0,abs_tol=1e-9),key
+          print("Archived empirical pilot reproduced.")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: archived-pilot
+          path: archived_pilot.json
   backtest:
     runs-on: ubuntu-latest
     timeout-minutes: 25
