@@ -17,7 +17,7 @@ def extract(raw):
     rows = {}
     active = False
     for line in raw.splitlines():
-        cells = [c.strip().replace("**", "") for c in line.strip().strip("|").split("|")]
+        cells = [re.sub(r"</?u>", "", c.strip().replace("**", "")).strip() for c in line.strip().strip("|").split("|")]
         if cells[1:6] == STAGES:
             active = True
             continue
