@@ -1,0 +1,56 @@
+{
+  "verification": {
+    "run_id": 46554426630,
+    "job_id": 142325783719,
+    "head_sha": "547d0cfd2768a8712f2e8ba9abd15687fc6ba091",
+    "artifact_id": 15441804557,
+    "artifact_sha256": "4ed5eb7202d883a692d09337c4cdcde5d6e905135faa2cbabe713f62f9c9bc63",
+    "source": "successful job stdout (full coverage and checkpoint spacing in artifact)"
+  },
+  "horizon_tokens_per_parameter": 10,
+  "thresholds": {
+    "0.4": {
+      "class_trajectory_counts": {
+        "train": {
+          "0": 72,
+          "1": 0
+        },
+        "test": {
+          "0": 36,
+          "1": 0
+        }
+      },
+      "origin_counts": {
+        "train": {
+          "0": 474
+        },
+        "test": {
+          "0": 267
+        }
+      },
+      "status": "insufficient_distinct_class_trajectories"
+    },
+    "0.5": {
+      "class_trajectory_counts": {
+        "train": {
+          "0": 72,
+          "1": 0
+        },
+        "test": {
+          "0": 36,
+          "1": 0
+        }
+      },
+      "origin_counts": {
+        "train": {
+          "0": 474
+        },
+        "test": {
+          "0": 267
+        }
+      },
+      "status": "insufficient_distinct_class_trajectories"
+    }
+  },
+  "interpretation": "No positive confirmation within frozen training or test risk sets at either threshold. Event discrimination and incremental derivative signal are unidentifiable; no model fit or log loss claimed."
+}
