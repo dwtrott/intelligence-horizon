@@ -1,0 +1,45 @@
+{
+  "artifact_sha256": "9484af034058afdb4048cf8330626d3267f517fc78034f782783c33e7b775887",
+  "full": {
+    "conditional_expected_count_energy": 3103.0393700787404,
+    "conditional_global_p": 1.6030123256844947e-10,
+    "conditional_observed_count_energy": 6222,
+    "convolution_mass": 0.9999999999999993,
+    "corrected_change_dispersion": 0.002816621230724597,
+    "corrected_energy": 0.0028217219504989496,
+    "corrected_squared_drift": 5.1007197743527554e-06,
+    "cross_checkpoint_rho_sensitivity": {
+      "-0.5": 0.001491867349054565,
+      "-1": 0.00016201274761018037,
+      "0": 0.0028217219504989496,
+      "0.5": 0.0041515765519433345,
+      "1": 0.005481431153387719
+    },
+    "dispersion_share": 0.9981923379185356,
+    "items": 272,
+    "mean_delta": 0.00390625,
+    "rho_to_zero_energy_plugin": -1.0609137071955892
+  },
+  "removed_id": "14703027a7d36fe9527e7960070809a2620156c2ba3144723a965070e981253b",
+  "warning": "Conditional global test assumes independent Bernoulli responses and independent items, unverified. Removing the largest observed change is post hoc, not a valid nominal test. Correlation sensitivity is a plug-in scenario, not an identified covariance or confidence interval. Training-side only.",
+  "without_largest_change_exploratory": {
+    "conditional_expected_count_energy": 3073.3385826771655,
+    "conditional_global_p": 2.1943029685655044e-07,
+    "conditional_observed_count_energy": 5438,
+    "convolution_mass": 0.9999999999999993,
+    "corrected_change_dispersion": 0.0021520374424100395,
+    "corrected_energy": 0.0021472019965735373,
+    "corrected_squared_drift": -4.835445836502382e-06,
+    "cross_checkpoint_rho_sensitivity": {
+      "-0.5": 0.0008224959577611787,
+      "-1": -0.00050221008105118,
+      "0": 0.0021472019965735373,
+      "0.5": 0.0034719080353858957,
+      "1": 0.004796614074198255
+    },
+    "dispersion_share": 1.002251975288873,
+    "items": 271,
+    "mean_delta": 0.0023062730627306273,
+    "rho_to_zero_energy_plugin": -0.8104447076041763
+  }
+}
