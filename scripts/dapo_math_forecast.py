@@ -34,6 +34,9 @@ def fetch(run,metrics,budget):
 def acquire(run):
     a=fetch(run,RUNS[run],2000); b=fetch(run,RUNS[run],4000)
     assert a==b,(run,'budget disagreement')
+    expected={'vai3lh0e':range(165,386,5),'0qjd0wap':range(0,486,5),'ow47vvon':range(0,201,10),'2tm54kh5':range(0,301,10)}[run]
+    assert all(sorted(a[k])==list(expected) for k in ('x','y')),(run,'coverage drift')
+    if run=='vai3lh0e': assert all(sorted(a[k])==list(expected) for k in ('ny','nx'))
     return run,a
 def logit(y):
     p=np.clip(y,EPS,1-EPS);return np.log(p/(1-p))
@@ -81,7 +84,7 @@ def features(r,kind):
     return a+r['dx'][1:]
 def losses(y,p):return -y*np.log(p)-(1-y)*np.log1p(-p)
 def metric(y,p):
-    return dict(log_loss=float(np.mean(losses(y,p))),squared_error=float(np.mean((y-p)**2)),bias=float(np.mean(p-y)),calibration=[dict(lo=i/5,hi=(i+1)/5,n=int(mask.sum()),forecast=float(p[mask].mean()) if mask.any() else None,observed=float(y[mask].mean()) if mask.any() else None) for i in range(5) for mask in [(p>=i/5)&(p<(i+1)/5 if i<4 else p<=1)]])
+    return dict(log_loss=float(np.mean(losses(y,p))),squared_error=float(np.mean((y-p)**2)),bias=float(np.mean(p-y)),calibration=[dict(lo=i/5,hi=(i+1)/5,n=int(mask.sum()),forecast=float(p[mask].mean()) if mask.any() else None,observed=float(y[mask].mean()) if mask.any() else None) for i in range(5) for mask in [(p>=i/5)&(p<(i+1)/5 if i<4 else (p>=i/5)&(p<=1))]])
 def block_summary(rows,d,h):
     t=np.array([r['t'] for r in rows]);blocks=[];i=0
     while i<len(t):
