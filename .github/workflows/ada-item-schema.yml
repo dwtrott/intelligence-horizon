@@ -1,0 +1,23 @@
+name: Bounded Ada item schema probe
+on:
+  pull_request:
+    paths:
+      - 'scripts/ada_item_schema_probe.py'
+      - '.github/workflows/ada-item-schema.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  schema:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read bounded training prefix
+        run: python scripts/ada_item_schema_probe.py ada_item_schema.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ada-item-schema
+          path: ada_item_schema.json
+          if-no-files-found: error
+          retention-days: 30
