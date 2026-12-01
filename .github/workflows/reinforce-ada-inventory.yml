@@ -51,10 +51,11 @@ jobs:
                       raise ValueError("Unexpected experiment")
                   keys[(exp, ds, step)] += 1
                   samples[(exp, ds)].add(row["num_samples"])
-                  dirs[(exp, ds, step)].add(row["checkpoint_dir"])
+                  dirs[(exp, ds, step)].add(row.get("checkpoint_dir", ""))
               info["dataset_ids"] = sorted({k[1] for k in keys})
               info["duplicate_coordinates"] = sum(n > 1 for n in keys.values())
               info["groups"] = [{"run": e, "dataset": d, "steps": sorted(s for ee, dd, s in keys if (ee, dd)==(e,d)), "num_samples_values": sorted(samples[e,d])} for e,d in sorted(samples)]
+              info["missing_checkpoint_dir"] = sum("" in v for v in dirs.values())
               info["multiple_checkpoint_dirs"] = sum(len(v)>1 for v in dirs.values())
               coords[task] = keys
           primary = ["olympiadbench", "math500", "minerva_math"]
