@@ -1,0 +1,29 @@
+{
+  "artifact_sha256": "9484af034058afdb4048cf8330626d3267f517fc78034f782783c33e7b775887",
+  "exact_expectation_self_check": "passed",
+  "full": {
+    "energy": 0.0028217219504989496,
+    "items": 272,
+    "largest_item_variance_share": 0.17377157315068262,
+    "negative_item_variance_estimates": 52,
+    "normal_approx_95": [
+      0.001665056293898073,
+      0.003978387607099826
+    ],
+    "sampling_se": 0.0005901463831603741,
+    "unbiased_variance_estimate": 3.482727535572711e-07
+  },
+  "warning": "Fixed panel only: assumes independent Bernoulli samples within and across checkpoints and independent items. Normal interval approximate, not a population interval; removing largest observed change is post hoc. No held-out forecast.",
+  "without_largest_change_posthoc": {
+    "energy": 0.0021472019965735373,
+    "items": 271,
+    "largest_item_variance_share": 0.1294505174973408,
+    "negative_item_variance_estimates": 52,
+    "normal_approx_95": [
+      0.0010919467489762169,
+      0.0032024572441708577
+    ],
+    "sampling_se": 0.0005384054278145253,
+    "unbiased_variance_estimate": 2.8988040470014196e-07
+  }
+}
