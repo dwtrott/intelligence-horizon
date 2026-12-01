@@ -18,6 +18,7 @@ jobs:
           python - <<'PY'
           import csv, hashlib, io, json, pathlib, statistics, urllib.request
           from collections import defaultdict, Counter
+          csv.field_size_limit(12_000_000)
           rev = "a9324366cf9e24e53b8274ba9db92010395812ed"
           root = "https://huggingface.co/datasets/hendrydong/reinforce-ada-eval-public/resolve/" + rev + "/"
           train = ["grpo_n8", "grpo_n16", "reinforce_ada_n8"]
