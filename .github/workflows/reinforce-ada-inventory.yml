@@ -1,0 +1,107 @@
+name: Reinforce-Ada blinded coordinate inventory
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/reinforce-ada-inventory.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download pinned tables and freeze coordinates without reading scores
+        shell: bash
+        run: |
+          python - <<'PY'
+          import csv, hashlib, io, json, pathlib, statistics, urllib.request
+          from collections import defaultdict, Counter
+          rev = "a9324366cf9e24e53b8274ba9db92010395812ed"
+          root = "https://huggingface.co/datasets/hendrydong/reinforce-ada-eval-public/resolve/" + rev + "/"
+          train = ["grpo_n8", "grpo_n16", "reinforce_ada_n8"]
+          test = ["grpo_n32", "reinforce_ada_n8_normstdtrue"]
+          out = pathlib.Path("ada-inventory")
+          out.mkdir(exist_ok=True)
+          result = {"revision": rev, "files": {}, "train_runs": train, "test_runs": test}
+          coords = {}
+          for task in ["math500", "olympiadbench", "aime_hmmt_brumo_cmimc_amc23", "minerva_math", "wandb_history"]:
+              suffix = "_passk" if task != "wandb_history" else ""
+              name = f"reinforce_ada_{task}{suffix}_all5_20260312.csv"
+              with urllib.request.urlopen(root + name, timeout=40) as resp:
+                  raw = resp.read(12_000_001)
+              if len(raw) > 12_000_000:
+                  raise ValueError("Unexpected file size")
+              (out / name).write_bytes(raw)
+              reader = csv.DictReader(io.StringIO(raw.decode("utf-8-sig")))
+              info = {"sha256": hashlib.sha256(raw).hexdigest(), "headers": reader.fieldnames, "bytes": len(raw)}
+              result["files"][task] = info
+              if task == "wandb_history":
+                  info["rows"] = sum(1 for _ in reader)
+                  continue
+              keys = Counter()
+              samples = defaultdict(set)
+              dirs = defaultdict(set)
+              for row in reader:
+                  if int(row["k"]) != 1:
+                      continue
+                  exp, ds, step = row["experiment"], row["dataset"], int(row["step"])
+                  if exp not in train + test:
+                      raise ValueError("Unexpected experiment")
+                  keys[(exp, ds, step)] += 1
+                  samples[(exp, ds)].add(row["num_samples"])
+                  dirs[(exp, ds, step)].add(row["checkpoint_dir"])
+              info["dataset_ids"] = sorted({k[1] for k in keys})
+              info["duplicate_coordinates"] = sum(n > 1 for n in keys.values())
+              info["groups"] = [{"run": e, "dataset": d, "steps": sorted(s for ee, dd, s in keys if (ee, dd)==(e,d)), "num_samples_values": sorted(samples[e,d])} for e,d in sorted(samples)]
+              info["multiple_checkpoint_dirs"] = sum(len(v)>1 for v in dirs.values())
+              coords[task] = keys
+          primary = ["olympiadbench", "math500", "minerva_math"]
+          result["manifest"] = None
+          if any(len(result["files"][t]["dataset_ids"]) != 1 or result["files"][t]["duplicate_coordinates"] for t in primary):
+              result["blocker"] = "Resolve task identifiers or duplicates before freezing"
+          else:
+              joint = {e: sorted(set.intersection(*[{s for ee,d,s in coords[t] if ee==e} for t in primary])) for e in train+test}
+              result["joint_steps"] = joint
+              spacings = [b-a for e in train for a,b in zip(joint[e],joint[e][1:])]
+              distinct = sorted({s for e in train for s in joint[e]})
+              if not spacings or not distinct:
+                  result["blocker"] = "Insufficient training coordinates"
+              else:
+                  cutoff = int(statistics.median(distinct))
+                  h = 2*statistics.median(spacings)
+                  if h <= 0 or h != int(h):
+                      result["blocker"] = "Invalid horizon"
+                  else:
+                      h = int(h)
+                      manifest = []
+                      for e, steps in joint.items():
+                          for s in steps:
+                              d = s+h
+                              past = [p for p in steps if s-2*h <= p <= s]
+                              if d not in steps or len(past)<5 or steps[0]>s-2*h:
+                                  continue
+                              if e in train and d<=cutoff:
+                                  split = "train"
+                              elif e in test and s>cutoff:
+                                  split = "test"
+                              else:
+                                  continue
+                              manifest.append({"run":e,"origin":s,"destination":d,"past":past,"split":split})
+                      result.update(cutoff=cutoff, horizon=h, manifest=manifest, counts=dict(Counter(m["split"] for m in manifest)))
+          (out / "coordinates.json").write_text(json.dumps(result, indent=2, sort_keys=True)+"\n")
+          print(json.dumps({k:v for k,v in result.items() if k not in ("files","manifest","joint_steps")},sort_keys=True))
+          for t,info in result["files"].items():
+              print(t,info["sha256"],info.get("dataset_ids"),info.get("duplicate_coordinates"),info["headers"])
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reinforce-ada-blinded-inventory
+          path: ada-inventory/coordinates.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reinforce-ada-pinned-raw-tables
+          path: ada-inventory/*.csv
