@@ -1,0 +1,88 @@
+{
+  "source": "https://huggingface.co/IFM/K2-V2-Instruct/blob/6ef3e31ccda25fa16bf0f5e4d8cb8273edde7d18/README.md",
+  "stages": [
+    "base",
+    "mid-1",
+    "mid-2",
+    "mid-3",
+    "mid-4"
+  ],
+  "percent_scores": {
+    "MATH": [
+      27.8,
+      38.2,
+      41.1,
+      94.7,
+      91.4
+    ],
+    "AIME2025": [
+      0,
+      17.6,
+      25.1,
+      53.2,
+      46.9
+    ],
+    "GSM8K": [
+      68,
+      76.4,
+      82.1,
+      93.6,
+      92.5
+    ]
+  },
+  "threshold_events": [
+    {
+      "task": "MATH",
+      "threshold": 40,
+      "initially_above": false,
+      "first_confirmation": "mid-3",
+      "first_crossing": "mid-2"
+    },
+    {
+      "task": "MATH",
+      "threshold": 50,
+      "initially_above": false,
+      "first_confirmation": "mid-4",
+      "first_crossing": "mid-3"
+    },
+    {
+      "task": "AIME2025",
+      "threshold": 40,
+      "initially_above": false,
+      "first_confirmation": "mid-4",
+      "first_crossing": "mid-3"
+    },
+    {
+      "task": "AIME2025",
+      "threshold": 50,
+      "initially_above": false,
+      "first_confirmation": null,
+      "first_crossing": null
+    },
+    {
+      "task": "GSM8K",
+      "threshold": 40,
+      "initially_above": true,
+      "first_confirmation": null,
+      "first_crossing": null
+    },
+    {
+      "task": "GSM8K",
+      "threshold": 50,
+      "initially_above": true,
+      "first_confirmation": null,
+      "first_crossing": null
+    }
+  ],
+  "warning": "Exploratory retrospective stage-level feasibility only; one trajectory, different training mixtures, no exact token spacing, not independent events or a calibrated forecast.",
+  "source_sha256": "ca3d3181957da687f518b6433db6b66c9b456544d15a348b78d6364a64996e1e",
+  "verified_source": true,
+  "verification": {
+    "run": 46571450412,
+    "job": 142383320716,
+    "artifact": 15450656581,
+    "commit": "b84223313921f7796cf3e343ae32fd14cf23ea95",
+    "previous_failed_run": 46559492936,
+    "failure": "HTML underline markup in numeric cell; fixed parser without changing values or thresholds."
+  }
+}
