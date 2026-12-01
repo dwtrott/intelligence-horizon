@@ -57,7 +57,7 @@ def panel(run,d,h,modern):
     rows=[]; excluded=[]
     for t in common:
         if modern:
-            split=('train' if t<=200 else 'test' if t>=285 else None) if run=='0qjd0wap' else 'test'
+            split=('train' if 40<=t<=200 else 'test' if t>=285 else None) if run=='0qjd0wap' else 'test'
         else: split='train' if 185<=t<=250 else 'test' if 295<=t<=365 else None
         if split is None:continue
         if t+h not in yy or sum(t-h<=s<=t for s in common)<5:
