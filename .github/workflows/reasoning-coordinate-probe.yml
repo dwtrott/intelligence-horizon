@@ -1,0 +1,23 @@
+name: Reasoning coordinate and new family inventory
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/reasoning-coordinate-probe.yml'
+      - 'scripts/reasoning_coordinate_probe.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Score-blind metadata acquisition
+        run: python scripts/reasoning_coordinate_probe.py reasoning_coordinate_probe.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reasoning-coordinate-probe
+          path: reasoning_coordinate_probe.json
+          if-no-files-found: warn
