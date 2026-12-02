@@ -1,0 +1,25 @@
+# Research update: adjudication efficiency and independent chess endpoint audit (2026-12-02)
+
+## Measurement identification: allocation instead of pretending missing labels are wrong
+Protocol f624e3b0a035dde9b3ef1bbdc09da2d81148b6e2; implementation 6bbc865e97137fb0cb792137f23b477a0699e8b3; result 473f1653d41dbcf1d2b884e4ee9f2b5dfd545fbb. Two executions of the same JS implementation produced byte-identical results; fetched script and result contents exactly matched. Input is the archived raw-trajectory audit, not a rerun of original response grading.
+
+For an unknown binary grade at checkpoint j, its contribution to an endpoint derivative's sharp interval width is |w_j|/N. Revealing the grade reduces that width by exactly this amount, independent of correctness. For a fixed set of windows, the sum-width objective is additive over labels, so sorting by summed marginal weights and filling checkpoint capacities is optimal: if a selected lower-weight label displaces an unselected higher-weight label, exchanging them improves the objective. The same exchange argument yields optimistic lower bounds on sign-identification effort: to certify positive, favorable labels must raise the lower endpoint strictly above zero; to certify negative they must lower the upper endpoint strictly below zero. Sort weights and stop at the first strictly sufficient cumulative weight. This is best-case effort, not guaranteed sign identification, and does not optimize sampling representativeness.
+
+| arm | unboxed unknown | optimistic median velocity grades/window | optimistic median acceleration grades/window | sum-width reduction at 250 grades (joint optimal / chronological) |
+|---|---:|---:|---:|---:|
+| inverted | 688 | 48 | 61 | 61.90% / 13.76% |
+| wronglabel | 2472 | 289 | 355 | 14.81% / 2.99% |
+
+At 500 grades joint reduction 90.34% / 29.62% respectively. All capacities and exchange optimality checked. Fixed 25-step time units and equal weighting of total velocity/acceleration widths are analyst decisions. This is retrospective planning over already observed windows; never use future windows to allocate labels for a prospective forecast. No new grades acquired, no sign certified; publisher boxed grades remain assumed valid. A blinded randomized sample and an independent audit of grade discrepancies remain needed. Exact width optimization is not optimal statistical inference.
+
+## Independent reasoning candidate: chess replication
+Protocol 23aff8e80777332183364559f6d879a339daff6f; implementation 435f8749bb0ce641535ad1d880c20151c18da946; results 1a92a8534f0bb8c700cf2f0d527250730a4138e8. Both archived contents fetched back exactly. Two deterministic executions, ridge normal-equation residual checked. Source seed_summary.csv is pinned by blob 9a0df2298676d54423d851a09d67ad20cc2c41dc, alphaXiv/understanding-reasoning-from-pretraining-to-post. Use the frozen protocol's upstream source, not a moving revision. Source has individual endpoint results from eight paired seeds at two exposures for the same 20.54M chess model. No individual checkpoint histories or easier/harder benchmark histories located. The main tree has aggregate trajectory CSV and seed endpoint CSV; inspected formal short/long branch trees have only config JSON among checked data extensions. Original official repo tree had no score CSV/JSON panel established. OLMo math release is weights, not verified scored histories.
+
+| estimator | log loss | squared error | signed bias |
+|---|---:|---:|---:|
+| training mean | .329353422 | .002472447 | 0 |
+| exposure arm mean | .327718270 | .002173948 | 0 |
+| validation loss ridge | .327706161 | .002168879 | -.007466656 |
+| exposure+loss ridge | .327884069 | .002191986 | -.007610086 |
+
+Loss-only versus exposure arm mean improvement .000012109, descriptive leave-pair-out range [-.000617822,.000601392], four of eight positive. Combined ridge versus exposure arm mean -.000165799, range [-.000813926,.000412989]. A post-hoc matched ridge comparator (947c527e32d23ab7e45b3aeae2375044d7e45c74; result dc7f191b11ab032992932c69fc098dc72d50456c) has loss .328112126, so combined ridge improves by .000228057, range [.000022470,.000498908], six of eight positive. However both lose to the simple exposure arm mean. Five-bin ECE degenerates to absolute mean bias here (predictions below .2), and near-zero pooled bias for arm mean is algebraic in leave-pair-out balanced folds, not evidence of external calibration. Paired exclusion ranges do not refit and are not confidence intervals. Public aggregate headline results already known before protocol. This is a fixed-endpoint prediction, not temporal derivative forecasting, parameter-size sweep, independent language-model validation or emergence test. The future-derived slope is explicitly excluded. No paid compute requested. Next: obtain scored seed-level or math checkpoint histories with genuine precursor tasks; do not reconstruct missing measurements from fitted slopes or aggregate trajectories.
