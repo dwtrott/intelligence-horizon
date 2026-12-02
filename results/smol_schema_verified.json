@@ -1,0 +1,77 @@
+{
+  "revision": "9242b1e837f3e89178776dac0ef2d7634486ab3e",
+  "workflow_run": 46817325829,
+  "artifact": 15573458616,
+  "artifact_sha256": "9ec651c6faffc0f94f47fe6b59cd1094576090c6c2cf7479e7153346fc41f7b0",
+  "script_blob": "91d834d617a785cb9f2575637109279c757b12df",
+  "local_self_test": "passed",
+  "local_acquisition": "URLError for all four files; DNS unavailable",
+  "errors": {},
+  "outcome_values_exported": false,
+  "files": {
+    "attention_evals.csv": {
+      "rows": 1337,
+      "bytes": 70840,
+      "sha256": "26c1151c2f83c4894dfc2e896a6da6539797e9e6bf40939a2bc49ed773f8e723",
+      "columns": [
+        "run_name",
+        "metric",
+        "tokens",
+        "value"
+      ],
+      "missing_counts": {
+        "run_name": 0,
+        "metric": 0,
+        "tokens": 0,
+        "value": 0
+      }
+    },
+    "attention_loss.csv": {
+      "rows": 3000,
+      "bytes": 135780,
+      "sha256": "46dafcb1fb0e9c45fe0ec48a7d4283c3f925a922ddf560fe32969abfa02b95c9",
+      "columns": [
+        "run_name",
+        "tokens",
+        "loss"
+      ],
+      "missing_counts": {
+        "run_name": 0,
+        "tokens": 0,
+        "loss": 0
+      }
+    },
+    "lr_evals.csv": {
+      "rows": 763,
+      "bytes": 39907,
+      "sha256": "76e03662377c4fcb03e8e0096e9db44811e41b58a0836c9592dfc3fbdff1bc36",
+      "columns": [
+        "run_name",
+        "metric",
+        "tokens",
+        "value"
+      ],
+      "missing_counts": {
+        "run_name": 0,
+        "metric": 0,
+        "tokens": 0,
+        "value": 0
+      }
+    },
+    "lr_loss.csv": {
+      "rows": 2000,
+      "bytes": 87648,
+      "sha256": "c6227d14b8204c7e8b538e01c7c46346f9abce5a04ff1404bd20a8c4c76a9d1e",
+      "columns": [
+        "run_name",
+        "tokens",
+        "loss"
+      ],
+      "missing_counts": {
+        "run_name": 0,
+        "tokens": 0,
+        "loss": 0
+      }
+    }
+  }
+}
