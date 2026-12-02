@@ -38,7 +38,7 @@ jobs:
               total=batch*c["train_iters"]
               if not 295e9<=total<=305e9: continue
               eligible[name]={"size":m[1],"corpus":m[2],"tokens_per_iter":batch,"total_tokens":total,"warmup_tokens":batch*c["lr_warmup_iters"],"cooldown_start_tokens":0.8*total,"config":c}
-          wanted=[("arc_challenge","acc_norm",10),("arc_easy","acc_norm",10),("piqa","acc_norm",10),("openbookqa","acc_norm",0)]
+          wanted=[("arc_challenge","acc_norm",10),("arc_easy","acc_norm",10),("piqa","acc_norm",10),("openbookqa","acc_norm",0),("lambada_openai","perplexity",0)]
           counts=collections.Counter(); allmeta=collections.Counter(); byrun=collections.defaultdict(collections.Counter)
           nrows=0
           with zipfile.ZipFile(io.BytesIO(archive)) as z:
@@ -66,12 +66,12 @@ jobs:
               common=[s for s in steps if all(counts[(name,s,k)]==1 for k in wanted)]
               # Reject all duplicate-key checkpoints without examining score values.
               ts=[s*c["tokens_per_iter"] for s in common]
-              coverage.append({"run":name,"selected_checkpoints":len(common),"candidate_checkpoints":len(steps),"duplicate_checkpoints":sum(any(counts[(name,s,k)]>1 for k in wanted) for s in steps),"all_metric_counts":[[*k,v] for k,v in sorted(byrun[name].items())]})
+              coverage.append({"run":name,"selected_checkpoints":len(common),"candidate_checkpoints":len(steps),"common_tokens":ts,"duplicate_checkpoints":sum(any(counts[(name,s,k)]>1 for k in wanted) for s in steps),"all_metric_counts":[[*k,v] for k,v in sorted(byrun[name].items())]})
               for i in range(4,len(common)):
                   h=ts[i-4:i+1]; origin=h[-1]
-                  end=[t for t in ts[i+1:] if abs(t-origin-20e9)<=2e9]
+                  end=[t for t in ts[i+1:] if abs(t-origin-24e9)<=2e9]
                   if not end: continue
-                  dest=min(end,key=lambda t:(abs(t-origin-20e9),t))
+                  dest=min(end,key=lambda t:(abs(t-origin-24e9),t))
                   phase="train" if dest<=150e9 else ("test_constant" if min(h)>150e9 and origin>=c["warmup_tokens"] and dest<=c["cooldown_start_tokens"] else ("test_cooldown" if min(h)>150e9 and origin>=c["warmup_tokens"] and dest>c["cooldown_start_tokens"] else "excluded"))
                   if phase!="excluded": candidates.append({"run":name,"size":c["size"],"corpus":c["corpus"],"history":h,"origin":origin,"destination":dest,"phase":phase})
           folds=[]
@@ -79,12 +79,12 @@ jobs:
               tr=[r for r in candidates if r["phase"]=="train" and r["size"]!=size and r["corpus"]!=corpus]
               te=[r for r in candidates if r["phase"].startswith("test") and r["size"]==size and r["corpus"]==corpus]
               folds.append({"size":size,"corpus":corpus,"n_train":len(tr),"n_train_runs":len({r["run"] for r in tr}),"n_test_constant":sum(r["phase"]=="test_constant" for r in te),"n_test_cooldown":sum(r["phase"]=="test_cooldown" for r in te),"passes":len(tr)>=12 and len({r["run"] for r in tr})>=3})
-          out={"source_revision":"ccdda67bcf47051c2a3ac97a51717fd9f6d9972c","archive_sha256":hashlib.sha256(archive).hexdigest(),"mapping_sha256":hashlib.sha256(mapping).hexdigest(),"n_rows":nrows,"numeric_outcomes_exported":False,"metrics":[[*k,v] for k,v in sorted(allmeta.items())],"eligible":eligible,"coverage":coverage,"wanted":wanted,"coordinates":candidates,"folds":folds}
+          out={"source_revision":"ccdda67bcf47051c2a3ac97a51717fd9f6d9972c","archive_sha256":hashlib.sha256(archive).hexdigest(),"mapping_sha256":hashlib.sha256(mapping).hexdigest(),"n_rows":nrows,"numeric_outcomes_exported":False,"horizon_tokens":24000000000,"tolerance_tokens":2000000000,"metrics":[[*k,v] for k,v in sorted(allmeta.items())],"eligible":eligible,"coverage":coverage,"wanted":wanted,"coordinates":candidates,"folds":folds}
           pathlib.Path("open_sci_v02_manifest.json").write_text(json.dumps(out,sort_keys=True,indent=2,allow_nan=False)+"\n")
           print(json.dumps({"rows":nrows,"runs":len(eligible),"phases":dict(collections.Counter(r["phase"] for r in candidates)),"folds":len(folds),"passing_folds":sum(f["passes"] for f in folds)},sort_keys=True))
           PY
       - uses: actions/upload-artifact@v4
         with:
-          name: open-sci-v02-manifest
+          name: open-sci-v02-manifest-24b
           path: open_sci_v02_manifest.json
           if-no-files-found: error
