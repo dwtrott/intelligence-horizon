@@ -3,6 +3,7 @@ import csv
 import hashlib
 import io
 import json
+import math
 import sys
 import urllib.request
 
@@ -36,6 +37,25 @@ def inspect(raw, expected):
     return {"bytes": len(raw), "sha256": expected, "rows": count,
             "columns": header, "missing_counts": dict(zip(header, missing))}
 
+
+def coordinates(raw, filename):
+    # Deliberately use only design columns, never loss/value.
+    rows = csv.DictReader(io.StringIO(raw.decode("utf-8-sig")))
+    groups = {}
+    for row in rows:
+        run = row["run_name"]
+        metric = row.get("metric", "__loss__")
+        token = float(row["tokens"])
+        if not math.isfinite(token) or token < 0 or token != int(token):
+            raise ValueError("invalid token coordinate")
+        groups.setdefault((run, metric), []).append(int(token))
+    result = []
+    for (run, metric), times in sorted(groups.items()):
+        coords = sorted(set(times))
+        result.append({"run": run, "metric": metric,
+                       "tokens": coords, "duplicates": len(times)-len(coords)})
+    return result
+
 def self_test():
     # Parser fixture only, not scientific data.
     raw = b"step,score\n1,\n2,0.123\n"
@@ -43,6 +63,8 @@ def self_test():
     result = inspect(raw, h)
     assert result["rows"] == 2 and result["missing_counts"]["score"] == 1
     assert "0.123" not in json.dumps(result)
+    coords = coordinates(b"run_name,metric,tokens,value\na,m,10,0.123\na,m,20,0.456\n", "fixture")
+    assert coords == [{"run":"a", "metric":"m", "tokens":[10,20], "duplicates":0}]
     for bad, digest in [(raw, "0"*64), (b"x,y\n1\n", None), (b"x,x\n1,2\n", None)]:
         try:
             inspect(bad, digest or hashlib.sha256(bad).hexdigest())
@@ -63,6 +85,7 @@ def main():
             with urllib.request.urlopen(req, timeout=20) as response:
                 raw = response.read(CAP + 1)
             report["files"][name] = inspect(raw, digest)
+            report["files"][name]["coordinate_groups"] = coordinates(raw, name)
         except Exception as exc:
             # Do not echo data-dependent exception messages.
             report["errors"][name] = type(exc).__name__
