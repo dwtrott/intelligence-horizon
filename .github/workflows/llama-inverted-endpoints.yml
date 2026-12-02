@@ -12,12 +12,14 @@ jobs:
     steps:
       - run: |
           python3 - <<'PY'
-          import collections, hashlib, json, pathlib, urllib.request
+          import collections, hashlib, json, pathlib, re, urllib.request
           repo = "JaeWooShin/Llama-3.2-1B-few-gt-N256-u1-lam5-inverted-wronglabel"
           rev = "eb00a9ccc69a7e4b9370a8c60027771e2c4a5ec0"
           expected = {0: ("186c20c9886ba6e0027bb7af6509f9499340da5c",67), 300: ("f2c357d2ba3c4b283292ee0886b284160b786d4f",149)}
           report = {"repo":repo,"revision":rev,"endpoint":{}}
           aligned = {}
+          exact = {}
+          dates = {}
           for step, (blob,correct) in expected.items():
               url = f"https://huggingface.co/{repo}/resolve/{rev}/inverted/validation/{step}.jsonl"
               with urllib.request.urlopen(url,timeout=40) as response:
@@ -30,13 +32,30 @@ jobs:
               assert sum(row["acc"] for row in rows)==correct
               # A literal marker is a deliberately weaker diagnostic than a parsed box.
               keys = {}
+              exact_keys = set()
+              date_counts = collections.Counter()
               for row in rows:
-                  key = hashlib.sha256(json.dumps([row["input"],row["gts"]],ensure_ascii=False,separators=(",",":")).encode()).hexdigest()
+                  def key_for(prompt):
+                      return hashlib.sha256(json.dumps([prompt,row["gts"]],ensure_ascii=False,separators=(",",":")).encode()).hexdigest()
+                  exact_keys.add(key_for(row["input"]))
+                  # Observed date difference in the system prefix only (Sep 23 vs 24).
+                  prefix, sep, question = row["input"].partition("user\n\n")
+                  assert sep
+                  m = re.findall(r"(?m)^Today Date: ([^\n]+)$",prefix)
+                  assert len(m)==1
+                  date_counts[m[0]] += 1
+                  prefix, n = re.subn(r"(?m)^Today Date: [^\n]+$","Today Date: [NORMALIZED]",prefix)
+                  assert n==1
+                  key = key_for(prefix+sep+question)
                   assert key not in keys
                   keys[key] = (row["acc"], "\\boxed{" in row["output"])
               aligned[step] = keys
+              exact[step] = exact_keys
+              dates[step] = dict(date_counts)
               report["endpoint"][step] = {"sha256":hashlib.sha256(raw).hexdigest(),"git_blob":blob,"bytes":len(raw),"rows":len(rows),"correct":correct,"literal_box_marker":sum(v[1] for v in keys.values()),"correct_with_marker":sum(v[0] and v[1] for v in keys.values()),"reward_hist":dict(collections.Counter(str(row["reward"]) for row in rows))}
-          assert set(aligned[0])==set(aligned[300])
+          report["exact_prompt_matches"]=len(exact[0]&exact[300])
+          report["system_dates"]=dates
+          assert set(aligned[0])==set(aligned[300]), len(set(aligned[0])&set(aligned[300]))
           report["matched_questions"]=len(aligned[0])
           report["transitions"] = dict(collections.Counter(str((aligned[0][k],aligned[300][k])) for k in aligned[0]))
           pathlib.Path("llama_inverted_endpoint_audit.json").write_text(json.dumps(report,sort_keys=True,indent=2)+"\n")
