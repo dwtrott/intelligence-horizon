@@ -1,0 +1,39 @@
+name: OLMo RL public report project metadata
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/olmo-rl-report-projects.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Enumerate public report-project metadata only
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import json, pathlib
+          from concurrent.futures import ThreadPoolExecutor
+          import probe_olmo_public as probe
+          # Do not request summary metric values.
+          probe.QUERY = probe.QUERY.replace(" summaryMetrics", "")
+          projects = ["Olmo-3-7B-Think", "Olmo-3-7B-Instruct", "Olmo-3-7B-RL-Zero", "Olmo-3-32B-Think", "Olmo-3-32B-Instruct"]
+          with ThreadPoolExecutor(max_workers=5) as pool:
+              results = list(pool.map(lambda p: probe.inventory("ai2-llm", p), projects))
+          out = {"scope": "anonymous report-project metadata; no metric values requested; do not infer run lineage from names", "projects": results}
+          pathlib.Path("olmo_rl_report_projects.json").write_text(json.dumps(out, indent=2) + "\n")
+          for p in results:
+              print(p["project"], p["status"], len(p["runs"]), p.get("error", ""))
+              for r in p["runs"]:
+                  keys = [k for k in r["history_keys"] if any(s in k.lower() for s in ("aime","gsm","math","amc","gpqa","eval","token","loss"))]
+                  if keys:
+                      print(json.dumps({"id": r["id"], "name": r["name"], "group": r["group"], "history_line_count": r["history_line_count"], "candidate_keys": keys}, sort_keys=True))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: olmo-rl-report-projects
+          path: olmo_rl_report_projects.json
+          if-no-files-found: error
