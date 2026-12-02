@@ -1,0 +1,49 @@
+name: Llama inverted reward endpoint verification
+on:
+  pull_request:
+    paths:
+      - .github/workflows/llama-inverted-endpoints.yml
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          python3 - <<'PY'
+          import collections, hashlib, json, pathlib, urllib.request
+          repo = "JaeWooShin/Llama-3.2-1B-few-gt-N256-u1-lam5-inverted-wronglabel"
+          rev = "eb00a9ccc69a7e4b9370a8c60027771e2c4a5ec0"
+          expected = {0: ("186c20c9886ba6e0027bb7af6509f9499340da5c",67), 300: ("f2c357d2ba3c4b283292ee0886b284160b786d4f",149)}
+          report = {"repo":repo,"revision":rev,"endpoint":{}}
+          aligned = {}
+          for step, (blob,correct) in expected.items():
+              url = f"https://huggingface.co/{repo}/resolve/{rev}/inverted/validation/{step}.jsonl"
+              with urllib.request.urlopen(url,timeout=40) as response:
+                  raw = response.read(2_000_001)
+              assert len(raw)<=2_000_000
+              assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==blob
+              rows = [json.loads(line) for line in raw.splitlines() if line.strip()]
+              assert len(rows)==500 and all(row["step"]==step for row in rows)
+              assert all(type(row["acc"]) is bool for row in rows)
+              assert sum(row["acc"] for row in rows)==correct
+              # A literal marker is a deliberately weaker diagnostic than a parsed box.
+              keys = {}
+              for row in rows:
+                  key = hashlib.sha256(json.dumps([row["input"],row["gts"]],ensure_ascii=False,separators=(",",":")).encode()).hexdigest()
+                  assert key not in keys
+                  keys[key] = (row["acc"], "\\boxed{" in row["output"])
+              aligned[step] = keys
+              report["endpoint"][step] = {"sha256":hashlib.sha256(raw).hexdigest(),"git_blob":blob,"bytes":len(raw),"rows":len(rows),"correct":correct,"literal_box_marker":sum(v[1] for v in keys.values()),"correct_with_marker":sum(v[0] and v[1] for v in keys.values()),"reward_hist":dict(collections.Counter(str(row["reward"]) for row in rows))}
+          assert set(aligned[0])==set(aligned[300])
+          report["matched_questions"]=len(aligned[0])
+          report["transitions"] = dict(collections.Counter(str((aligned[0][k],aligned[300][k])) for k in aligned[0]))
+          pathlib.Path("llama_inverted_endpoint_audit.json").write_text(json.dumps(report,sort_keys=True,indent=2)+"\n")
+          print(json.dumps(report,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: llama-inverted-endpoints
+          path: llama_inverted_endpoint_audit.json
+          retention-days: 90
