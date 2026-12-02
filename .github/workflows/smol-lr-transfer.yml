@@ -1,0 +1,27 @@
+name: Smol learning rate transfer
+on:
+  pull_request:
+    paths:
+      - scripts/smol_lr_transfer.py
+      - .github/workflows/smol-lr-transfer.yml
+permissions:
+  contents: read
+jobs:
+  transfer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 scripts/smol_lr_transfer.py
+          sha256sum smol_lr_frozen_fit.json smol_lr_transfer_results.json > checksums.txt
+          python3 scripts/smol_lr_transfer.py
+          sha256sum -c checksums.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: smol-lr-transfer
+          path: |
+            smol_lr_frozen_fit.json
+            smol_lr_transfer_results.json
+            checksums.txt
+          if-no-files-found: error
