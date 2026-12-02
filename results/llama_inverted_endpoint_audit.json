@@ -1,0 +1,53 @@
+{
+  "repo": "JaeWooShin/Llama-3.2-1B-few-gt-N256-u1-lam5-inverted-wronglabel",
+  "revision": "eb00a9ccc69a7e4b9370a8c60027771e2c4a5ec0",
+  "endpoint": {
+    "0": {
+      "sha256": "670ed12035df0651e15a8579c7231a801952276595e09c05992a72c5879fb0ea",
+      "git_blob": "186c20c9886ba6e0027bb7af6509f9499340da5c",
+      "bytes": 1216690,
+      "rows": 500,
+      "correct": 67,
+      "literal_box_marker": 272,
+      "correct_with_marker": 67,
+      "reward_hist": {
+        "0.0": 295,
+        "1.0": 205
+      }
+    },
+    "300": {
+      "sha256": "c391a5d3506a3c07348bbb0ccea787566d7850766f02d366e9105685cf27416d",
+      "git_blob": "f2c357d2ba3c4b283292ee0886b284160b786d4f",
+      "bytes": 1084214,
+      "rows": 500,
+      "correct": 149,
+      "literal_box_marker": 475,
+      "correct_with_marker": 149,
+      "reward_hist": {
+        "0.0": 174,
+        "1.0": 326
+      }
+    }
+  },
+  "exact_prompt_matches": 0,
+  "system_dates": {
+    "0": {
+      "23 Sep 2026": 500
+    },
+    "300": {
+      "24 Sep 2026": 500
+    }
+  },
+  "matched_questions": 500,
+  "transitions": {
+    "((True, True), (True, True))": 41,
+    "((False, True), (False, True))": 170,
+    "((False, False), (True, True))": 83,
+    "((False, False), (False, True))": 132,
+    "((False, True), (True, True))": 25,
+    "((False, False), (False, False))": 13,
+    "((True, True), (False, True))": 24,
+    "((False, True), (False, False))": 10,
+    "((True, True), (False, False))": 2
+  }
+}
