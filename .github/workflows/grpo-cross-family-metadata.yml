@@ -1,0 +1,42 @@
+name: GRPO cross-family metadata gate
+# Source: https://github.com/allenai/open-instruct/blob/main/docs/algorithms/grpo.md
+# Report project open_instruct_public covers OLMo2 7B/13B, Qwen and Llama/Tulu.
+# No numeric outcomes, GPU, inference, or credentials requested.
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/grpo-cross-family-metadata.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bounded score-blind run metadata
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import json,pathlib
+          import probe_olmo_public as probe
+          probe.QUERY=probe.QUERY.replace(" summaryMetrics","")
+          data=probe.inventory("ai2-llm","open_instruct_public")
+          rows=[]
+          for r in data["runs"]:
+              name=(str(r["name"])+" "+str(r["group"])).lower()
+              keys=[k for k in r["history_keys"] if any(s in k.lower() for s in ("gsm","math","aime","token","loss","step","episode","timestamp")) and not k.startswith("system/")]
+              if any(s in name for s in ("olmo","llama","tulu","qwen")):
+                  rows.append(dict(id=r["id"],name=r["name"],group=r["group"],history_line_count=r["history_line_count"],keys=keys))
+          out=dict(scope="metadata only; candidate names not lineage; incomplete page coverage must not be treated as absence",status=data["status"],complete=data["complete"],all_returned=len(data["runs"]),candidates=rows,error=data.get("error"))
+          pathlib.Path("grpo_cross_family_metadata.json").write_text(json.dumps(out,indent=2)+"\n")
+          print(out["status"],out["all_returned"],len(rows),out["error"])
+          for r in rows: print(json.dumps(r,sort_keys=True))
+          if data["status"]=="access_or_schema_error": raise RuntimeError("metadata access failed")
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: grpo-cross-family-metadata
+          path: grpo_cross_family_metadata.json
+          if-no-files-found: warn
