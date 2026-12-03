@@ -2,6 +2,7 @@
 Run metadata gate first, then this script with metadata.json and output.json.
 """
 import ast, collections, csv, hashlib, io, json, math, pathlib, sys, tempfile, urllib.request
+from decimal import Decimal
 import numpy as np
 from scipy.optimize import minimize
 from scipy.special import expit
@@ -77,7 +78,10 @@ def collect(pairs):
     wanted={(GROUP[k],s) for k,s in needed}
     loss={}
     for r in reader:
-        key=(r["group"],int(r["step"]))
+        step=Decimal(r["step"])
+        if not step.is_finite() or step != step.to_integral_value() or step < 0:
+            raise ValueError(f"Nonintegral checkpoint coordinate: {r['step']!r}")
+        key=(r["group"],int(step))
         if key in wanted:
             assert key not in loss
             v=float(r[column]);assert math.isfinite(v) and v>0
