@@ -1,0 +1,218 @@
+{
+  "tree": "b9338536dbbc989398cf05fed5c8beb6c3fcb4e8",
+  "file_count": 416,
+  "math_runs": [
+    {
+      "run": "math_orig_12epochs_quarter_lr2e-05_bs24",
+      "steps": [
+        156,
+        312,
+        468,
+        624,
+        780,
+        936
+      ],
+      "complete": true,
+      "origins_five_point": 1
+    },
+    {
+      "run": "math_orig_1epochs_full_lr0.0002_bs24",
+      "steps": [
+        312
+      ],
+      "complete": true,
+      "origins_five_point": 0
+    },
+    {
+      "run": "math_orig_1epochs_full_lr5e-05_bs24",
+      "steps": [
+        312
+      ],
+      "complete": true,
+      "origins_five_point": 0
+    },
+    {
+      "run": "math_orig_1epochs_full_lr5e-07_bs24",
+      "steps": [
+        312
+      ],
+      "complete": true,
+      "origins_five_point": 0
+    },
+    {
+      "run": "math_orig_3epochs_full_lr0.0002_bs24",
+      "steps": [
+        312,
+        625,
+        936
+      ],
+      "complete": true,
+      "origins_five_point": 0
+    },
+    {
+      "run": "math_orig_3epochs_full_lr5e-05_bs24",
+      "steps": [
+        312,
+        625,
+        936
+      ],
+      "complete": true,
+      "origins_five_point": 0
+    },
+    {
+      "run": "math_orig_3epochs_full_lr5e-07_bs24",
+      "steps": [
+        312,
+        625,
+        936
+      ],
+      "complete": true,
+      "origins_five_point": 0
+    },
+    {
+      "run": "math_orig_6epochs_full_lr0.0002_bs24",
+      "steps": [
+        312,
+        625,
+        937,
+        1250,
+        1562,
+        1872
+      ],
+      "complete": true,
+      "origins_five_point": 1
+    },
+    {
+      "run": "math_orig_6epochs_full_lr5e-05_bs24",
+      "steps": [
+        312,
+        625,
+        937,
+        1250,
+        1562,
+        1872
+      ],
+      "complete": true,
+      "origins_five_point": 1
+    },
+    {
+      "run": "math_orig_6epochs_full_lr5e-07_bs24",
+      "steps": [
+        312,
+        625,
+        937,
+        1250,
+        1562,
+        1872
+      ],
+      "complete": true,
+      "origins_five_point": 1
+    },
+    {
+      "run": "math_orig_6epochs_half_lr2e-05_bs24",
+      "steps": [
+        156,
+        312,
+        468,
+        624,
+        780,
+        936
+      ],
+      "complete": true,
+      "origins_five_point": 1
+    }
+  ],
+  "math_file_size_sets": {
+    "test_answer_types5_seed2.npy": [
+      200128
+    ],
+    "train_answer_types5_seed2.npy": [
+      300128
+    ],
+    "train_num_tokens.npy": [
+      60128
+    ],
+    "train_perplexities.npy": [
+      60128
+    ]
+  },
+  "math_checkpoints": 42,
+  "math_five_point_origins": 5,
+  "subsample_index_files": [
+    {
+      "path": "ckpts/gsm8k_orig_12epochs_quarter_lr2e-05_bs128/subsample_idxs.npy",
+      "sha": "f551c8a4774d64cd29ff7f47a501f883243182a8",
+      "size": 15072
+    },
+    {
+      "path": "ckpts/gsm8k_orig_1epochs_full_lr0.0002_bs128/subsample_idxs.npy",
+      "sha": "814eca232210d3c23224d752afc9f1df276230ea",
+      "size": 59912
+    },
+    {
+      "path": "ckpts/gsm8k_orig_1epochs_full_lr5e-05_bs128/subsample_idxs.npy",
+      "sha": "5740293a8b8d4edbfcecf5e073c3652bc808d9c7",
+      "size": 59912
+    },
+    {
+      "path": "ckpts/gsm8k_orig_1epochs_full_lr5e-07_bs128/subsample_idxs.npy",
+      "sha": "3deef4280436c5873b45870d8293e12751cc6626",
+      "size": 59912
+    },
+    {
+      "path": "ckpts/gsm8k_orig_3epochs_full_lr0.0002_bs128/subsample_idxs.npy",
+      "sha": "e4518c9d0ee2bae47aeca0c2273b51d17a8ca3d8",
+      "size": 59912
+    },
+    {
+      "path": "ckpts/gsm8k_orig_3epochs_full_lr2e-05_bs128/subsample_idxs.npy",
+      "sha": "362841739bafd2271ad34c6a1899d4200f08f6b4",
+      "size": 59912
+    },
+    {
+      "path": "ckpts/gsm8k_orig_3epochs_full_lr5e-05_bs128/subsample_idxs.npy",
+      "sha": "6b3ccc1f7b25b1a5df24bfa1e16c7173f3eb4fe6",
+      "size": 59912
+    },
+    {
+      "path": "ckpts/gsm8k_orig_3epochs_full_lr5e-07_bs128/subsample_idxs.npy",
+      "sha": "4cf5c922c2bd21de25a5a75247ba971a568431f5",
+      "size": 59912
+    },
+    {
+      "path": "ckpts/gsm8k_orig_6epochs_full_lr0.0002_bs128/subsample_idxs.npy",
+      "sha": "440ec758c6907cbb156e1ad00b186a5afc34eca3",
+      "size": 59912
+    },
+    {
+      "path": "ckpts/gsm8k_orig_6epochs_full_lr2e-05_bs128/subsample_idxs.npy",
+      "sha": "74ab45f5e129c266798a231e20a9e7aeeb1bbf64",
+      "size": 59912
+    },
+    {
+      "path": "ckpts/gsm8k_orig_6epochs_full_lr5e-05_bs128/subsample_idxs.npy",
+      "sha": "f6cb04f5404b04e36590c02df694632823381f34",
+      "size": 59912
+    },
+    {
+      "path": "ckpts/gsm8k_orig_6epochs_full_lr5e-07_bs128/subsample_idxs.npy",
+      "sha": "b4037806f132e3b92ee65fe6576943fb7b53726d",
+      "size": 59912
+    },
+    {
+      "path": "ckpts/gsm8k_orig_6epochs_half_lr2e-05_bs128/subsample_idxs.npy",
+      "sha": "0f88240d9ea51826801090bb0f8b12e84e2ce8f3",
+      "size": 30016
+    },
+    {
+      "path": "ckpts/math_orig_12epochs_quarter_lr2e-05_bs24/subsample_idxs.npy",
+      "sha": "0c2dcd9bd54bcb89d26639a32b8868e03fade349",
+      "size": 15128
+    },
+    {
+      "path": "ckpts/math_orig_6epochs_half_lr2e-05_bs24/subsample_idxs.npy",
+      "sha": "da82d3a4f5bd2d9f49d115172d5d07d07805f0f6",
+      "size": 30128
+    }
+  ]
+}
