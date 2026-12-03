@@ -1,0 +1,239 @@
+name: Open-sci 0.02 frozen forecasting
+on:
+  pull_request:
+    paths:
+      - .github/workflows/open-sci-v02-forecast.yml
+permissions:
+  contents: read
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          import csv, collections, hashlib, io, json, pathlib, re, urllib.request, zipfile
+          root = "https://raw.githubusercontent.com/LAION-AI/open-sci-ref/ccdda67bcf47051c2a3ac97a51717fd9f6d9972c/open-sci-ref-0.02/"
+          def fetch(path, sha, size):
+              with urllib.request.urlopen(root+path, timeout=30) as r:
+                  data=r.read(size+1)
+              assert len(data)==size
+              assert hashlib.sha1(b"blob "+str(len(data)).encode()+b"\0"+data).hexdigest()==sha
+              return data
+          archive=fetch("data/results-0.02-full.csv.zip","cd73bbd33f75d977dfb7cb65a5b635e1958e42d5",1249117)
+          pathlib.Path("open_sci_v02_scores.zip").write_bytes(archive)
+          mapping=fetch("log_dir_name_mapping.jsonl","cc14f81637a37f5f3cbe892207809a8a64b9009d",87456)
+          configs={}
+          for line in mapping.splitlines():
+              row=json.loads(line); name=pathlib.Path(row["log_file_name"]).stem
+              c=row["config"]
+              if name in configs: assert configs[name]==c, name
+              configs[name]=c
+          eligible={}
+          for name,c in configs.items():
+              m=re.fullmatch(r"open-sci-ref-v0\.02-(0\.13b|0\.4b|1\.3b|1\.7b)-(.+)-300B-4096",name)
+              if not m: continue
+              if (c["seq_length"],c["lr_warmup_iters"],c["lr_decay_style"].upper())!=(4096,25000,"WSD"): continue
+              batch=c["seq_length"]*c["global_batch_size"]
+              total=batch*c["train_iters"]
+              if not 295e9<=total<=305e9: continue
+              eligible[name]={"size":m[1],"corpus":m[2],"tokens_per_iter":batch,"total_tokens":total,"warmup_tokens":batch*c["lr_warmup_iters"],"cooldown_start_tokens":0.8*total,"config":c}
+          wanted=[("arc_challenge","acc_norm",10),("arc_easy","acc_norm",10),("piqa","acc_norm",10),("openbookqa","acc_norm",0),("lambada_openai","perplexity",0)]
+          counts=collections.Counter(); allmeta=collections.Counter(); byrun=collections.defaultdict(collections.Counter)
+          nrows=0
+          with zipfile.ZipFile(io.BytesIO(archive)) as z:
+              members=[m for m in z.infolist() if m.filename.endswith(".csv")]
+              assert len(members)==1 and members[0].file_size<150_000_000
+              with z.open(members[0]) as f:
+                  reader=csv.DictReader(io.TextIOWrapper(f,encoding="utf-8"))
+                  assert set(["model_name","model_path","benchmark","metric","value","n_few_shot","source"])<=set(reader.fieldnames)
+                  for row in reader:
+                      nrows+=1
+                      name=row["model_name"]; task=row["benchmark"]; metric=row["metric"]; shot=row["n_few_shot"]
+                      allmeta[(task,metric,shot,row["source"])]+=1
+                      if name not in eligible: continue
+                      it=re.search(r"iter_(\d+)$",row["model_path"])
+                      if not it: continue
+                      step=int(it[1]); c=eligible[name]
+                      if not 0<step<=c["config"]["train_iters"]: continue
+                      try: key=(task,metric,int(shot))
+                      except ValueError: continue
+                      byrun[name][(task,metric,int(shot))]+=1
+                      if key in wanted: counts[(name,step,key)]+=1
+          candidates=[]; coverage=[]
+          for name,c in sorted(eligible.items()):
+              steps=sorted({s for n,s,k in counts if n==name})
+              common=[s for s in steps if all(counts[(name,s,k)]==1 for k in wanted)]
+              # Reject all duplicate-key checkpoints without examining score values.
+              ts=[s*c["tokens_per_iter"] for s in common]
+              coverage.append({"run":name,"selected_checkpoints":len(common),"candidate_checkpoints":len(steps),"common_tokens":ts,"duplicate_checkpoints":sum(any(counts[(name,s,k)]>1 for k in wanted) for s in steps),"all_metric_counts":[[*k,v] for k,v in sorted(byrun[name].items())]})
+              for i in range(4,len(common)):
+                  h=ts[i-4:i+1]; origin=h[-1]
+                  end=[t for t in ts[i+1:] if abs(t-origin-24e9)<=2e9]
+                  if not end: continue
+                  dest=min(end,key=lambda t:(abs(t-origin-24e9),t))
+                  phase="train" if dest<=150e9 else ("test_constant" if min(h)>150e9 and origin>=c["warmup_tokens"] and dest<=c["cooldown_start_tokens"] else ("test_cooldown" if min(h)>150e9 and origin>=c["warmup_tokens"] and dest>c["cooldown_start_tokens"] else "excluded"))
+                  if phase!="excluded": candidates.append({"run":name,"size":c["size"],"corpus":c["corpus"],"history":h,"origin":origin,"destination":dest,"phase":phase})
+          folds=[]
+          for size,corpus in sorted({(r["size"],r["corpus"]) for r in candidates if r["phase"].startswith("test")}):
+              tr=[r for r in candidates if r["phase"]=="train" and r["size"]!=size and r["corpus"]!=corpus]
+              te=[r for r in candidates if r["phase"].startswith("test") and r["size"]==size and r["corpus"]==corpus]
+              folds.append({"size":size,"corpus":corpus,"n_train":len(tr),"n_train_runs":len({r["run"] for r in tr}),"n_test_constant":sum(r["phase"]=="test_constant" for r in te),"n_test_cooldown":sum(r["phase"]=="test_cooldown" for r in te),"passes":len(tr)>=12 and len({r["run"] for r in tr})>=3})
+          out={"source_revision":"ccdda67bcf47051c2a3ac97a51717fd9f6d9972c","archive_sha256":hashlib.sha256(archive).hexdigest(),"mapping_sha256":hashlib.sha256(mapping).hexdigest(),"n_rows":nrows,"numeric_outcomes_exported":False,"horizon_tokens":24000000000,"tolerance_tokens":2000000000,"metrics":[[*k,v] for k,v in sorted(allmeta.items())],"eligible":eligible,"coverage":coverage,"wanted":wanted,"coordinates":candidates,"folds":folds}
+          pathlib.Path("open_sci_v02_manifest.json").write_text(json.dumps(out,sort_keys=True,indent=2,allow_nan=False)+"\n")
+          print(json.dumps({"rows":nrows,"runs":len(eligible),"phases":dict(collections.Counter(r["phase"] for r in candidates)),"folds":len(folds),"passing_folds":sum(f["passes"] for f in folds)},sort_keys=True))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: open-sci-v02-manifest-24b
+          path: open_sci_v02_manifest.json
+          if-no-files-found: error
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.2.6
+      - run: |
+          OPENBLAS_NUM_THREADS=1 python - <<'PY'
+          import collections, csv, hashlib, io, json, pathlib, re, zipfile
+          import numpy as np
+          # Before numerical score parsing, insist on the independently archived coordinate manifest.
+          manifest=pathlib.Path("open_sci_v02_manifest.json").read_bytes()
+          assert hashlib.sha256(manifest).hexdigest()=="6a076204afa2f144ced72638ce0481c0b2339b25c03bc78a2ae769fb05742e7c"
+          m=json.loads(manifest); H=m["horizon_tokens"]
+          raw=pathlib.Path("open_sci_v02_scores.zip").read_bytes()
+          assert hashlib.sha256(raw).hexdigest()==m["archive_sha256"]
+          assert len(m["folds"])==24 and all(f["passes"] for f in m["folds"])
+          wanted=[tuple(k) for k in m["wanted"]]; values={}
+          # Only scores required by frozen coordinates are parsed.
+          need=set()
+          for row in m["coordinates"]:
+              run=row["run"]; need.update((run,t,k) for t in row["history"] for k in wanted)
+              need.add((run,row["destination"],wanted[0]))
+          with zipfile.ZipFile(io.BytesIO(raw)) as z:
+              with z.open([x for x in z.namelist() if x.endswith(".csv")][0]) as f:
+                  for row in csv.DictReader(io.TextIOWrapper(f,encoding="utf-8")):
+                      run=row["model_name"]
+                      if run not in m["eligible"]: continue
+                      match=re.search(r"iter_(\d+)$",row["model_path"])
+                      if not match: continue
+                      try: k=(row["benchmark"],row["metric"],int(row["n_few_shot"]))
+                      except ValueError: continue
+                      t=int(match[1])*m["eligible"][run]["tokens_per_iter"]; key=(run,t,k)
+                      if key not in need: continue
+                      assert key not in values,key
+                      v=float(row["value"]); assert np.isfinite(v)
+                      assert (v>0 if k==wanted[-1] else 0<=v<=1),key
+                      values[key]=v
+          assert set(values)==need
+          def logit(p):
+              p=np.clip(p,1e-6,1-1e-6); return np.log(p/(1-p))
+          def sigmoid(x): return 1/(1+np.exp(-np.clip(x,-35,35)))
+          def ll(y,p):
+              p=np.clip(p,1e-6,1-1e-6); return -y*np.log(p)-(1-y)*np.log1p(-p)
+          def features(row):
+              run=row["run"]; o=row["origin"]; h=row["history"]; c=m["eligible"][run]
+              assert len(h)==5 and sorted(set(h))==h and h[-1]==o<row["destination"]
+              assert abs(row["destination"]-o-H)<=m["tolerance_tokens"]
+              tau=(np.array(h,dtype=float)-o)/H
+              D=np.stack([np.ones(5),tau,tau*tau/2],axis=1); W=np.linalg.pinv(D)
+              assert np.max(np.abs(W@D-np.eye(3)))<1e-9
+              hist=np.array([[values[(run,t,k)] for k in wanted] for t in h])
+              y=hist[:,0]; precursor=hist[:,1:4].mean(axis=1); p=y[-1]
+              v,a=(W@y)[1:]; pv,pa=(W@precursor)[1:]
+              planned_cooldown=max(0,min(1,(o+H-c["cooldown_start_tokens"])/H))
+              warmup=min(1,o/c["warmup_tokens"]); N=float(c["size"][:-1])*1e9
+              # All features, including known future schedule, available at origin.
+              x=[np.log(hist[-1,4]),warmup,planned_cooldown,np.log(o/1e9),np.log(6*N*o),p,v,a,precursor[-1],pv,pa]
+              yend=values[(run,row["destination"],wanted[0])]
+              lin=np.linalg.lstsq(D[:,:2],y,rcond=None)[0][1]
+              geom=(W[1:]@W[1:].T).tolist()
+              return dict(row,x=[float(z) for z in x],p=float(p),y=float(yend),trend=float(np.clip(p+lin,1e-6,1-1e-6)),geometry=geom)
+          rows=[features(r) for r in m["coordinates"]]
+          train=[r for r in rows if r["phase"]=="train"]; test=[r for r in rows if r["phase"]!="train"]
+          assert (len(train),len(test))==(227,255)
+          assert max(r["destination"] for r in train)<min(min(r["history"]) for r in test)
+          stages={"loss":3,"loss_compute":5,"history":8,"static":9,"velocity":10,"curvature":11}
+          def fit(tr,te,n,anchored):
+              X=np.array([r["x"][:n] for r in tr]); Z=np.array([r["x"][:n] for r in te])
+              y=np.array([r["y"] for r in tr]); counts=collections.Counter(r["run"] for r in tr)
+              w=np.array([len(tr)/len(counts)/counts[r["run"]] for r in tr])
+              mu=np.average(X,axis=0,weights=w); sd=np.sqrt(np.average((X-mu)**2,axis=0,weights=w)); active=sd>1e-10
+              safe=np.where(active,sd,1)
+              X=np.column_stack([np.ones(len(tr)),((X-mu)/safe)*active]); Z=np.column_stack([np.ones(len(te)),((Z-mu)/safe)*active])
+              offset=logit(np.array([r["p"] for r in tr])) if anchored else np.zeros(len(tr))
+              zoffset=logit(np.array([r["p"] for r in te])) if anchored else np.zeros(len(te))
+              reg=np.diag([0]+[1]*n); beta=np.zeros(n+1)
+              def obj(b):
+                  eta=X@b+offset
+                  return float(np.sum(w*(np.logaddexp(0,eta)-y*eta))+.5*b@reg@b)
+              for step in range(100):
+                  p=sigmoid(X@beta+offset); g=X.T@(w*(p-y))+reg@beta
+                  if np.max(np.abs(g))<1e-8: break
+                  hess=X.T@((w*p*(1-p))[:,None]*X)+reg
+                  delta=np.linalg.solve(hess,g); rate=1.
+                  old=obj(beta)
+                  while obj(beta-rate*delta)>old+1e-12 and rate>1e-8: rate/=2
+                  beta-=rate*delta
+              grad=float(np.max(np.abs(X.T@(w*(sigmoid(X@beta+offset)-y))+reg@beta)))
+              assert grad<1e-6,grad
+              return sigmoid(Z@beta+zoffset),{"mean":mu.tolist(),"sd":sd.tolist(),"active":active.tolist(),"beta":beta.tolist(),"grad":grad,"objective":obj(beta)}
+          forecasts=[]; fits={}
+          for fold in m["folds"]:
+              s,c=fold["size"],fold["corpus"]
+              tr=[r for r in train if r["size"]!=s and r["corpus"]!=c]; te=[r for r in test if r["size"]==s and r["corpus"]==c]
+              assert len(tr)==fold["n_train"] and len({r["run"] for r in tr})==15
+              pred={"persistence":np.array([r["p"] for r in te]),"target_linear":np.array([r["trend"] for r in te])}; params={}
+              for name,n in stages.items():
+                  pred[name],params[name]=fit(tr,te,n,False)
+                  if n>=8: pred["anchored_"+name],params["anchored_"+name]=fit(tr,te,n,True)
+              fits[s+"/"+c]=params
+              for i,r in enumerate(te): forecasts.append(dict(r,pred={k:float(v[i]) for k,v in pred.items()}))
+          assert len(forecasts)==255
+          assert len({(r["run"],r["origin"]) for r in forecasts})==255
+          def macro_weights(rows):
+              counts=collections.Counter(r["run"] for r in rows)
+              return np.array([1/len(counts)/counts[r["run"]] for r in rows])
+          def metrics(rows,name):
+              if not rows:return None
+              y=np.array([r["y"] for r in rows]); p=np.array([r["pred"][name] for r in rows]); w=macro_weights(rows)
+              bins=[]
+              for j in range(10):
+                  mask=(p>=j/10)&(p< (j+1)/10 if j<9 else p<=1)
+                  mass=w[mask].sum()
+                  if mass: bins.append(dict(bin=j,n=int(mask.sum()),weight=float(mass),p=float(np.average(p[mask],weights=w[mask])),y=float(np.average(y[mask],weights=w[mask]))))
+              return {"n":len(rows),"runs":len({r["run"] for r in rows}),"log_loss":float(w@ll(y,p)),"squared_score_error":float(w@((p-y)**2)),"bias":float(w@(p-y)),"ece10":sum(b["weight"]*abs(b["p"]-b["y"]) for b in bins),"bins":bins}
+          def disjoint(rows):
+              result=[]
+              for run in sorted({r["run"] for r in rows}):
+                  last=-1
+                  for r in sorted([x for x in rows if x["run"]==run],key=lambda x:x["origin"]):
+                      if min(r["history"])>last: result.append(r);last=r["destination"]
+              return result
+          def contrast(rows,base,alt):
+              byrun=collections.defaultdict(list); tags={}
+              for r in rows:
+                  byrun[r["run"]].append(float(ll(r["y"],r["pred"][base])-ll(r["y"],r["pred"][alt])));tags[r["run"]]=(r["size"],r["corpus"])
+              means={k:float(np.mean(v)) for k,v in sorted(byrun.items())}
+              out={"macro_improvement":float(np.mean(list(means.values()))),"per_run":means}
+              for j,label in enumerate(["size","corpus"]):
+                  groups=sorted({tags[k][j] for k in means})
+                  vals=np.array([np.mean([v for k,v in means.items() if tags[k][j]==g]) for g in groups])
+                  rng=np.random.default_rng(20261202); boot=vals[rng.integers(0,len(vals),size=(5000,len(vals)))].mean(axis=1)
+                  out[label+"_descriptive_95"]=np.quantile(boot,[.025,.975]).tolist()
+              return out
+          names=list(forecasts[0]["pred"]); groups={"constant":[r for r in forecasts if r["phase"]=="test_constant"],"cooldown":[r for r in forecasts if r["phase"]=="test_cooldown"],"all":forecasts}
+          out={}
+          pairs=[("loss","loss_compute"),("loss_compute","history"),("history","static"),("static","velocity"),("velocity","curvature"),("persistence","curvature"),("persistence","velocity"),("anchored_history","anchored_static"),("anchored_static","anchored_velocity"),("anchored_velocity","anchored_curvature"),("persistence","anchored_curvature")]
+          for group,rr in groups.items():
+              dd=disjoint(rr)
+              out[group]={"metrics":{k:metrics(rr,k) for k in names},"disjoint_metrics":{k:metrics(dd,k) for k in names},"contrasts":{a+"->"+b:contrast(rr,a,b) for a,b in pairs},"disjoint_contrasts":{a+"->"+b:contrast(dd,a,b) for a,b in pairs},"by_size":{s:{k:metrics([r for r in rr if r["size"]==s],k) for k in names} for s in sorted({r["size"] for r in rr})},"by_corpus":{c:{k:metrics([r for r in rr if r["corpus"]==c],k) for k in names} for c in sorted({r["corpus"] for r in rr})}}
+          result={"manifest_sha256":hashlib.sha256(manifest).hexdigest(),"archive_sha256":hashlib.sha256(raw).hexdigest(),"numpy":np.__version__,"features":["log_lambada_ppl","warmup_fraction","planned_cooldown_fraction","log_tokens_B","log_6NT","target","target_velocity","target_acceleration","precursor","precursor_velocity","precursor_acceleration"],"ridge":1,"forecasts":forecasts,"training":train,"fits":fits,"results":out}
+          pathlib.Path("open_sci_v02_forecast.json").write_text(json.dumps(result,sort_keys=True,indent=2,allow_nan=False)+"\n")
+          print(json.dumps({g:{k:round(v["log_loss"],9) for k,v in d["metrics"].items()} for g,d in out.items()},sort_keys=True))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: open-sci-v02-forecast
+          path: open_sci_v02_forecast.json
+          if-no-files-found: error

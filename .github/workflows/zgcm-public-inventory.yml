@@ -1,0 +1,35 @@
+name: ZGCM public history inventory
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/zgcm-public-inventory.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Inventory public metric names without inspecting values
+        run: |
+          python - <<'PY'
+          import sys, json, pathlib
+          sys.path.insert(0, 'scripts')
+          from probe_olmo_public import inventory
+          x=inventory('zgcagi','zgcm-1-reports')
+          pathlib.Path('zgcm_inventory.json').write_text(json.dumps(x,indent=2)+'\n')
+          print(x['status'],len(x['runs']),x.get('error',''))
+          for r in x['runs']:
+              print(r['id'],r['name'],r['history_line_count'],r['history_last_step'])
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: zgcm-public-inventory
+          path: zgcm_inventory.json
+      - name: Require complete nonempty inventory
+        run: python -c "import json; d=json.load(open('zgcm_inventory.json')); assert d['complete'] and d['runs'], d.get('error','empty')"

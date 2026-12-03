@@ -1,0 +1,72 @@
+name: OLMo RL math coordinate gate
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/olmo-rl-math-coordinates.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  coverage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Audit candidate mathematical checkpoint coordinates without score inspection
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import json, pathlib, hashlib
+          from concurrent.futures import ThreadPoolExecutor
+          from olmo_sampled_coverage import fetch
+          project = "Olmo-3-7B-RL-Zero"
+          # Selection based only on report-project metadata, run 46951772486.
+          # Do not assume restart and original are independent or join them.
+          specs = [("kl07u3lf","rlzero",True),("ydkgbnai","rlzero",True),("zim8gcyv","dapo",False)]
+          def run(spec):
+              rid, suffix, has_math = spec
+              metrics = {
+                  "aime24": f"oe_eval_metrics/aime:zs_cot_r1::pass_at_32_2024_{suffix}.pass_at_1",
+                  "aime25": f"oe_eval_metrics/aime:zs_cot_r1::pass_at_32_2025_{suffix}.pass_at_1",
+                  "aime24_n": f"oe_eval_metrics/aime:zs_cot_r1::pass_at_32_2024_{suffix}.num_instances",
+                  "aime25_n": f"oe_eval_metrics/aime:zs_cot_r1::pass_at_32_2025_{suffix}.num_instances",
+                  "train_objective": "objective/math_correct_rate",
+                  "policy_loss": "loss/total_avg",
+                  "validation_tokens": "val/num_total_tokens",
+              }
+              if has_math:
+                  metrics["math500"] = "oe_eval_metrics/minerva_math_500::hamish_zs_reasoning_rlzero.exact_match"
+                  metrics["math500_n"] = "oe_eval_metrics/minerva_math_500::hamish_zs_reasoning_rlzero.num_instances"
+              def collect(pair):
+                  name, key = pair
+                  out = {"key":key}
+                  for budget in (500,3000):
+                      try:
+                          steps = sorted(fetch(project,rid,key,budget))
+                          out[str(budget)] = {"steps":steps,"count":len(steps),"sha256":hashlib.sha256(json.dumps(steps).encode()).hexdigest()}
+                      except Exception as exc:
+                          out[str(budget)] = {"error":str(exc)[:400]}
+                  a,b=out["500"],out["3000"]
+                  out["same_step_set"] = a.get("steps") == b.get("steps") if "steps" in a and "steps" in b else None
+                  return name,out
+              with ThreadPoolExecutor(max_workers=3) as pool:
+                  rows=dict(pool.map(collect,metrics.items()))
+              def common(names):
+                  if not all("steps" in rows[n]["3000"] for n in names): return None
+                  return sorted(set.intersection(*(set(rows[n]["3000"]["steps"]) for n in names)))
+              required=["aime24","aime25","aime24_n","aime25_n"]
+              if has_math: required+=["math500","math500_n"]
+              c=common(required)
+              # Fixed minimum screening criterion: five past common evaluations
+              # and >=7 more for a temporal train/test feasibility investigation.
+              # This is not a frozen forecast split or a proof of exhaustive history.
+              return {"run":rid,"suffix":suffix,"metrics":rows,"common_benchmarks":c,"common_benchmarks_with_controls":common(required+["train_objective","policy_loss","validation_tokens"]),"screen_pass":c is not None and len(c)>=12 and has_math}
+          results=[run(s) for s in specs]
+          pathlib.Path("olmo_rl_math_coordinates.json").write_text(json.dumps({"scope":"sampled coordinate coverage; no score values retained; no lineage, protocol or exhaustive-history guarantee","project":project,"runs":results},indent=2)+"\n")
+          for r in results:
+              print(json.dumps({"run":r["run"],"common_benchmarks":r["common_benchmarks"],"common_benchmarks_with_controls":r["common_benchmarks_with_controls"],"screen_pass":r["screen_pass"],"metrics":{k:{"counts":[v[str(b)].get("count") for b in (500,3000)],"stable":v["same_step_set"],"errors":[v[str(b)].get("error") for b in (500,3000)]} for k,v in r["metrics"].items()}},sort_keys=True))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: olmo-rl-math-coordinates
+          path: olmo_rl_math_coordinates.json
+          if-no-files-found: error

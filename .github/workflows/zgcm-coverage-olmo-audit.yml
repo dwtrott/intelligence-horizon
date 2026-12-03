@@ -1,0 +1,62 @@
+name: ZGCM coverage and Olmo audit reproduction
+on:
+  pull_request:
+    paths:
+      - 'scripts/zgcm_coverage.py'
+      - 'scripts/conditional_prerequisites.py'
+      - '.github/workflows/zgcm-coverage-olmo-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  coverage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python scripts/zgcm_coverage.py zgcm_coverage.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: zgcm-coverage
+          path: zgcm_coverage.json
+  reproduction:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.3.5
+      - uses: actions/download-artifact@v4
+        with:
+          name: olmo-proxy-backtest
+          run-id: 46590039091
+          github-token: ${{ github.token }}
+      - run: |
+          echo 'f3ee54ffec2660cb7a3ed5ffb415d723bdbcb455e8bc807aa63761aa51f95cf7  olmo_proxy_backtest.json' | sha256sum -c -
+          python scripts/olmo_common_support.py olmo_proxy_backtest.json olmo_common_support.json
+          python scripts/conditional_prerequisites.py olmo_common_support.json conditional_prerequisites.json
+          python scripts/conditional_prerequisites.py olmo_common_support.json repeat.json
+          cmp conditional_prerequisites.json repeat.json
+          python - <<'PY'
+          import json, math
+          x=json.load(open('conditional_prerequisites.json'))
+          assert math.isclose(x['audit']['metrics']['conditional_static']['macro'],0.4975496033345841,abs_tol=1e-10,rel_tol=0)
+          assert x['diagnostics']['static']['segments']['9o6ojvac']['fraction_above_train_max']==1
+          assert x['diagnostics']['static']['segments']['0ttgnsmq']['fraction_above_train_max']==1
+          print(x['audit']['metrics']['conditional_static'])
+          PY
+          sha256sum olmo_common_support.json conditional_prerequisites.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: conditional-prerequisites
+          path: |
+            olmo_common_support.json
+            conditional_prerequisites.json

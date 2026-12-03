@@ -1,0 +1,32 @@
+name: CrystalCoder checkpoint order pilot
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/crystal-checkpoint-order-pilot.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 scipy==1.15.3
+      - name: Acquire and reproduce frozen pilot
+        run: |
+          python scripts/crystal_unit_lattice_gate.py
+          sha256sum crystal_unit_audit.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: crystal-checkpoint-order-pilot
+          path: |
+            crystal_unit_audit.json
+            crystal_raw.json
+            crystal_panel.json
+            crystal_results.json
+          if-no-files-found: warn

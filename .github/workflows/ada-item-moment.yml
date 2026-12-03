@@ -1,0 +1,24 @@
+name: Ada early-item moment audit
+on:
+  pull_request:
+    paths:
+      - 'scripts/ada_item_moment_audit.py'
+      - '.github/workflows/ada-item-moment.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read two early scored checkpoints
+        run: python scripts/ada_item_moment_audit.py ada_item_moment.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ada-item-moment
+          path: ada_item_moment.json
+          if-no-files-found: warn
+          retention-days: 30

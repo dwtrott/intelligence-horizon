@@ -1,0 +1,29 @@
+name: Ada raw-score training acquisition
+on:
+  pull_request:
+    paths:
+      - 'scripts/ada_raw_training_acquire.py'
+      - '.github/workflows/ada-raw-training.yml'
+permissions:
+  contents: read
+jobs:
+  training-counts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        run: [grpo_n8, grpo_n16, reinforce_ada_n8]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reverify pinned metadata
+        run: python scripts/ada_raw_coverage_gate.py coverage.json
+      - name: Stream and validate only training responses
+        run: python scripts/ada_raw_training_acquire.py coverage.json "${{ matrix.run }}" counts.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ada-train-${{ matrix.run }}
+          path: counts.json
+          if-no-files-found: error
+          retention-days: 30

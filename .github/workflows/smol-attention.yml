@@ -1,0 +1,20 @@
+name: Smol attention frozen pilot
+on:
+  pull_request:
+    paths:
+      - scripts/smol_attention_forecast.py
+      - .github/workflows/smol-attention.yml
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/smol_attention_forecast.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: smol-attention-results
+          path: smol_attention_results.json
+          if-no-files-found: error

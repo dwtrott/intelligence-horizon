@@ -1,0 +1,23 @@
+name: Ada training-side raw provenance
+on:
+  pull_request:
+    paths:
+      - 'scripts/ada_raw_provenance_audit.py'
+      - '.github/workflows/ada-raw-provenance.yml'
+permissions:
+  contents: read
+jobs:
+  provenance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compare two already inspected training checkpoints
+        run: python scripts/ada_raw_provenance_audit.py ada_raw_provenance.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ada-raw-provenance
+          path: ada_raw_provenance.json
+          if-no-files-found: warn
+          retention-days: 30

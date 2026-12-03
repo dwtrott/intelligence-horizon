@@ -1,0 +1,21 @@
+name: Smol independent-family schema
+on:
+  pull_request:
+    paths:
+      - scripts/smol_schema_gate.py
+      - .github/workflows/smol-schema.yml
+permissions:
+  contents: read
+jobs:
+  schema:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/smol_schema_gate.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: smol-schema
+          path: smol_schema.json
+          if-no-files-found: error

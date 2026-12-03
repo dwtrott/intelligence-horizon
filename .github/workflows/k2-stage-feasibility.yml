@@ -1,0 +1,25 @@
+name: K2 math stage feasibility
+on:
+  pull_request:
+    paths:
+      - 'scripts/k2v2_stage_feasibility.py'
+      - 'results/k2v2_stage_feasibility.json'
+      - '.github/workflows/k2-stage-feasibility.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python scripts/k2v2_stage_feasibility.py k2v2_verified.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: k2v2-stage-feasibility
+          path: k2v2_verified.json
+          if-no-files-found: error

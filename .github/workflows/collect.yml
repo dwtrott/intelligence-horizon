@@ -1,23 +1,93 @@
-name: Collect Pythia evaluations
+name: Pythia capability backtest
 on:
   push:
     paths:
-      - 'scripts/collect_pythia.py'
+      - 'scripts/**'
+      - 'data/**'
+      - 'results/**'
+      - '.github/workflows/collect.yml'
+  pull_request:
+    paths:
+      - 'scripts/**'
+      - 'data/**'
+      - 'results/**'
       - '.github/workflows/collect.yml'
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
-  collect:
+  archived-pilot:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+      - run: node scripts/verify_archived_panel.mjs archived_pilot.json
+      - run: |
+          python - <<'PY'
+          import json, math
+          observed=json.load(open("archived_pilot.json"))
+          expected=json.load(open("results/archived_pilot.json"))
+          assert observed["source_sha"]==expected["source_sha"]
+          for key in ("source_rows","eligible_rows","test_rows","size_groups"):
+              assert observed[key]==expected[key]
+          for key,value in expected["scores"].items():
+              assert math.isclose(observed["scores"][key],value,rel_tol=0,abs_tol=1e-9),key
+          print("Archived empirical pilot reproduced.")
+          PY
+      - run: node scripts/dynamics_backtest.mjs dynamics_pilot.json
+      - run: |
+          python - <<'PY'
+          import json,math
+          a=json.load(open("dynamics_pilot.json"))
+          b=json.load(open("results/archived_dynamics.json"))
+          assert a["source_sha"]==b["source_sha"] and a["test_rows"]==b["test_rows"]
+          for k,v in b["scores"].items():
+              assert math.isclose(a["scores"][k],v,rel_tol=0,abs_tol=1e-9),k
+          print("Derivative pilot reproduced.")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: archived-pilot
+          path: |
+            archived_pilot.json
+            dynamics_pilot.json
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: EleutherAI/pythia
+          ref: a19eecb807ec2c79a39ebf18108816e6ffffc1d5
+          path: upstream
+          sparse-checkout: evals/pythia-v1
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: python scripts/collect_pythia.py pythia_metrics.csv
+      - run: pip install numpy==1.26.4 pandas==2.2.3 scipy==1.13.1
+      - run: python scripts/collect_pythia.py upstream pythia_metrics.csv
+      - run: python scripts/backtest.py pythia_metrics.csv --shots 0 --loss lambada
+      - run: python scripts/prepare_dynamics.py pythia_metrics.csv upstream dynamics_panel.csv
+      - run: node scripts/dynamics_backtest.mjs dynamics_full.json dynamics_panel.csv
+      - run: |
+          python - <<'PY'
+          import json,math
+          a=json.load(open("dynamics_full.json"))
+          b=json.load(open("backtest.json"))
+          assert a["source_sha"]==b["source_sha"]
+          assert a["test_rows"]==b["rows"] and a["eligible_rows"]==b["eligible_rows"], "Different complete-case coverage: investigate before interpreting"
+          for k in ["A","B","C","D","E","persistence"]:
+              assert math.isclose(a["scores"][k+"_logloss"],b["scores"][k+"_logloss"],rel_tol=0,abs_tol=1e-8),k
+          print("Full-panel baseline alignment verified.")
+          PY
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
-          name: pythia-metrics
-          path: pythia_metrics.csv
+          name: pythia-backtest
+          path: |
+            pythia_metrics.csv
+            backtest.json
+            backtest_predictions.csv
+            dynamics_panel.csv
+            dynamics_full.json

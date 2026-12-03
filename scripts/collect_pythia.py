@@ -1,34 +1,60 @@
-"""Collect existing Pythia benchmark results without GPU inference."""
-import json, csv, urllib.request, re, sys
-ROOT = "https://api.github.com/repos/EleutherAI/pythia"
-def get(url):
-    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent":"intelligence-horizon"}), timeout=60) as r:
-        return json.load(r)
-def main():
-    sha = get(ROOT+"/commits/main")["sha"]
-    tree = get(ROOT+"/git/trees/"+sha+"?recursive=1")
-    if tree.get("truncated"):
-        raise RuntimeError("Incomplete source tree")
-    paths = [x["path"] for x in tree["tree"] if x["path"].startswith("evals/pythia-v1/") and x["path"].endswith(".json")]
-    if not paths:
-        raise RuntimeError("No evaluation JSON files found")
-    count = 0
-    with open(sys.argv[1] if len(sys.argv)>1 else "pythia_metrics.csv","w",newline="") as f:
-        w=csv.writer(f)
-        w.writerow(["source_sha","source_path","model","step","task","metric","value"])
-        for path in paths:
-            step=re.search(r"step[_-]?(\d+)",path)
-            if not step:
+"""Normalize the official Pythia v1 benchmark files from a local Git checkout."""
+import argparse
+import csv
+import json
+import math
+from pathlib import Path
+import re
+import subprocess
+
+def collect(root):
+    sha = subprocess.check_output(["git", "-C", str(root), "rev-parse", "HEAD"], text=True).strip()
+    base = root / "evals" / "pythia-v1"
+    files = sorted(base.rglob("*.json"))
+    if not files:
+        raise ValueError(f"No JSON files under {base}")
+    rows = {}
+    ignored = []
+    for path in files:
+        rel = path.relative_to(base)
+        model = rel.parts[0]
+        step = re.search(r"step[_-]?(\d+)", str(rel), re.I)
+        shot = re.search(r"(?<!\d)([05])[-_]?shot", str(rel), re.I)
+        if not shot:
+            word = re.search(r"(zero|five)[-_]shot", str(rel), re.I)
+            shots = {"zero": 0, "five": 5}[word[1].lower()] if word else None
+        else:
+            shots = int(shot[1])
+        if not step or shots is None:
+            ignored.append(str(rel))
+            continue
+        obj = json.loads(path.read_text())
+        for task, metrics in obj.get("results", {}).items():
+            if not isinstance(metrics, dict):
                 continue
-            obj=get("https://raw.githubusercontent.com/EleutherAI/pythia/"+sha+"/"+path)
-            for task, metrics in obj.get("results",{}).items():
-                if isinstance(metrics,dict):
-                    for metric,value in metrics.items():
-                        if isinstance(value,(int,float)) and not isinstance(value,bool):
-                            w.writerow([sha,path,path.split("/")[2],int(step.group(1)),task,metric,value])
-                            count+=1
-    if not count:
-        raise RuntimeError("No numeric metrics extracted; inspect upstream schema")
-    print(f"Collected {count} metric observations from {sha}")
-if __name__=="__main__":
+            for metric, value in metrics.items():
+                if type(value) not in (int, float) or not math.isfinite(value):
+                    continue
+                key = (model, int(step[1]), shots, task, metric)
+                if key in rows and rows[key][-1] != value:
+                    raise ValueError(f"Conflicting duplicate observation {key}")
+                rows[key] = (sha, str(path.relative_to(root)), *key, value)
+    print(f"Source {sha}: {len(files)} files, {len(ignored)} unparsed paths, {len(rows)} metric observations")
+    if ignored:
+        print("Example skipped paths:", ignored[:10])
+    if not rows:
+        raise ValueError("No metrics extracted")
+    return rows.values()
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("root", type=Path)
+    p.add_argument("output", type=Path)
+    args = p.parse_args()
+    with args.output.open("w", newline="") as f:
+        writer = csv.writer(f)
+        writer.writerow(["source_sha", "source_path", "model", "step", "shots", "task", "metric", "value"])
+        writer.writerows(collect(args.root))
+
+if __name__ == "__main__":
     main()

@@ -1,0 +1,66 @@
+name: Cadence factorial and RL coordinate coverage
+on:
+  pull_request:
+    paths:
+      - 'scripts/cadence_factorial.py'
+      - 'scripts/rl_math_coordinate_audit.py'
+      - '.github/workflows/cadence-and-math-coverage.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.3.5
+      - uses: actions/download-artifact@v4
+        with:
+          name: conditional-prerequisites
+          run-id: 46635738433
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: zgcm-backtest
+          run-id: 46636082969
+          github-token: ${{ github.token }}
+      - run: |
+          python scripts/cadence_factorial.py olmo_common_support.json zgcm_backtest.json cadence_factorial.json
+          python scripts/cadence_factorial.py olmo_common_support.json zgcm_backtest.json repeat.json
+          cmp cadence_factorial.json repeat.json
+          python - <<'PY'
+          import json, math
+          f=json.load(open('cadence_factorial.json'))['fits']
+          for direction, counts, expected in [('olmo->zgcm',(26,26),[.583410509,.574051729,.536867503,.541851562,.537243158,.542328041]),('zgcm->olmo',(29,183),[.726550893,.702488641,.507084024,.506893990,.506793731,.506449207])]:
+              for name, val in zip(('raw_absolute','raw_relative','dense_absolute','dense_relative','grid_absolute','grid_relative'),expected):
+                  r=f[direction][name]
+                  assert (r['n_train'],r['n_test'])==counts
+                  assert math.isclose(r['audit']['metrics']['static']['macro'],val,abs_tol=1e-8,rel_tol=0)
+          PY
+          sha256sum cadence_factorial.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cadence-factorial
+          path: cadence_factorial.json
+  math-coverage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python scripts/rl_math_coordinate_audit.py rl_math_coordinate_audit.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rl-math-coordinate-audit
+          path: rl_math_coordinate_audit.json
+          if-no-files-found: error

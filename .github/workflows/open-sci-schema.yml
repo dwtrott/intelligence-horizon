@@ -1,0 +1,79 @@
+name: Open-sci score availability gate
+on:
+  pull_request:
+    paths:
+      - .github/workflows/open-sci-schema.yml
+permissions:
+  contents: read
+jobs:
+  schema:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/open_sci_log_inventory.py
+      - run: |
+          python3 - <<'PY'
+          import json, pathlib, re, tarfile, urllib.request, urllib.parse
+          from collections import Counter
+          patterns = {
+              "arc_challenge": rb'arc[-_ ]challenge',
+              "arc_easy": rb'arc[-_ ]easy',
+              "piqa": rb'\bpiqa\b',
+              "openbookqa": rb'openbookqa',
+              "winogrande": rb'winogrande',
+              "mmlu": rb'\bmmlu\b',
+              "gsm8k": rb'gsm8k',
+              "math500": rb'math[-_ ]?500',
+              "validation_loss": rb'validation.{0,40}loss|lm loss value',
+              "training_lm_loss": rb'lm loss\s*:',
+              "consumed_samples": rb'consumed samples\s*:',
+          }
+          patterns = {k: re.compile(v, re.I) for k,v in patterns.items()}
+          counts = Counter()
+          files = Counter()
+          with tarfile.open("open_sci_logs.tar.gz", "r|gz") as z:
+              for m in z:
+                  if not m.isfile() or not m.name.endswith(".out"):
+                      continue
+                  f = z.extractfile(m)
+                  seen = set()
+                  for line in f:
+                      for k, pat in patterns.items():
+                          if pat.search(line):
+                              counts[k] += 1
+                              seen.add(k)
+                  files.update(seen)
+          def get(url):
+              with urllib.request.urlopen(url, timeout=12) as r:
+                  return json.loads(r.read(3_000_001))
+          probes = []
+          for scale in ["0.13b", "0.4b", "1.3b", "1.7b"]:
+              repo = f"open-sci/open-sci-ref-v0.01-{scale}-dclm-300B-4096"
+              base = "https://huggingface.co/api/models/" + repo
+              try:
+                  refs = get(base + "/refs")
+                  branches = sorted((b for b in refs["branches"] if re.fullmatch(r"iter_\d+", b["name"])),
+                                    key=lambda b:int(b["name"].split("_")[1]))
+                  selected = [branches[i] for i in sorted({0,len(branches)//2,len(branches)-1})] if branches else []
+                  selected += [b for b in refs["branches"] if b["name"]=="main"]
+                  for b in selected:
+                      entry = {"repo":repo,"branch":b["name"],"revision":b["targetCommit"],"checkpoint_branches":len(branches)}
+                      try:
+                          tree = get(base + "/tree/" + urllib.parse.quote(b["targetCommit"],safe="") + "?recursive=true")
+                          entry["paths"] = [x["path"] for x in tree]
+                      except Exception as e:
+                          entry["error"] = type(e).__name__ + ": " + str(e)
+                      probes.append(entry)
+              except Exception as e:
+                  probes.append({"repo":repo,"error":type(e).__name__ + ": " + str(e)})
+          result={"marker_lines":dict(counts),"marker_files":dict(files),"probes":probes,
+                  "numeric_outcomes_exported":False}
+          pathlib.Path("open_sci_schema.json").write_text(json.dumps(result,sort_keys=True,indent=2)+"\n")
+          print(json.dumps({"marker_files":dict(files),"probes":len(probes),"errors":sum("error" in p for p in probes)},sort_keys=True))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: open-sci-schema
+          path: open_sci_schema.json
+          if-no-files-found: error

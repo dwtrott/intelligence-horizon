@@ -1,0 +1,41 @@
+name: Independent pretraining metadata gate
+# Public projects linked from upstream Amber, Crystal and Marin model documentation.
+# No GPU, inference, credentials, score values or paid runners.
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/independent-pretraining-metadata.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Score-blind metadata
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import json,pathlib,concurrent.futures
+          import probe_olmo_public as probe
+          probe.QUERY=probe.QUERY.replace(" summaryMetrics","")
+          projects=[("llm360","Amber"),("llm360","CrystalCoder"),("stanford-mercury","marin")]
+          with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+              data=list(pool.map(lambda p:probe.inventory(*p),projects))
+          out=dict(scope="metadata only; incomplete inventory is not evidence of absence; lineage and metric definitions not verified",projects=data)
+          pathlib.Path("independent_pretraining_metadata.json").write_text(json.dumps(out,indent=2)+"\n")
+          for p in data:
+              print(p["entity"],p["project"],p["status"],len(p["runs"]),p.get("error",""))
+              for r in p["runs"]:
+                  keys=[k for k in r["history_keys"] if any(t in k.lower() for t in ("gsm","math","aime","arc","hellaswag","mmlu","loss","token","flop","step","timestamp")) and not k.startswith("system/")]
+                  if keys:
+                      print(json.dumps(dict(project=p["project"],id=r["id"],name=r["name"],group=r["group"],lines=r["history_line_count"],keys=keys),sort_keys=True))
+          if all(p["status"]=="access_or_schema_error" for p in data): raise RuntimeError("all projects failed")
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: independent-pretraining-metadata
+          path: independent_pretraining_metadata.json
+          if-no-files-found: warn

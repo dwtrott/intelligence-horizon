@@ -1,0 +1,34 @@
+name: Ada frozen raw-score held-out evaluation
+on:
+  pull_request:
+    paths:
+      - 'scripts/ada_raw_heldout.py'
+      - '.github/workflows/ada-raw-heldout.yml'
+permissions:
+  contents: read
+jobs:
+  heldout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        run: [grpo_n32, reinforce_ada_n8_normstdtrue]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install frozen numerical dependency
+        run: python -m pip install numpy==2.3.5
+      - name: Reverify pinned metadata
+        run: python scripts/ada_raw_coverage_gate.py coverage.json
+      - name: Score frozen held-out origins without fitting
+        run: python scripts/ada_raw_heldout.py coverage.json results/ada_raw_frozen_fit.json "${{ matrix.run }}" heldout.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ada-test-${{ matrix.run }}
+          path: heldout.json
+          if-no-files-found: error
+          retention-days: 30

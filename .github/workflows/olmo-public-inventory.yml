@@ -1,0 +1,23 @@
+name: Olmo public history inventory
+on:
+  pull_request:
+    paths:
+      - 'scripts/probe_olmo_public.py'
+      - '.github/workflows/olmo-public-inventory.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python scripts/probe_olmo_public.py olmo_public_inventory.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: olmo-public-inventory
+          path: olmo_public_inventory.json

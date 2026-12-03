@@ -1,0 +1,28 @@
+name: DataDecide external validation
+on:
+  pull_request:
+    paths:
+      - 'scripts/datadecide_backtest.py'
+      - '.github/workflows/datadecide-backtest.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  external:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==1.26.4 scipy==1.14.1 pyarrow==18.1.0
+      - run: python scripts/datadecide_backtest.py datadecide_backtest.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: datadecide-backtest
+          path: datadecide_backtest.json
+          if-no-files-found: error

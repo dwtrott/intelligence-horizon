@@ -1,0 +1,23 @@
+name: Olmo RL metadata gate
+on:
+  pull_request:
+    paths:
+      - 'scripts/probe_olmo_rl.py'
+      - '.github/workflows/olmo-rl-metadata.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  metadata:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python scripts/probe_olmo_rl.py olmo_rl_metadata.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: olmo-rl-metadata
+          path: olmo_rl_metadata.json

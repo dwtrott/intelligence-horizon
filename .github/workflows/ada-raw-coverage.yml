@@ -1,0 +1,24 @@
+name: Ada raw-only metadata coverage
+on:
+  pull_request:
+    paths:
+      - 'scripts/ada_raw_coverage_gate.py'
+      - '.github/workflows/ada-raw-coverage.yml'
+      - 'results/reinforce_ada_frozen_manifest.json'
+permissions:
+  contents: read
+jobs:
+  metadata:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - name: Audit frozen paths (metadata only)
+        run: python scripts/ada_raw_coverage_gate.py ada_raw_coverage.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ada-raw-coverage
+          path: ada_raw_coverage.json
+          if-no-files-found: warn
+          retention-days: 30

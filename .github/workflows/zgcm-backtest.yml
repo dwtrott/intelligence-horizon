@@ -1,0 +1,31 @@
+name: ZGCM frozen family replication
+on:
+  pull_request:
+    paths:
+      - 'scripts/zgcm_backtest.py'
+      - 'results/zgcm_frozen_manifest.json'
+      - '.github/workflows/zgcm-backtest.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.3.5
+      - run: |
+          python scripts/zgcm_backtest.py results/zgcm_frozen_manifest.json zgcm_backtest.json
+          python scripts/zgcm_backtest.py results/zgcm_frozen_manifest.json repeat.json >/dev/null
+          cmp zgcm_backtest.json repeat.json
+          sha256sum zgcm_backtest.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: zgcm-backtest
+          path: zgcm_backtest.json

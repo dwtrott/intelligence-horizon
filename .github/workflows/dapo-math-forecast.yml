@@ -1,0 +1,31 @@
+name: DAPO math forecast
+on:
+  pull_request:
+    paths:
+      - 'scripts/dapo_math_forecast.py'
+      - 'results/dapo_math_frozen_protocol.md'
+      - '.github/workflows/dapo-math-forecast.yml'
+permissions:
+  contents: read
+jobs:
+  forecast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.3.5
+      - run: |
+          python scripts/dapo_math_forecast.py dapo_raw.json dapo_results.json fetch
+          python scripts/dapo_math_forecast.py dapo_raw.json dapo_repeat.json replay
+          cmp dapo_results.json dapo_repeat.json
+          sha256sum dapo_raw.json dapo_results.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dapo-math-forecast
+          path: |
+            dapo_raw.json
+            dapo_results.json
+          if-no-files-found: error

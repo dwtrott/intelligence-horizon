@@ -1,0 +1,171 @@
+name: Llama raw format trajectory
+on:
+  pull_request:
+    paths:
+      - .github/workflows/llama-format-trajectory.yml
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - run: |
+          python3 - <<'PY'
+          import collections, fractions, hashlib, json, math, pathlib, random, re, urllib.request
+          from fractions import Fraction
+          REPO="JaeWooShin/Llama-3.2-1B-few-gt-N256-u1-lam5-inverted-wronglabel"
+          REV="eb00a9ccc69a7e4b9370a8c60027771e2c4a5ec0"
+          COUNTS={"inverted":[67,129,143,145,136,148,141,151,148,143,146,148,149],"wronglabel":[71,74,69,83,88,71,86,93,93,99,91,98,97]}
+          STEPS=list(range(0,301,25))
+          def get(url,cap):
+              with urllib.request.urlopen(url,timeout=45) as r: b=r.read(cap+1)
+              assert len(b)<=cap
+              return b
+          def sha(b): return hashlib.sha256(b).hexdigest()
+          def blob(b): return hashlib.sha1(b"blob "+str(len(b)).encode()+b"\0"+b).hexdigest()
+          def key(prompt,gold): return sha(json.dumps([prompt,gold],ensure_ascii=False,separators=(",",":")).encode())
+          def normalized(prompt):
+              a,sep,b=prompt.partition("user\n\n")
+              assert sep
+              dates=re.findall(r"(?m)^Today Date: ([^\n]+)$",a)
+              assert len(dates)==1
+              return re.sub(r"(?m)^Today Date: [^\n]+$","Today Date: [NORMALIZED]",a)+sep+b,dates[0]
+          def number(s):
+              if not isinstance(s,str) or len(s)>200: return None
+              s=s.strip().replace(r"\left","").replace(r"\right","")
+              for l,r in [("$$","$$"),("$","$"),(r"\(",r"\)"),(r"\[",r"\]")]:
+                  if s.startswith(l) and s.endswith(r) and len(s)>len(l)+len(r):
+                      s=s[len(l):-len(r)].strip();break
+              s=s.replace(" ","").replace("\u2212","-")
+              m=re.fullmatch(r"(-?)\\(?:d|t)?frac\{([+-]?\d+)\}\{([+-]?\d+)\}",s)
+              if m:
+                  try:return (-1 if m[1] else 1)*Fraction(int(m[2]),int(m[3]))
+                  except (ValueError,ZeroDivisionError):return None
+              if not re.fullmatch(r"[+-]?(?:\d+(?:\.\d+)?|\.\d+)(?:/[+-]?\d+)?",s):return None
+              try:return Fraction(s)
+              except (ValueError,ZeroDivisionError):return None
+          def goldnum(g):
+              vals=g if isinstance(g,list) else [g]
+              n=[number(v) for v in vals]
+              return n[0] if n and n[0] is not None and all(x==n[0] for x in n) else None
+          def explicit(out):
+              lines=[x.strip() for x in out.splitlines() if x.strip()]
+              if not lines:return None
+              s=lines[-1].replace("**","").replace("__","").strip()
+              m=re.fullmatch(r"(?i)(?:final\s+answer\s*[:=]|answer\s*[:=]|the\s+(?:final\s+)?answer\s+is\s+)(.+)",s)
+              if not m:return None
+              return number(m[1].strip().removesuffix(".").strip())
+          def lastbox(out):
+              i=out.rfind(r"\boxed{")
+              if i<0:return None
+              j=i+7; depth=1
+              for k in range(j,len(out)):
+                  if out[k]=="{":depth+=1
+                  elif out[k]=="}":depth-=1
+                  if depth==0:return number(out[j:k])
+              return None
+          assert number(r"$-\frac{2}{4}$")==Fraction(-1,2)
+          assert explicit("reason\n**Final answer:** $0.5$.")==Fraction(1,2)
+          assert explicit("we tried 1/2") is None
+          assert lastbox(r"work \boxed{\frac{1}{2}}")==Fraction(1,2)
+          assert lastbox(r"\boxed{1} then \boxed{2}")==2
+          assert number("2/0") is None and number("2 or 3") is None
+          def mean(xs):return sum(xs)/len(xs)
+          def summarize(vals):
+              n=len(vals); y=sum(x[0] for x in vals)/n;c=sum(x[1] for x in vals)/n
+              assert c>0 and all(not a or b for a,b,*_ in vals)
+              # known strict grading on marker subset, explicit rational diagnostic elsewhere
+              um=sum(not b and v==1 for a,b,g,v,w in vals)
+              uw=sum(not b and v==0 for a,b,g,v,w in vals)
+              ue=sum(not b and g for a,b,g,v,w in vals)
+              bc=collections.Counter(str((a,w)) for a,b,g,v,w in vals if b and w is not None)
+              return dict(n=n,y=y,c=c,q=y/c,unboxed_numeric_gold=ue,unboxed_explicit_match=um,unboxed_explicit_mismatch=uw,unboxed_unresolved=round(n*(1-c))-um-uw,boxed_numeric_concordance=dict(bc),bounds=[y,y+1-c],numeric_assisted_bounds=[y+um/n,y+1-c-uw/n])
+          def decomp(a,b):
+              dc=b["c"]-a["c"];dq=b["q"]-a["q"];dy=b["y"]-a["y"]
+              ct=dc*(a["q"]+b["q"])/2;qt=dq*(a["c"]+b["c"])/2
+              assert abs(dy-ct-qt)<1e-12
+              return dict(delta_y=dy,coverage=ct,conditional=qt,change_bounds=[b["bounds"][0]-a["bounds"][1],b["bounds"][1]-a["bounds"][0]],numeric_change_bounds=[b["numeric_assisted_bounds"][0]-a["numeric_assisted_bounds"][1],b["numeric_assisted_bounds"][1]-a["numeric_assisted_bounds"][0]])
+          # OLS endpoint weights for x=-4,-3,-2,-1,0; solve normal equations independently.
+          def fit(y):
+              t=list(range(-4,1));X=[[1,x,x*x] for x in t]
+              a=[[sum(r[i]*r[j] for r in X) for j in range(3)]+[sum(r[i]*v for r,v in zip(X,y))] for i in range(3)]
+              for i in range(3):
+                  p=a[i][i];a[i]=[v/p for v in a[i]]
+                  for k in range(3):
+                      if k!=i:
+                          d=a[k][i];a[k]=[v-d*w for v,w in zip(a[k],a[i])]
+              return [a[0][-1],a[1][-1],2*a[2][-1]]
+          assert all(abs(a-b)<1e-10 for a,b in zip(fit([x*x+2*x+3 for x in range(-4,1)]),[3,2,2]))
+          def metrics(rows):
+              if not rows:return {}
+              result={}
+              for name in rows[0]["pred"]:
+                  ps=[max(1e-6,min(1-1e-6,r["pred"][name])) for r in rows];ys=[r["y"] for r in rows]
+                  err=[p-y for p,y in zip(ps,ys)];bins=[0.]*10
+                  for p,e in zip(ps,err):bins[min(9,int(10*p))]+=e/len(rows)
+                  result[name]=dict(log_loss=mean([-y*math.log(p)-(1-y)*math.log1p(-p) for p,y in zip(ps,ys)]),squared_error=mean([e*e for e in err]),bias=mean(err),ece=sum(map(abs,bins)))
+              return result
+          def boot(a,b):
+              rng=random.Random(20261202);n=len(a);s=[]
+              for _ in range(2000):
+                  ix=[rng.randrange(n) for _ in range(n)]
+                  y0=mean([a[i][0] for i in ix]);c0=mean([a[i][1] for i in ix])
+                  y1=mean([b[i][0] for i in ix]);c1=mean([b[i][1] for i in ix])
+                  q0=y0/c0;q1=y1/c1
+                  s.append([y1-y0,(c1-c0)*(q0+q1)/2,(q1-q0)*(c0+c1)/2])
+              return {k:[sorted(z)[49],sorted(z)[1949]] for k,z in zip(["delta_y","coverage","conditional"],zip(*s))}
+          report={"repo":REPO,"revision":REV,"arms":{}}
+          reference=None;exactref=None
+          for arm,counts in COUNTS.items():
+              tree=json.loads(get(f"https://huggingface.co/api/models/{REPO}/tree/{REV}/{arm}/validation",1_000_000))
+              inventory={r["path"]:r for r in tree if r["type"]=="file"}
+              armrows=[];checkpoints=[];derivatives=[]
+              for step,count in zip(STEPS,counts):
+                  path=f"{arm}/validation/{step}.jsonl";meta=inventory[path]
+                  raw=get(f"https://huggingface.co/{REPO}/resolve/{REV}/{path}",2_000_000)
+                  assert len(raw)==meta["size"] and blob(raw)==meta["oid"],(path,meta)
+                  rows=[json.loads(l) for l in raw.splitlines() if l.strip()]
+                  assert len(rows)==500 and all(r["step"]==step and type(r["acc"]) is bool for r in rows)
+                  assert sum(r["acc"] for r in rows)==count
+                  keys={};dates=collections.Counter();exact=set();gtypes=collections.Counter()
+                  for r in rows:
+                      prompt,date=normalized(r["input"]);dates[date]+=1
+                      k=key(prompt,r["gts"]);assert k not in keys
+                      exact.add(key(r["input"],r["gts"]));gtypes[type(r["gts"]).__name__]+=1
+                      g=goldnum(r["gts"]);marker=r"\boxed{" in r["output"]
+                      v=explicit(r["output"]) if not marker else None
+                      w=lastbox(r["output"]) if marker else None
+                      keys[k]=(r["acc"],marker,g is not None,None if g is None or v is None else int(g==v),None if g is None or w is None else int(g==w))
+                  if reference is None:reference=sorted(keys);exactref=exact
+                  assert sorted(keys)==reference,(arm,step,len(set(keys)&set(reference)))
+                  vals=[keys[k] for k in reference];armrows.append(vals)
+                  checkpoints.append(dict(step=step,sha256=sha(raw),git_blob=blob(raw),bytes=len(raw),dates=dict(dates),gold_types=dict(gtypes),exact_prompt_matches=len(exact&exactref),**summarize(vals)))
+                  if len(checkpoints)>=5:
+                      hist=checkpoints[-5:];y,c,q=[fit([r[k] for r in hist]) for k in ["y","c","q"]]
+                      derivatives.append(dict(step=step,strict=y,coverage=c,conditional=q,product_velocity=c[1]*q[0]+c[0]*q[1],product_acceleration=c[2]*q[0]+2*c[1]*q[1]+c[0]*q[2]))
+              forecasts={}
+              for h in [1,2]:
+                  rr=[];last=-1
+                  for i in range(4,13-h):
+                      hist=checkpoints[i-4:i+1];p={}
+                      for k in ["y","c","q"]:
+                          p[k+"_persistence"]=hist[-1][k]
+                          for w in [3,5]:p[k+"_mean"+str(w)]=mean([r[k] for r in hist[-w:]])
+                      preds={k[2:]:v for k,v in p.items() if k.startswith("y_")}
+                      for w in ["persistence","mean3","mean5"]:preds["product_"+w]=p["c_"+w]*p["q_"+w]
+                      disjoint=i-4>last
+                      if disjoint:last=i+h
+                      rr.append(dict(origin=STEPS[i],dest=STEPS[i+h],y=checkpoints[i+h]["y"],c=checkpoints[i+h]["c"],q=checkpoints[i+h]["q"],pred=preds,component_pred=p,disjoint=disjoint))
+                  forecasts[str(h*25)]=dict(rows=rr,strict_metrics=metrics(rr),disjoint_metrics=metrics([r for r in rr if r["disjoint"]]))
+              report["arms"][arm]=dict(checkpoints=checkpoints,adjacent=[decomp(a,b) for a,b in zip(checkpoints,checkpoints[1:])],endpoint=decomp(checkpoints[0],checkpoints[-1]),first_25=decomp(checkpoints[0],checkpoints[1]),endpoint_bootstrap=boot(armrows[0],armrows[-1]),derivatives=derivatives,forecasts=forecasts)
+          report["pooled_forecasts"]={str(h):metrics([r for a in report["arms"].values() for r in a["forecasts"][str(h)]["rows"]]) for h in [25,50]}
+          pathlib.Path("llama_format_trajectory.json").write_text(json.dumps(report,sort_keys=True,indent=2)+"\n")
+          print("FULL_REPORT "+json.dumps(report,separators=(",",":"),sort_keys=True))
+          
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: llama-format-trajectory
+          path: llama_format_trajectory.json
+          retention-days: 90
