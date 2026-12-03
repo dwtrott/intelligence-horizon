@@ -1,0 +1,929 @@
+{
+  "source_run": 47007009630,
+  "source_job": 143914734559,
+  "artifact_id": 15672986287,
+  "artifact_digest": "sha256:c7d63e48bc7c895a2ae8bf379e36b194d38cc128d6b86634c9da4205123817fd",
+  "source": "reconstructed from verified runner stdout; artifact digest is GitHub-reported, not independently downloaded",
+  "returned_records": 53,
+  "candidate_records": 50,
+  "counts": {
+    "OLMo": {
+      "records": 15,
+      "math_gsm_training_keys": 6,
+      "eval_math_key": 0,
+      "aime_key": 0
+    },
+    "Qwen": {
+      "records": 10,
+      "math_gsm_training_keys": 0,
+      "eval_math_key": 4,
+      "aime_key": 0
+    },
+    "Llama/Tulu": {
+      "records": 25,
+      "math_gsm_training_keys": 18,
+      "eval_math_key": 0,
+      "aime_key": 0
+    }
+  },
+  "rows": [
+    {
+      "group": null,
+      "history_line_count": 1000,
+      "id": "k34ppe9q",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "train_loss",
+        "training_step"
+      ],
+      "name": "olmo_1b_dpo"
+    },
+    {
+      "group": null,
+      "history_line_count": 1000,
+      "id": "mihc7mab",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "total_tokens",
+        "total_tokens_including_padding",
+        "train_loss"
+      ],
+      "name": "olmo_1b_sft"
+    },
+    {
+      "group": null,
+      "history_line_count": 25584,
+      "id": "im4iixm3",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "eval/objective/math_correct_rate",
+        "eval/objective/math_reward",
+        "global_step",
+        "loss/kl_avg",
+        "loss/policy_avg",
+        "loss/total_avg",
+        "loss/value",
+        "objective/math_correct_rate",
+        "objective/math_reward",
+        "policy_optimizer_step",
+        "tokens_per_second",
+        "training_step",
+        "val/num_total_tokens",
+        "value_optimizer_step"
+      ],
+      "name": "qwen2.5_7b_ppo_fast_zero_orz__3__1746854077"
+    },
+    {
+      "group": null,
+      "history_line_count": 55552,
+      "id": "b9n1nyow",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "eval/objective/MATH_correct_rate",
+        "eval/objective/MATH_reward",
+        "global_step",
+        "loss/kl_avg",
+        "loss/policy_avg",
+        "loss/total_avg",
+        "loss/value",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "policy_optimizer_step",
+        "tokens_per_second",
+        "training_step",
+        "val/num_total_tokens",
+        "value_optimizer_step"
+      ],
+      "name": "qwen2.5_3b_grpo_fast_zero__3__1746796823"
+    },
+    {
+      "group": null,
+      "history_line_count": 1313,
+      "id": "a2bqwng0",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "eval/objective/MATH_correct_rate",
+        "eval/objective/MATH_reward",
+        "global_step",
+        "loss/kl_avg",
+        "loss/policy_avg",
+        "loss/total_avg",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "tokens_per_second",
+        "training_step",
+        "val/num_total_tokens"
+      ],
+      "name": "qwen2.5_3b_grpo_fast_zero__1__1746796540"
+    },
+    {
+      "group": null,
+      "history_line_count": 32734,
+      "id": "za26yuoc",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "eval/objective/math_correct_rate",
+        "eval/objective/math_reward",
+        "global_step",
+        "loss/kl_avg",
+        "loss/policy_avg",
+        "loss/total_avg",
+        "loss/value",
+        "objective/math_correct_rate",
+        "objective/math_reward",
+        "policy_optimizer_step",
+        "tokens_per_second",
+        "training_step",
+        "val/num_total_tokens",
+        "value_optimizer_step"
+      ],
+      "name": "qwen2.5_7b_ppo_fast_zero_orz__3__1746542044"
+    },
+    {
+      "group": null,
+      "history_line_count": 7057,
+      "id": "olbhcr5p",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "objective/math_correct_rate",
+        "objective/math_reward",
+        "tokens_per_second",
+        "training_step",
+        "val/num_total_tokens"
+      ],
+      "name": "qwen2.5_32b_grpo_fast_zero__1__1743196791"
+    },
+    {
+      "group": null,
+      "history_line_count": 29484,
+      "id": "gnvgsacw",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "tokens_per_second",
+        "training_step",
+        "val/num_total_tokens"
+      ],
+      "name": "llama3_1_8b_grpo_fast_zero_orz__3__1743195677"
+    },
+    {
+      "group": null,
+      "history_line_count": 29484,
+      "id": "gwn1i30n",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "objective/math_correct_rate",
+        "objective/math_reward",
+        "tokens_per_second",
+        "training_step",
+        "val/num_total_tokens"
+      ],
+      "name": "qwen2.5_7b_grpo_fast_zero_orz__3__1743183308"
+    },
+    {
+      "group": null,
+      "history_line_count": 156444,
+      "id": "hlinfgvw",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "tokens_per_second",
+        "training_step",
+        "val/num_total_tokens"
+      ],
+      "name": "qwen2.5_7b_grpo_fast_zero__1__1743182408"
+    },
+    {
+      "group": null,
+      "history_line_count": 31465,
+      "id": "f6kx5s0l",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "tokens_per_second",
+        "training_step",
+        "val/num_total_tokens"
+      ],
+      "name": "olmo2_13b_grpo_fast_zero__1__1743167877"
+    },
+    {
+      "group": null,
+      "history_line_count": 31465,
+      "id": "k9vp0bo5",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "tokens_per_second",
+        "training_step",
+        "val/num_total_tokens"
+      ],
+      "name": "olmo2_7b_grpo_fast_zero__1__1743127577"
+    },
+    {
+      "group": null,
+      "history_line_count": 90150,
+      "id": "8id9x6f7",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "loss/value_avg",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "objective/gsm8k_correct_rate",
+        "objective/gsm8k_reward",
+        "training_step",
+        "val/num_stop_token_ids",
+        "val/stop_token_rate"
+      ],
+      "name": "tulu3_8b_ppo__1__1743084799"
+    },
+    {
+      "group": null,
+      "history_line_count": 26932,
+      "id": "e5e33952",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "total_tokens",
+        "total_tokens_including_padding",
+        "train_loss"
+      ],
+      "name": "olmo2_13b_sft__8__1743080991"
+    },
+    {
+      "group": null,
+      "history_line_count": 6734,
+      "id": "wqktdesf",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "total_tokens",
+        "total_tokens_including_padding",
+        "train_loss"
+      ],
+      "name": "olmo2_32b_sft__8__1742691868"
+    },
+    {
+      "group": null,
+      "history_line_count": 70409,
+      "id": "5c1j91sj",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "objective/gsm8k_correct_rate",
+        "objective/gsm8k_reward",
+        "tokens_per_second",
+        "training_step",
+        "val/num_total_tokens"
+      ],
+      "name": "tulu3.1_8b_grpo_fast__40__1742614139"
+    },
+    {
+      "group": null,
+      "history_line_count": 52834,
+      "id": "i922356c",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "objective/gsm8k_correct_rate",
+        "objective/gsm8k_reward",
+        "tokens_per_second",
+        "training_step",
+        "val/num_total_tokens"
+      ],
+      "name": "tulu3.1_8b_grpo_fast__40__1742614096"
+    },
+    {
+      "group": null,
+      "history_line_count": 14678,
+      "id": "v03nj4d2",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "total_tokens",
+        "total_tokens_including_padding",
+        "train_loss"
+      ],
+      "name": "tulu3_8b_sft__1__1742613803"
+    },
+    {
+      "group": null,
+      "history_line_count": 528,
+      "id": "tyfe1095",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "train_loss",
+        "training_step"
+      ],
+      "name": "tulu3_8b_dpo__1__1742613782"
+    },
+    {
+      "group": null,
+      "history_line_count": 8336,
+      "id": "fis9if6d",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "train/rm/loss"
+      ],
+      "name": "tulu3_8b_rm__8__1742526450"
+    },
+    {
+      "group": null,
+      "history_line_count": 86027,
+      "id": "gqvpv3tb",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "objective/gsm8k_correct_rate",
+        "objective/gsm8k_reward",
+        "training_step",
+        "val/num_stop_token_ids",
+        "val/stop_token_rate"
+      ],
+      "name": "olmo2_13b_grpo__1__1742390470"
+    },
+    {
+      "group": null,
+      "history_line_count": 86027,
+      "id": "i97jizx4",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "objective/gsm8k_correct_rate",
+        "objective/gsm8k_reward",
+        "training_step",
+        "val/num_stop_token_ids",
+        "val/stop_token_rate"
+      ],
+      "name": "olmo2_13b_grpo__1__1742390406"
+    },
+    {
+      "group": null,
+      "history_line_count": 86027,
+      "id": "y8or3qle",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "objective/gsm8k_correct_rate",
+        "objective/gsm8k_reward",
+        "training_step",
+        "val/num_stop_token_ids",
+        "val/stop_token_rate"
+      ],
+      "name": "olmo2_13b_grpo__1__1742390389"
+    },
+    {
+      "group": null,
+      "history_line_count": 70409,
+      "id": "jq5myyij",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "objective/gsm8k_correct_rate",
+        "objective/gsm8k_reward",
+        "tokens_per_second",
+        "training_step",
+        "val/num_total_tokens"
+      ],
+      "name": "tulu3.1_8b_grpo_fast__1__1742388633"
+    },
+    {
+      "group": null,
+      "history_line_count": 86027,
+      "id": "mp5708ql",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "objective/gsm8k_correct_rate",
+        "objective/gsm8k_reward",
+        "training_step",
+        "val/num_stop_token_ids",
+        "val/stop_token_rate"
+      ],
+      "name": "olmo2_7b_grpo__1__1742386165"
+    },
+    {
+      "group": null,
+      "history_line_count": 86027,
+      "id": "iun96448",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "objective/gsm8k_correct_rate",
+        "objective/gsm8k_reward",
+        "training_step",
+        "val/num_stop_token_ids",
+        "val/stop_token_rate"
+      ],
+      "name": "olmo2_7b_grpo__1__1742356692"
+    },
+    {
+      "group": null,
+      "history_line_count": 86027,
+      "id": "clovfibx",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "objective/gsm8k_correct_rate",
+        "objective/gsm8k_reward",
+        "training_step",
+        "val/num_stop_token_ids",
+        "val/stop_token_rate"
+      ],
+      "name": "olmo2_7b_grpo__1__1742356625"
+    },
+    {
+      "group": null,
+      "history_line_count": 52834,
+      "id": "d0o4cjq4",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "objective/gsm8k_correct_rate",
+        "objective/gsm8k_reward",
+        "tokens_per_second",
+        "training_step",
+        "val/num_total_tokens"
+      ],
+      "name": "tulu3.1_8b_grpo_fast__1__1742354565"
+    },
+    {
+      "group": null,
+      "history_line_count": 2905,
+      "id": "r6p45a8i",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "train_loss",
+        "training_step"
+      ],
+      "name": "olmo2_7b_dpo__42__1742349215"
+    },
+    {
+      "group": null,
+      "history_line_count": 2905,
+      "id": "wc3qtn8p",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "train_loss",
+        "training_step"
+      ],
+      "name": "olmo2_13b_dpo__8__1742335131"
+    },
+    {
+      "group": null,
+      "history_line_count": 13466,
+      "id": "6hd4un56",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "total_tokens",
+        "total_tokens_including_padding",
+        "train_loss"
+      ],
+      "name": "olmo2_7b_sft__8__1742334883"
+    },
+    {
+      "group": null,
+      "history_line_count": 31465,
+      "id": "bye781f7",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "tokens_per_second",
+        "training_step",
+        "val/num_total_tokens"
+      ],
+      "name": "qwen2.5_7b_grpo_fast_zero__1__1742275545"
+    },
+    {
+      "group": null,
+      "history_line_count": 190238,
+      "id": "du565ub1",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "training_step",
+        "val/num_stop_token_ids",
+        "val/stop_token_rate"
+      ],
+      "name": "qwen2.5_7b_grpo_zero__1__1742268911"
+    },
+    {
+      "group": null,
+      "history_line_count": 7274,
+      "id": "8terr2q4",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "objective/gsm8k_correct_rate",
+        "objective/gsm8k_reward",
+        "tokens_per_second",
+        "training_step",
+        "val/num_total_tokens"
+      ],
+      "name": "tulu3.1_8b_grpo_fast__3__1742248474"
+    },
+    {
+      "group": null,
+      "history_line_count": 16927,
+      "id": "r8esu5zn",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "objective/gsm8k_correct_rate",
+        "objective/gsm8k_reward",
+        "tokens_per_second",
+        "training_step",
+        "val/num_total_tokens"
+      ],
+      "name": "tulu3.1_8b_grpo_fast__2__1742248385"
+    },
+    {
+      "group": null,
+      "history_line_count": 17143,
+      "id": "4qpmoqer",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "objective/gsm8k_correct_rate",
+        "objective/gsm8k_reward",
+        "tokens_per_second",
+        "training_step",
+        "val/num_total_tokens"
+      ],
+      "name": "tulu3.1_8b_grpo_fast__3__1742248378"
+    },
+    {
+      "group": null,
+      "history_line_count": 28,
+      "id": "rpcndbxe",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "objective/gsm8k_correct_rate",
+        "objective/gsm8k_reward",
+        "tokens_per_second",
+        "training_step",
+        "val/num_total_tokens"
+      ],
+      "name": "tulu3.1_8b_grpo_fast__1__1742218654"
+    },
+    {
+      "group": null,
+      "history_line_count": 16169,
+      "id": "ysfuryu4",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "objective/gsm8k_correct_rate",
+        "objective/gsm8k_reward",
+        "tokens_per_second",
+        "training_step",
+        "val/num_total_tokens"
+      ],
+      "name": "tulu3.1_8b_grpo_fast_no_weight_decay__1__1742217742"
+    },
+    {
+      "group": null,
+      "history_line_count": 28,
+      "id": "owtuy2f2",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "objective/gsm8k_correct_rate",
+        "objective/gsm8k_reward",
+        "tokens_per_second",
+        "training_step",
+        "val/num_total_tokens"
+      ],
+      "name": "tulu3.1_8b_grpo_fast__1__1742216941"
+    },
+    {
+      "group": null,
+      "history_line_count": 23049,
+      "id": "ns5wtynp",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "objective/gsm8k_correct_rate",
+        "objective/gsm8k_reward",
+        "tokens_per_second",
+        "training_step",
+        "val/num_total_tokens"
+      ],
+      "name": "tulu3.1_8b_grpo_fast_axis_1_mean__1__1742185822"
+    },
+    {
+      "group": null,
+      "history_line_count": 28,
+      "id": "kpzicqbn",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "objective/gsm8k_correct_rate",
+        "objective/gsm8k_reward",
+        "tokens_per_second",
+        "training_step",
+        "val/num_total_tokens"
+      ],
+      "name": "tulu3.1_8b_grpo_fast__1__1742185821"
+    },
+    {
+      "group": null,
+      "history_line_count": 28,
+      "id": "efv570xt",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "objective/gsm8k_correct_rate",
+        "objective/gsm8k_reward",
+        "tokens_per_second",
+        "training_step",
+        "val/num_total_tokens"
+      ],
+      "name": "tulu3.1_8b_grpo_fast__1__1742183155"
+    },
+    {
+      "group": null,
+      "history_line_count": 28,
+      "id": "3sy47yce",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "objective/gsm8k_correct_rate",
+        "objective/gsm8k_reward",
+        "tokens_per_second",
+        "training_step",
+        "val/num_total_tokens"
+      ],
+      "name": "tulu3.1_8b_grpo_fast__1__1742181374"
+    },
+    {
+      "group": null,
+      "history_line_count": 31348,
+      "id": "jf52nt9b",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "tokens_per_second",
+        "training_step",
+        "val/num_total_tokens"
+      ],
+      "name": "qwen2.5_3b_grpo_fast_zero__1__1742180423"
+    },
+    {
+      "group": null,
+      "history_line_count": 0,
+      "id": "q03bzp60",
+      "keys": [],
+      "name": "tulu3.1_8b_grpo_fast__1__1742180403"
+    },
+    {
+      "group": null,
+      "history_line_count": 44367,
+      "id": "agebsj74",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "objective/gsm8k_correct_rate",
+        "objective/gsm8k_reward",
+        "tokens_per_second",
+        "training_step",
+        "val/num_total_tokens"
+      ],
+      "name": "tulu3.1_8b_grpo_fast__1__1742175873"
+    },
+    {
+      "group": null,
+      "history_line_count": 528,
+      "id": "0ocpga9y",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "train_loss",
+        "training_step"
+      ],
+      "name": "tulu3_8b_dpo__8__1742174758"
+    },
+    {
+      "group": null,
+      "history_line_count": 3950,
+      "id": "i3bd4gpi",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "objective/gsm8k_correct_rate",
+        "objective/gsm8k_reward",
+        "tokens_per_second",
+        "training_step",
+        "val/num_total_tokens"
+      ],
+      "name": "tulu3.1_8b_grpo_fast__1__1742168827"
+    },
+    {
+      "group": null,
+      "history_line_count": 14614,
+      "id": "4d2hsmmh",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "total_tokens",
+        "total_tokens_including_padding",
+        "train_loss"
+      ],
+      "name": "tulu3_8b_sft__8__1742149611"
+    },
+    {
+      "group": null,
+      "history_line_count": 85957,
+      "id": "588sp0tu",
+      "keys": [
+        "_step",
+        "_timestamp",
+        "episode",
+        "global_step",
+        "loss/policy_avg",
+        "objective/MATH_correct_rate",
+        "objective/MATH_reward",
+        "objective/gsm8k_correct_rate",
+        "objective/gsm8k_reward",
+        "training_step",
+        "val/num_stop_token_ids",
+        "val/stop_token_rate"
+      ],
+      "name": "tulu3.1_8b_grpo__1__1742149670"
+    }
+  ]
+}
