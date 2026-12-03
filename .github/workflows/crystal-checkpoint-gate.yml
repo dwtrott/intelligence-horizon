@@ -1,0 +1,75 @@
+name: CrystalCoder checkpoint gate
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/crystal-checkpoint-gate.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compare score-blind coordinates with public checkpoint names
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import json, pathlib, urllib.request, re, math, hashlib
+          from concurrent.futures import ThreadPoolExecutor
+          from rl_math_coordinate_audit import audit
+          phases={"1":"6c6fed1d","2":"zpple93c","2a":"30dowpp5","3":"d4v3nj9o","3a":"i8rjok95"}
+          train={"1":"4fmeqn88","2":"kuobsd7p","3":"n4m3v8ka"}
+          metrics={"target":"GSM8K 5 shot","arc_e":"ARC-E 0 shot","hellaswag":"HellaSwag 0 shot","timestamp":"_timestamp"}
+          jobs=[("eval",p,r,metrics) for p,r in phases.items()]+[("train",p,r,{"loss":"loss","timestamp":"_timestamp"}) for p,r in train.items()]
+          def work(job):
+              typ,p,r,m=job
+              result=audit(("llm360","CrystalCoder",r,m))
+              result.update(kind=typ,phase=p)
+              return result
+          with ThreadPoolExecutor(max_workers=4) as pool: runs=list(pool.map(work,jobs))
+          refs={}
+          for name in ("LLM360/Crystal","LLM360/CrystalCoder"):
+              try:
+                  req=urllib.request.Request("https://huggingface.co/api/models/"+name+"/refs",headers={"User-Agent":"intelligence-horizon-coordinate-gate/1"})
+                  with urllib.request.urlopen(req,timeout=20) as f: obj=json.load(f)
+                  refs[name]=[{"name":x["name"],"targetCommit":x.get("targetCommit")} for x in obj.get("branches",[]) if re.fullmatch(r"CrystalCoder_phase[123]a?_checkpoint_[0-9]+",x["name"])]
+              except Exception as exc: refs[name]={"error":type(exc).__name__}
+          summary=[]
+          for r in runs:
+              if r["kind"]!="eval": continue
+              p=r["phase"]
+              a,b=[r["budgets"][str(k)] for k in (2000,4000)]
+              entry={"phase":p,"run":r["run"],"agreement":r.get("agreement")}
+              if "error_type" not in a and "error_type" not in b:
+                  keys=("target","arc_e","hellaswag")
+                  common=sorted(set.intersection(*(set(b[k]["steps"]) for k in keys)))
+                  entry["common"]=common
+                  entry["timestamp_common"]=len(set(common)&set(b["timestamp"]["steps"]))
+                  entry["branch_exact_counts"]={}
+                  for name,rr in refs.items():
+                      if isinstance(rr,list):
+                          steps={int(x["name"].split("_")[-1]) for x in rr if x["name"].startswith("CrystalCoder_phase"+p+"_checkpoint_")}
+                          entry["branch_exact_counts"][name]={"published_steps":len(steps),"exact_matches":len(set(common)&steps)}
+                  tr=next((x for x in runs if x["kind"]=="train" and x["phase"]==p),None)
+                  if tr and "error_type" not in tr["budgets"]["4000"]:
+                      entry["sampled_loss_exact_matches"]=len(set(common)&set(tr["budgets"]["4000"]["loss"]["steps"]))
+                  rows=[(common[i],common[i+2]) for i in range(4,len(common)-2)]
+                  n=math.floor(.6*len(rows))
+                  cutoff=rows[n-1][1] if n else None
+                  test=[x for x in rows[n:] if cutoff is not None and x[0]>=cutoff]
+                  entry["candidate_split"]={"train":rows[:n],"test":test,"cutoff":cutoff,"count_pass":n>=15 and len(test)>=10,"test_horizons":[v-u for u,v in test]}
+              summary.append(entry)
+              print(json.dumps(entry,sort_keys=True),flush=True)
+          output={"scope":"score-blind coordinates only; branch matches are necessary evidence not sufficient provenance; sampled training losses may be incomplete; no model fit","refs":refs,"runs":runs,"summary":summary}
+          raw=(json.dumps(output,sort_keys=True,indent=2)+"\n").encode()
+          pathlib.Path("crystal_checkpoint_gate.json").write_bytes(raw)
+          print("sha256",hashlib.sha256(raw).hexdigest(),flush=True)
+          if not any("common" in x for x in summary): raise RuntimeError("no evaluation coordinates recovered")
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: crystal-checkpoint-gate
+          path: crystal_checkpoint_gate.json
+          if-no-files-found: warn
