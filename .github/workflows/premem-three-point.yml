@@ -1,0 +1,37 @@
+name: MATH three-point exploratory transfer
+on:
+  pull_request:
+    paths:
+      - 'scripts/premem_three_point.py'
+      - 'scripts/premem_three_point_acquire.js'
+      - 'protocols/premem_three_point.md'
+      - '.github/workflows/premem-three-point.yml'
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5 scipy==1.16.3
+      - name: Acquire pinned upstream tree without inference
+        run: |
+          git clone --no-checkout https://github.com/katiekang1998/reasoning_generalization.git /tmp/premem-source
+          git -C /tmp/premem-source cat-file -t b9338536dbbc989398cf05fed5c8beb6c3fcb4e8
+      - name: Execute twice and verify deterministic results
+        run: |
+          python scripts/premem_three_point.py /tmp/premem-source /tmp/premem_three_point.json
+          python scripts/premem_three_point.py /tmp/premem-source /tmp/premem_three_point_repeat.json
+          cmp /tmp/premem_three_point.json /tmp/premem_three_point_repeat.json
+          sha256sum /tmp/premem_three_point.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: premem-three-point
+          path: /tmp/premem_three_point.json

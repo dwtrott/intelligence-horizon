@@ -1,0 +1,25 @@
+name: DataDecide mathematical metadata gate
+on:
+  pull_request:
+    paths:
+      - 'scripts/datadecide_math_metadata.py'
+      - '.github/workflows/datadecide-math-metadata.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  metadata:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==1.26.4 scipy==1.14.1 pyarrow==18.1.0
+      - run: python scripts/datadecide_math_metadata.py metadata.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: datadecide-math-metadata
+          path: metadata.json
+          if-no-files-found: error

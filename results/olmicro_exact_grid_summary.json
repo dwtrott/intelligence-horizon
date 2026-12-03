@@ -1,0 +1,807 @@
+{
+  "protocol": "2d0d65a005830c427a467617c1d63e47f06e595c",
+  "script_commit": "690536dc0ded0caa6fa876dbcee7746a22d252c8",
+  "script_blob": "6f0ef9cb48096440599936b6bd22c27b3cdebfc0",
+  "local_full_json_sha256": "b33ad80f4f6cebf02ec82e2b2ceb7a2be83b6e188b708e99cd2e6de795f492fa",
+  "verification": "Two local Node executions byte-identical, exact moments and normal equations verified; compact table independently reconstructed via closed-form count identities. Full output regenerated from script and existing recipe inventory.",
+  "data": [
+    {
+      "size": "275m",
+      "delta": 26214400000,
+      "end": 161186,
+      "n": 16,
+      "source": "https://huggingface.co/allenai/olmicro-275m-base"
+    },
+    {
+      "size": "450m",
+      "delta": 41943040000,
+      "end": 179814,
+      "n": 17,
+      "source": "https://huggingface.co/allenai/olmicro-450m-base"
+    },
+    {
+      "size": "810m",
+      "delta": 52428800000,
+      "end": 269926,
+      "n": 26,
+      "source": "https://huggingface.co/allenai/olmicro-810m-base"
+    },
+    {
+      "size": "1.4b",
+      "delta": 83886080000,
+      "end": 308433,
+      "n": 30,
+      "source": "https://huggingface.co/allenai/olmicro-1.4b-base"
+    },
+    {
+      "size": "2.7b",
+      "delta": 83886080000,
+      "end": 604266,
+      "n": 60,
+      "source": "https://huggingface.co/allenai/olmicro-2.7b-base"
+    }
+  ],
+  "subsets": [
+    {
+      "sizes": [
+        "275m",
+        "450m"
+      ],
+      "H": 209715200000,
+      "counts": [
+        {
+          "size": "275m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "450m",
+          "dense": 0,
+          "aligned": 0
+        }
+      ],
+      "shared": 0
+    },
+    {
+      "sizes": [
+        "275m",
+        "810m"
+      ],
+      "H": 52428800000,
+      "counts": [
+        {
+          "size": "275m",
+          "dense": 6,
+          "aligned": 3
+        },
+        {
+          "size": "810m",
+          "dense": 21,
+          "aligned": 21
+        }
+      ],
+      "shared": 3
+    },
+    {
+      "sizes": [
+        "450m",
+        "810m"
+      ],
+      "H": 209715200000,
+      "counts": [
+        {
+          "size": "450m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "810m",
+          "dense": 6,
+          "aligned": 1
+        }
+      ],
+      "shared": 0
+    },
+    {
+      "sizes": [
+        "275m",
+        "450m",
+        "810m"
+      ],
+      "H": 209715200000,
+      "counts": [
+        {
+          "size": "275m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "450m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "810m",
+          "dense": 6,
+          "aligned": 1
+        }
+      ],
+      "shared": 0
+    },
+    {
+      "sizes": [
+        "275m",
+        "1.4b"
+      ],
+      "H": 419430400000,
+      "counts": [
+        {
+          "size": "275m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "1.4b",
+          "dense": 5,
+          "aligned": 1
+        }
+      ],
+      "shared": 0
+    },
+    {
+      "sizes": [
+        "450m",
+        "1.4b"
+      ],
+      "H": 83886080000,
+      "counts": [
+        {
+          "size": "450m",
+          "dense": 7,
+          "aligned": 3
+        },
+        {
+          "size": "1.4b",
+          "dense": 25,
+          "aligned": 25
+        }
+      ],
+      "shared": 3
+    },
+    {
+      "sizes": [
+        "275m",
+        "450m",
+        "1.4b"
+      ],
+      "H": 419430400000,
+      "counts": [
+        {
+          "size": "275m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "450m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "1.4b",
+          "dense": 5,
+          "aligned": 1
+        }
+      ],
+      "shared": 0
+    },
+    {
+      "sizes": [
+        "810m",
+        "1.4b"
+      ],
+      "H": 419430400000,
+      "counts": [
+        {
+          "size": "810m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "1.4b",
+          "dense": 5,
+          "aligned": 1
+        }
+      ],
+      "shared": 0
+    },
+    {
+      "sizes": [
+        "275m",
+        "810m",
+        "1.4b"
+      ],
+      "H": 419430400000,
+      "counts": [
+        {
+          "size": "275m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "810m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "1.4b",
+          "dense": 5,
+          "aligned": 1
+        }
+      ],
+      "shared": 0
+    },
+    {
+      "sizes": [
+        "450m",
+        "810m",
+        "1.4b"
+      ],
+      "H": 419430400000,
+      "counts": [
+        {
+          "size": "450m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "810m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "1.4b",
+          "dense": 5,
+          "aligned": 1
+        }
+      ],
+      "shared": 0
+    },
+    {
+      "sizes": [
+        "275m",
+        "450m",
+        "810m",
+        "1.4b"
+      ],
+      "H": 419430400000,
+      "counts": [
+        {
+          "size": "275m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "450m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "810m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "1.4b",
+          "dense": 5,
+          "aligned": 1
+        }
+      ],
+      "shared": 0
+    },
+    {
+      "sizes": [
+        "275m",
+        "2.7b"
+      ],
+      "H": 419430400000,
+      "counts": [
+        {
+          "size": "275m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "2.7b",
+          "dense": 35,
+          "aligned": 7
+        }
+      ],
+      "shared": 0
+    },
+    {
+      "sizes": [
+        "450m",
+        "2.7b"
+      ],
+      "H": 83886080000,
+      "counts": [
+        {
+          "size": "450m",
+          "dense": 7,
+          "aligned": 3
+        },
+        {
+          "size": "2.7b",
+          "dense": 55,
+          "aligned": 55
+        }
+      ],
+      "shared": 3
+    },
+    {
+      "sizes": [
+        "275m",
+        "450m",
+        "2.7b"
+      ],
+      "H": 419430400000,
+      "counts": [
+        {
+          "size": "275m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "450m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "2.7b",
+          "dense": 35,
+          "aligned": 7
+        }
+      ],
+      "shared": 0
+    },
+    {
+      "sizes": [
+        "810m",
+        "2.7b"
+      ],
+      "H": 419430400000,
+      "counts": [
+        {
+          "size": "810m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "2.7b",
+          "dense": 35,
+          "aligned": 7
+        }
+      ],
+      "shared": 0
+    },
+    {
+      "sizes": [
+        "275m",
+        "810m",
+        "2.7b"
+      ],
+      "H": 419430400000,
+      "counts": [
+        {
+          "size": "275m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "810m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "2.7b",
+          "dense": 35,
+          "aligned": 7
+        }
+      ],
+      "shared": 0
+    },
+    {
+      "sizes": [
+        "450m",
+        "810m",
+        "2.7b"
+      ],
+      "H": 419430400000,
+      "counts": [
+        {
+          "size": "450m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "810m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "2.7b",
+          "dense": 35,
+          "aligned": 7
+        }
+      ],
+      "shared": 0
+    },
+    {
+      "sizes": [
+        "275m",
+        "450m",
+        "810m",
+        "2.7b"
+      ],
+      "H": 419430400000,
+      "counts": [
+        {
+          "size": "275m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "450m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "810m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "2.7b",
+          "dense": 35,
+          "aligned": 7
+        }
+      ],
+      "shared": 0
+    },
+    {
+      "sizes": [
+        "1.4b",
+        "2.7b"
+      ],
+      "H": 83886080000,
+      "counts": [
+        {
+          "size": "1.4b",
+          "dense": 25,
+          "aligned": 25
+        },
+        {
+          "size": "2.7b",
+          "dense": 55,
+          "aligned": 55
+        }
+      ],
+      "shared": 25
+    },
+    {
+      "sizes": [
+        "275m",
+        "1.4b",
+        "2.7b"
+      ],
+      "H": 419430400000,
+      "counts": [
+        {
+          "size": "275m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "1.4b",
+          "dense": 5,
+          "aligned": 1
+        },
+        {
+          "size": "2.7b",
+          "dense": 35,
+          "aligned": 7
+        }
+      ],
+      "shared": 0
+    },
+    {
+      "sizes": [
+        "450m",
+        "1.4b",
+        "2.7b"
+      ],
+      "H": 83886080000,
+      "counts": [
+        {
+          "size": "450m",
+          "dense": 7,
+          "aligned": 3
+        },
+        {
+          "size": "1.4b",
+          "dense": 25,
+          "aligned": 25
+        },
+        {
+          "size": "2.7b",
+          "dense": 55,
+          "aligned": 55
+        }
+      ],
+      "shared": 3
+    },
+    {
+      "sizes": [
+        "275m",
+        "450m",
+        "1.4b",
+        "2.7b"
+      ],
+      "H": 419430400000,
+      "counts": [
+        {
+          "size": "275m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "450m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "1.4b",
+          "dense": 5,
+          "aligned": 1
+        },
+        {
+          "size": "2.7b",
+          "dense": 35,
+          "aligned": 7
+        }
+      ],
+      "shared": 0
+    },
+    {
+      "sizes": [
+        "810m",
+        "1.4b",
+        "2.7b"
+      ],
+      "H": 419430400000,
+      "counts": [
+        {
+          "size": "810m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "1.4b",
+          "dense": 5,
+          "aligned": 1
+        },
+        {
+          "size": "2.7b",
+          "dense": 35,
+          "aligned": 7
+        }
+      ],
+      "shared": 0
+    },
+    {
+      "sizes": [
+        "275m",
+        "810m",
+        "1.4b",
+        "2.7b"
+      ],
+      "H": 419430400000,
+      "counts": [
+        {
+          "size": "275m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "810m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "1.4b",
+          "dense": 5,
+          "aligned": 1
+        },
+        {
+          "size": "2.7b",
+          "dense": 35,
+          "aligned": 7
+        }
+      ],
+      "shared": 0
+    },
+    {
+      "sizes": [
+        "450m",
+        "810m",
+        "1.4b",
+        "2.7b"
+      ],
+      "H": 419430400000,
+      "counts": [
+        {
+          "size": "450m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "810m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "1.4b",
+          "dense": 5,
+          "aligned": 1
+        },
+        {
+          "size": "2.7b",
+          "dense": 35,
+          "aligned": 7
+        }
+      ],
+      "shared": 0
+    },
+    {
+      "sizes": [
+        "275m",
+        "450m",
+        "810m",
+        "1.4b",
+        "2.7b"
+      ],
+      "H": 419430400000,
+      "counts": [
+        {
+          "size": "275m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "450m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "810m",
+          "dense": 0,
+          "aligned": 0
+        },
+        {
+          "size": "1.4b",
+          "dense": 5,
+          "aligned": 1
+        },
+        {
+          "size": "2.7b",
+          "dense": 35,
+          "aligned": 7
+        }
+      ],
+      "shared": 0
+    }
+  ],
+  "selected": [
+    "450m",
+    "1.4b",
+    "2.7b"
+  ],
+  "H": 83886080000,
+  "shared_origins_tokens": [
+    419430400000,
+    503316480000,
+    587202560000
+  ],
+  "split": [
+    {
+      "size": "450m",
+      "cutoff": 110000,
+      "aligned": [
+        0,
+        0,
+        0
+      ],
+      "dense": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "size": "1.4b",
+      "cutoff": 200000,
+      "aligned": [
+        15,
+        5,
+        0
+      ],
+      "dense": [
+        15,
+        5,
+        0
+      ]
+    },
+    {
+      "size": "2.7b",
+      "cutoff": 400000,
+      "aligned": [
+        0,
+        0,
+        55
+      ],
+      "dense": [
+        0,
+        0,
+        55
+      ]
+    }
+  ],
+  "split_order": [
+    "fit",
+    "late",
+    "size_holdout"
+  ],
+  "weights": {
+    "velocity": [
+      26,
+      -27,
+      -40,
+      -13,
+      54
+    ],
+    "velocity_denominator": 70,
+    "acceleration": [
+      2,
+      -1,
+      -2,
+      -1,
+      2
+    ],
+    "acceleration_denominator": 7
+  },
+  "noise": {
+    "matched_velocity": "16/7",
+    "matched_acceleration": "8/7",
+    "native_450m_velocity": "32/7",
+    "native_450m_acceleration": "32/7"
+  },
+  "task_group": {
+    "source": "https://github.com/YashasSamaga/OLMo-core",
+    "path": "src/olmo_core/eval/task_groups.py",
+    "refs": [
+      "d3361d8e40",
+      "224b027a81",
+      "862bd39814",
+      "29cc331881"
+    ],
+    "identical_blob": "6e8a8ee1ce713cf21badeff75b00011b92ef7414",
+    "fast_count": 26,
+    "keys": [
+      "basic_skills_arithmetic_rc_5shot",
+      "basic_skills_logical_reasoning_rc_5shot",
+      "basic_skills_pattern_rc_5shot",
+      "minerva_math_500_gold_bpb_0shot"
+    ],
+    "caveat": "configured keys only, no logged values; gold BPB is a likelihood metric, not answer correctness."
+  }
+}

@@ -1,0 +1,393 @@
+{
+  "run": 47163093507,
+  "job": 144455702463,
+  "artifact": 15755126183,
+  "reportedArtifactSHA256": "575e3767bddd837a995a2d930a499f1b8ba24333df7f28d6e783fe93034dc5c5",
+  "archiveSource": "parsed successful runner JSON summary; artifact bytes not independently downloaded",
+  "revision": "9919b5a0e61e57a85021263918fa82d6ceaee038",
+  "hashes": [
+    "c745c956fdbeeb6c77d0bfe83c7e05392ec7bd4c1ad2fe1687c45d3a299304b4",
+    "8b877cbc1fcdecc2f15c49080421352565788cceb3b22b564321b016c56455d0",
+    "3b2db4aca29e1dbeecaaf185e05cd72b2e741e9e31bbdb6e9abd3d514885d636",
+    "0abd307c85707ad6f79bcc6a5b7e7ad9208ce0f71879ee37f77900b585e313b7"
+  ],
+  "metadataColumns": [
+    "params",
+    "data",
+    "task",
+    "step",
+    "seed",
+    "chinchilla",
+    "tokens",
+    "compute"
+  ],
+  "tasks": [
+    "mmlu_college_mathematics",
+    "mmlu_elementary_mathematics",
+    "mmlu_high_school_mathematics",
+    "mmlu_formal_logic"
+  ],
+  "counts": {
+    "all_metadata_rows": 1410750,
+    "mathematical_task_rows": 85500,
+    "candidate_checkpoint_keys": 5064,
+    "complete_checkpoint_keys": 4636,
+    "missing_or_incomplete": 428,
+    "conflicting_checkpoint_keys": 0
+  },
+  "bySize": {
+    "60M": {
+      "runs": 37,
+      "complete": 814,
+      "earlyRuns": 0,
+      "lateRuns": 0,
+      "earlyOrigins": 0,
+      "lateOrigins": 0,
+      "frozenPairSurvival": 0
+    },
+    "90M": {
+      "runs": 31,
+      "complete": 651,
+      "earlyRuns": 0,
+      "lateRuns": 0,
+      "earlyOrigins": 0,
+      "lateOrigins": 0,
+      "frozenPairSurvival": 0
+    },
+    "20M": {
+      "runs": 40,
+      "complete": 480,
+      "earlyRuns": 0,
+      "lateRuns": 0,
+      "earlyOrigins": 0,
+      "lateOrigins": 0,
+      "frozenPairSurvival": 0
+    },
+    "4M": {
+      "runs": 49,
+      "complete": 245,
+      "earlyRuns": 0,
+      "lateRuns": 0,
+      "earlyOrigins": 0,
+      "lateOrigins": 0,
+      "frozenPairSurvival": 0
+    },
+    "300M": {
+      "runs": 10,
+      "complete": 360,
+      "earlyRuns": 10,
+      "lateRuns": 10,
+      "earlyOrigins": 110,
+      "lateOrigins": 130,
+      "frozenPairSurvival": 280
+    },
+    "150M": {
+      "runs": 16,
+      "complete": 480,
+      "earlyRuns": 0,
+      "lateRuns": 0,
+      "earlyOrigins": 0,
+      "lateOrigins": 0,
+      "frozenPairSurvival": 0
+    },
+    "1B": {
+      "runs": 11,
+      "complete": 286,
+      "earlyRuns": 0,
+      "lateRuns": 0,
+      "earlyOrigins": 0,
+      "lateOrigins": 0,
+      "frozenPairSurvival": 0
+    },
+    "530M": {
+      "runs": 16,
+      "complete": 656,
+      "earlyRuns": 16,
+      "lateRuns": 16,
+      "earlyOrigins": 224,
+      "lateOrigins": 208,
+      "frozenPairSurvival": 512
+    },
+    "750M": {
+      "runs": 18,
+      "complete": 378,
+      "earlyRuns": 18,
+      "lateRuns": 0,
+      "earlyOrigins": 216,
+      "lateOrigins": 0,
+      "frozenPairSurvival": 216
+    },
+    "10M": {
+      "runs": 4,
+      "complete": 44,
+      "earlyRuns": 0,
+      "lateRuns": 0,
+      "earlyOrigins": 0,
+      "lateOrigins": 0,
+      "frozenPairSurvival": 0
+    },
+    "8M": {
+      "runs": 19,
+      "complete": 171,
+      "earlyRuns": 0,
+      "lateRuns": 0,
+      "earlyOrigins": 0,
+      "lateOrigins": 0,
+      "frozenPairSurvival": 0
+    },
+    "14M": {
+      "runs": 1,
+      "complete": 15,
+      "earlyRuns": 1,
+      "lateRuns": 1,
+      "earlyOrigins": 2,
+      "lateOrigins": 4,
+      "frozenPairSurvival": 5
+    },
+    "6M": {
+      "runs": 14,
+      "complete": 56,
+      "earlyRuns": 0,
+      "lateRuns": 0,
+      "earlyOrigins": 0,
+      "lateOrigins": 0,
+      "frozenPairSurvival": 0
+    }
+  },
+  "byCorpus": {
+    "Falcon+CC (QC Tulu 10%)": {
+      "runs": 12,
+      "complete": 208,
+      "earlyRuns": 1,
+      "lateRuns": 1,
+      "earlyOrigins": 14,
+      "lateOrigins": 13,
+      "frozenPairSurvival": 32
+    },
+    "DCLM-Baseline (QC FW 3%)": {
+      "runs": 14,
+      "complete": 255,
+      "earlyRuns": 2,
+      "lateRuns": 1,
+      "earlyOrigins": 23,
+      "lateOrigins": 13,
+      "frozenPairSurvival": 40
+    },
+    "Falcon": {
+      "runs": 7,
+      "complete": 117,
+      "earlyRuns": 2,
+      "lateRuns": 1,
+      "earlyOrigins": 26,
+      "lateOrigins": 13,
+      "frozenPairSurvival": 44
+    },
+    "DCLM-Baseline 75% / Dolma 25%": {
+      "runs": 9,
+      "complete": 163,
+      "earlyRuns": 2,
+      "lateRuns": 1,
+      "earlyOrigins": 26,
+      "lateOrigins": 13,
+      "frozenPairSurvival": 44
+    },
+    "DCLM-Baseline 50% / Dolma 50%": {
+      "runs": 6,
+      "complete": 101,
+      "earlyRuns": 1,
+      "lateRuns": 0,
+      "earlyOrigins": 12,
+      "lateOrigins": 0,
+      "frozenPairSurvival": 12
+    },
+    "Dolma1.7": {
+      "runs": 10,
+      "complete": 170,
+      "earlyRuns": 3,
+      "lateRuns": 2,
+      "earlyOrigins": 37,
+      "lateOrigins": 26,
+      "frozenPairSurvival": 72
+    },
+    "DCLM-Baseline 25% / Dolma 75%": {
+      "runs": 6,
+      "complete": 88,
+      "earlyRuns": 0,
+      "lateRuns": 0,
+      "earlyOrigins": 0,
+      "lateOrigins": 0,
+      "frozenPairSurvival": 0
+    },
+    "DCLM-Baseline (QC 20%)": {
+      "runs": 12,
+      "complete": 257,
+      "earlyRuns": 2,
+      "lateRuns": 2,
+      "earlyOrigins": 22,
+      "lateOrigins": 26,
+      "frozenPairSurvival": 56
+    },
+    "Falcon+CC (QC 10%)": {
+      "runs": 10,
+      "complete": 170,
+      "earlyRuns": 2,
+      "lateRuns": 1,
+      "earlyOrigins": 26,
+      "lateOrigins": 13,
+      "frozenPairSurvival": 44
+    },
+    "DCLM-Baseline (QC 7%, FW3)": {
+      "runs": 14,
+      "complete": 234,
+      "earlyRuns": 2,
+      "lateRuns": 0,
+      "earlyOrigins": 24,
+      "lateOrigins": 0,
+      "frozenPairSurvival": 24
+    },
+    "Dolma1.7 (no math, code)": {
+      "runs": 13,
+      "complete": 219,
+      "earlyRuns": 2,
+      "lateRuns": 1,
+      "earlyOrigins": 26,
+      "lateOrigins": 13,
+      "frozenPairSurvival": 44
+    },
+    "Dolma1.7 (no Flan)": {
+      "runs": 11,
+      "complete": 153,
+      "earlyRuns": 0,
+      "lateRuns": 0,
+      "earlyOrigins": 0,
+      "lateOrigins": 0,
+      "frozenPairSurvival": 0
+    },
+    "Falcon+CC": {
+      "runs": 8,
+      "complete": 85,
+      "earlyRuns": 0,
+      "lateRuns": 0,
+      "earlyOrigins": 0,
+      "lateOrigins": 0,
+      "frozenPairSurvival": 0
+    },
+    "Falcon+CC (QC 20%)": {
+      "runs": 11,
+      "complete": 191,
+      "earlyRuns": 2,
+      "lateRuns": 1,
+      "earlyOrigins": 26,
+      "lateOrigins": 13,
+      "frozenPairSurvival": 44
+    },
+    "DCLM-Baseline (QC 10%)": {
+      "runs": 12,
+      "complete": 257,
+      "earlyRuns": 2,
+      "lateRuns": 2,
+      "earlyOrigins": 22,
+      "lateOrigins": 26,
+      "frozenPairSurvival": 56
+    },
+    "Dolma1.7 (no Reddit)": {
+      "runs": 11,
+      "complete": 163,
+      "earlyRuns": 0,
+      "lateRuns": 0,
+      "earlyOrigins": 0,
+      "lateOrigins": 0,
+      "frozenPairSurvival": 0
+    },
+    "DCLM-Baseline (QC FW 10%)": {
+      "runs": 12,
+      "complete": 188,
+      "earlyRuns": 1,
+      "lateRuns": 1,
+      "earlyOrigins": 2,
+      "lateOrigins": 4,
+      "frozenPairSurvival": 5
+    },
+    "DCLM-Baseline": {
+      "runs": 4,
+      "complete": 67,
+      "earlyRuns": 1,
+      "lateRuns": 1,
+      "earlyOrigins": 14,
+      "lateOrigins": 13,
+      "frozenPairSurvival": 32
+    },
+    "Dolma1.6++": {
+      "runs": 13,
+      "complete": 254,
+      "earlyRuns": 4,
+      "lateRuns": 2,
+      "earlyOrigins": 49,
+      "lateOrigins": 26,
+      "frozenPairSurvival": 84
+    },
+    "FineWeb-Edu": {
+      "runs": 15,
+      "complete": 287,
+      "earlyRuns": 4,
+      "lateRuns": 2,
+      "earlyOrigins": 52,
+      "lateOrigins": 26,
+      "frozenPairSurvival": 88
+    },
+    "Falcon+CC (QC Orig 10%)": {
+      "runs": 9,
+      "complete": 164,
+      "earlyRuns": 3,
+      "lateRuns": 2,
+      "earlyOrigins": 40,
+      "lateOrigins": 26,
+      "frozenPairSurvival": 76
+    },
+    "Dolma1.7 (no code)": {
+      "runs": 12,
+      "complete": 210,
+      "earlyRuns": 2,
+      "lateRuns": 1,
+      "earlyOrigins": 26,
+      "lateOrigins": 13,
+      "frozenPairSurvival": 44
+    },
+    "C4": {
+      "runs": 10,
+      "complete": 145,
+      "earlyRuns": 2,
+      "lateRuns": 0,
+      "earlyOrigins": 24,
+      "lateOrigins": 0,
+      "frozenPairSurvival": 24
+    },
+    "DCLM-Baseline (QC 7%, FW2)": {
+      "runs": 14,
+      "complete": 329,
+      "earlyRuns": 4,
+      "lateRuns": 4,
+      "earlyOrigins": 47,
+      "lateOrigins": 52,
+      "frozenPairSurvival": 116
+    },
+    "FineWeb-Pro": {
+      "runs": 11,
+      "complete": 161,
+      "earlyRuns": 1,
+      "lateRuns": 1,
+      "earlyOrigins": 14,
+      "lateOrigins": 13,
+      "frozenPairSurvival": 32
+    }
+  },
+  "totals": {
+    "runs": 266,
+    "complete": 4636,
+    "earlyRuns": 45,
+    "lateRuns": 27,
+    "earlyOrigins": 552,
+    "lateOrigins": 342,
+    "frozenPairSurvival": 1013
+  }
+}
