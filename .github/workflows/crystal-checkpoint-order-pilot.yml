@@ -18,21 +18,15 @@ jobs:
       - run: pip install numpy==2.2.6 scipy==1.15.3
       - name: Acquire and reproduce frozen pilot
         run: |
-          python scripts/crystal_checkpoint_order_pilot.py acquire crystal_panel.json
-          python scripts/crystal_checkpoint_order_pilot.py fit crystal_panel.json crystal_results.json
-          python scripts/crystal_checkpoint_order_pilot.py fit crystal_panel.json crystal_results_repeat.json
-          cmp crystal_results.json crystal_results_repeat.json
-          sha256sum crystal_panel.json crystal_results.json
-          python - <<'PY'
-          import pathlib,json
-          for p in ('crystal_panel.json','crystal_results.json'):
-              print('ARCHIVE '+p+' '+pathlib.Path(p).read_text().strip())
-          PY
+          python scripts/crystal_unit_lattice_gate.py
+          sha256sum crystal_unit_audit.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: crystal-checkpoint-order-pilot
           path: |
+            crystal_unit_audit.json
+            crystal_raw.json
             crystal_panel.json
             crystal_results.json
           if-no-files-found: warn
