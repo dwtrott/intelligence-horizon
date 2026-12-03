@@ -1,0 +1,30 @@
+name: Signal and Noise score-blind metadata
+on:
+  pull_request:
+    paths:
+      - 'scripts/signal_noise_metadata.py'
+      - '.github/workflows/signal-noise-metadata.yml'
+permissions:
+  contents: read
+jobs:
+  metadata:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pyarrow==18.1.0
+      - run: curl --fail --location --retry 2 --max-time 120 https://huggingface.co/datasets/allenai/signal-and-noise/resolve/main/data/core-00000-of-00001.parquet -o core.parquet
+      - run: |
+          python scripts/signal_noise_metadata.py core.parquet > metadata.json
+          python scripts/signal_noise_metadata.py core.parquet > repeat.json
+          cmp metadata.json repeat.json
+          sha256sum core.parquet metadata.json
+          python -c 'import json,collections; r=json.load(open("metadata.json"))["records"]; print(len(r)); print(collections.Counter((x["model_path"],x["task"],x["primary_metric"]) for x in r))'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: signal-noise-metadata
+          path: metadata.json
+          if-no-files-found: error
