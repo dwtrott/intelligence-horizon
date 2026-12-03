@@ -6,7 +6,7 @@ from scipy.special import expit
 SHA='546f4086b360c99dd839e0aa9ad22ccac871f9a6dc5581a372d06d72a126550b'
 MODEL='allenai/OLMo-2-1124-13B'
 TASKS={'paloma_c4_en':'logits_per_byte_corr','minerva_math_500':'exact_match','gsm8k':'exact_match','mmlu_elementary_mathematics':'acc_per_char','mmlu_formal_logic':'acc_per_char'}
-TRAIN=list(range(32000,236001,4000))+list(range(260000,304001,4000))
+TRAIN=[t for t in range(32000,236001,4000) if t!=224000]+list(range(260000,304001,4000))
 TEST=list(range(416000,456001,4000))+[464000,468000,472000]+list(range(496000,548001,4000))
 def history(t): return list(range(t-16000,t+1,4000))
 def load(path):
