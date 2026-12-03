@@ -1,0 +1,57 @@
+{
+  "cohorts": {
+    "C4": {
+      "lossGroups": 44,
+      "sixPlus": 8,
+      "afterShort1BExclusion": 8,
+      "oldOriginSizeCandidates": 2,
+      "candidateGroups": [
+        "c4-750M-5xC-15",
+        "c4-750M-5xC-2"
+      ],
+      "candidateSizes": [
+        "750M"
+      ]
+    },
+    "Dolma1.7": {
+      "lossGroups": 40,
+      "sixPlus": 7,
+      "afterShort1BExclusion": 7,
+      "oldOriginSizeCandidates": 2,
+      "candidateGroups": [
+        "dolma17-530M-5xC-15",
+        "dolma17-750M-5xC-15"
+      ],
+      "candidateSizes": [
+        "530M",
+        "750M"
+      ]
+    },
+    "DCLM-Baseline": {
+      "lossGroups": 44,
+      "sixPlus": 4,
+      "afterShort1BExclusion": 3,
+      "oldOriginSizeCandidates": 2,
+      "candidateGroups": [
+        "DCLM-baseline-530M-5xC-14",
+        "DCLM-baseline-8M-5xC"
+      ],
+      "candidateSizes": [
+        "530M",
+        "8M"
+      ]
+    }
+  },
+  "trainSizes": [
+    "530M",
+    "750M"
+  ],
+  "testSizes": [
+    "530M",
+    "8M"
+  ],
+  "overlap": [
+    "530M"
+  ],
+  "warning": "Upper bound from group names and previously archived corpus-size coverage, not a seed/step join; no new score inspected by this calculation."
+}
