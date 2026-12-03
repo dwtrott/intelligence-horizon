@@ -2,6 +2,16 @@
 
 Forecast emerging AI capabilities from predictive loss and prerequisite skills.
 
+## Results and figures
+
+- [Results archive by research track](results/README.md): write-ups, data, protocols, and evidence.
+- [Figure gallery](figures/README.md): seven downloadable vector figures, with [reproduction code](scripts/plot_results.py).
+- [Source revisions and archive scope](results/README.md#archive-and-reproduction) document the four research branches and distinguish completed evaluations from data feasibility checks.
+
+[![Llama MATH-500 benchmark trajectories](figures/01-llama-format.svg)](figures/README.md#1-llama-format-and-accuracy)
+
+The December 3 archive adds the Qwen measurement-sensitivity and threshold-support results, the CrystalCoder pilot, and the MathCAMPS and PreMem reports. These studies do not establish a universal loss or perplexity threshold. Forecast performance is compared only within each evaluation, not across datasets.
+
 ## Hypothesis
 A model using held-out cross-entropy and prerequisite capability scores predicts future mathematical reasoning performance better than loss-only and loss-plus-compute baselines.
 

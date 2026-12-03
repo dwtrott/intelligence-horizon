@@ -1,0 +1,31 @@
+{
+  "coverage_artifact_sha256": "085901f259efc6a6b4e1e440dfef23a2291658f42aff87f8745ad484f451a453",
+  "invalid": 0,
+  "matched_prior_training_files": {
+    "250": {
+      "bytes": 35937901,
+      "matches_prior_download": true,
+      "sha256": "335759d8abdecb88935eeb4c07073a329d62d1902deb4a16e41099307caca2c1"
+    },
+    "300": {
+      "bytes": 35328614,
+      "matches_prior_download": true,
+      "sha256": "0d3351432c66b6c14a7a30efaa910f02e8dcad523c2584573c4600744458795a"
+    }
+  },
+  "missing": 0,
+  "pair_artifact_sha256": "9484af034058afdb4048cf8330626d3267f517fc78034f782783c33e7b775887",
+  "revision": "60221d1033262a41896415e41fff07b5205490c5",
+  "source_manifest_sha256": "971078873e36a2d9ef75baa8eb19de637cf772675eb0d8bf68485b04e6b3ca64",
+  "summary": {
+    "test": {
+      "files": 52,
+      "known_bytes": 3816688413
+    },
+    "train": {
+      "files": 54,
+      "known_bytes": 4151559365
+    }
+  },
+  "warning": "Metadata coverage is complete; only two scored-file content hashes independently corroborated by prior audit. No new held-out scores read; grading discrepancy unresolved."
+}

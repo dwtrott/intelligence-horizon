@@ -1,0 +1,11 @@
+# Smol Training Playbook independent-family gate (2026-12-02)
+
+Source: https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook/tree/9242b1e837f3e89178776dac0ef2d7634486ab3e/app/src/content/assets/data
+
+This is an independent pretraining source relative to the Pythia and Qwen-derived RL panels. The attention and learning-rate ablations publish paired evaluation/loss CSVs. Publisher SHA-256 digests and revision are fixed in scripts/smol_schema_gate.py. This gate exports only column names, dimensions, missingness and checksums; no score values. It does not establish that the data have usable matched checkpoint histories. Batch-size ablations are deferred because both publisher hashes were not confirmed.
+
+Before opening outcomes: identify training run, architecture, metric, loss definition, coordinate, checkpoint cadence, denominators, evaluation protocol and token/FLOP provenance. Verify repeated observations and join loss only at or before each origin. Do not treat distinct endpoint runs as a time series. Freeze held-out whole runs and later time windows, task definitions and horizons using only design metadata. Freeze preprocessing and regularization from training runs only. Use actual token coordinates where known, otherwise label step as proxy, not physical compute. Compare persistence, target history, loss and compute controls, static precursor, first derivative, then second derivative. Use one-sided local polynomial weights with irregular spacing, report bandwidth sensitivity and paired losses clustered by run, with descriptive intervals when run count is inadequate. Do not label generic benchmarks advanced mathematical reasoning without verifying their content. Fixed-size ablations alone cannot identify parameter scale dependence.
+
+Alternate source screening: LLM360 K2 gallery publishes checkpoint responses but the gallery uses different prompt templates and does not establish a scored benchmark panel. It is not an item-response dataset suitable for our current estimators. Cross-sectional scaling runs are not automatically continuous checkpoint histories.
+
+No new predictive evidence is claimed at this stage. Local HF DNS resolution failed; use bounded public CPU CI only, with no raw score output or paid compute.

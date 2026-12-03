@@ -1,0 +1,842 @@
+{
+  "revision": "a9324366cf9e24e53b8274ba9db92010395812ed",
+  "inventory_run": 46605332265,
+  "inventory_artifact": 15465757430,
+  "raw_artifact": 15465143457,
+  "cutoff": 525,
+  "horizon": 100,
+  "train": [
+    "grpo_n8",
+    "grpo_n16",
+    "reinforce_ada_n8"
+  ],
+  "test": [
+    "grpo_n32",
+    "reinforce_ada_n8_normstdtrue"
+  ],
+  "target": "olympiadbench",
+  "duplicate_policy": "Only exact full-row duplicate k=1 records collapsed; 42 repeated keys each in OlympiadBench and competition composite, no conflicting values; outcome values not examined beyond equality. Primary retains MATH500, missing grpo_n32; reduced is pre-score coverage sensitivity, not replacement.",
+  "scenarios": {
+    "primary": {
+      "precursors": [
+        "math500",
+        "minerva_math"
+      ],
+      "joint": {
+        "grpo_n8": [
+          50,
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450,
+          500,
+          550,
+          600,
+          650,
+          700,
+          750,
+          800,
+          850,
+          900,
+          950,
+          1000
+        ],
+        "grpo_n16": [
+          50,
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450,
+          500,
+          550
+        ],
+        "reinforce_ada_n8": [
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450,
+          500,
+          550,
+          600,
+          650,
+          700,
+          750,
+          800,
+          850,
+          900,
+          950,
+          1000
+        ],
+        "grpo_n32": [],
+        "reinforce_ada_n8_normstdtrue": [
+          50,
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450,
+          500,
+          550,
+          600,
+          650,
+          700,
+          750,
+          800,
+          850,
+          900,
+          950,
+          1000
+        ]
+      },
+      "manifest": [
+        {
+          "run": "grpo_n8",
+          "origin": 250,
+          "destination": 350,
+          "past": [
+            50,
+            100,
+            150,
+            200,
+            250
+          ],
+          "split": "train"
+        },
+        {
+          "run": "grpo_n8",
+          "origin": 300,
+          "destination": 400,
+          "past": [
+            100,
+            150,
+            200,
+            250,
+            300
+          ],
+          "split": "train"
+        },
+        {
+          "run": "grpo_n8",
+          "origin": 350,
+          "destination": 450,
+          "past": [
+            150,
+            200,
+            250,
+            300,
+            350
+          ],
+          "split": "train"
+        },
+        {
+          "run": "grpo_n8",
+          "origin": 400,
+          "destination": 500,
+          "past": [
+            200,
+            250,
+            300,
+            350,
+            400
+          ],
+          "split": "train"
+        },
+        {
+          "run": "grpo_n16",
+          "origin": 250,
+          "destination": 350,
+          "past": [
+            50,
+            100,
+            150,
+            200,
+            250
+          ],
+          "split": "train"
+        },
+        {
+          "run": "grpo_n16",
+          "origin": 300,
+          "destination": 400,
+          "past": [
+            100,
+            150,
+            200,
+            250,
+            300
+          ],
+          "split": "train"
+        },
+        {
+          "run": "grpo_n16",
+          "origin": 350,
+          "destination": 450,
+          "past": [
+            150,
+            200,
+            250,
+            300,
+            350
+          ],
+          "split": "train"
+        },
+        {
+          "run": "grpo_n16",
+          "origin": 400,
+          "destination": 500,
+          "past": [
+            200,
+            250,
+            300,
+            350,
+            400
+          ],
+          "split": "train"
+        },
+        {
+          "run": "reinforce_ada_n8",
+          "origin": 300,
+          "destination": 400,
+          "past": [
+            100,
+            150,
+            200,
+            250,
+            300
+          ],
+          "split": "train"
+        },
+        {
+          "run": "reinforce_ada_n8",
+          "origin": 350,
+          "destination": 450,
+          "past": [
+            150,
+            200,
+            250,
+            300,
+            350
+          ],
+          "split": "train"
+        },
+        {
+          "run": "reinforce_ada_n8",
+          "origin": 400,
+          "destination": 500,
+          "past": [
+            200,
+            250,
+            300,
+            350,
+            400
+          ],
+          "split": "train"
+        },
+        {
+          "run": "reinforce_ada_n8_normstdtrue",
+          "origin": 550,
+          "destination": 650,
+          "past": [
+            350,
+            400,
+            450,
+            500,
+            550
+          ],
+          "split": "test"
+        },
+        {
+          "run": "reinforce_ada_n8_normstdtrue",
+          "origin": 600,
+          "destination": 700,
+          "past": [
+            400,
+            450,
+            500,
+            550,
+            600
+          ],
+          "split": "test"
+        },
+        {
+          "run": "reinforce_ada_n8_normstdtrue",
+          "origin": 650,
+          "destination": 750,
+          "past": [
+            450,
+            500,
+            550,
+            600,
+            650
+          ],
+          "split": "test"
+        },
+        {
+          "run": "reinforce_ada_n8_normstdtrue",
+          "origin": 700,
+          "destination": 800,
+          "past": [
+            500,
+            550,
+            600,
+            650,
+            700
+          ],
+          "split": "test"
+        },
+        {
+          "run": "reinforce_ada_n8_normstdtrue",
+          "origin": 750,
+          "destination": 850,
+          "past": [
+            550,
+            600,
+            650,
+            700,
+            750
+          ],
+          "split": "test"
+        },
+        {
+          "run": "reinforce_ada_n8_normstdtrue",
+          "origin": 800,
+          "destination": 900,
+          "past": [
+            600,
+            650,
+            700,
+            750,
+            800
+          ],
+          "split": "test"
+        },
+        {
+          "run": "reinforce_ada_n8_normstdtrue",
+          "origin": 850,
+          "destination": 950,
+          "past": [
+            650,
+            700,
+            750,
+            800,
+            850
+          ],
+          "split": "test"
+        },
+        {
+          "run": "reinforce_ada_n8_normstdtrue",
+          "origin": 900,
+          "destination": 1000,
+          "past": [
+            700,
+            750,
+            800,
+            850,
+            900
+          ],
+          "split": "test"
+        }
+      ]
+    },
+    "reduced": {
+      "precursors": [
+        "minerva_math"
+      ],
+      "joint": {
+        "grpo_n8": [
+          50,
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450,
+          500,
+          550,
+          600,
+          650,
+          700,
+          750,
+          800,
+          850,
+          900,
+          950,
+          1000
+        ],
+        "grpo_n16": [
+          50,
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450,
+          500,
+          550,
+          600,
+          650,
+          700,
+          750,
+          800,
+          850,
+          900,
+          950,
+          1000
+        ],
+        "reinforce_ada_n8": [
+          50,
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450,
+          500,
+          550,
+          600,
+          650,
+          700,
+          750,
+          800,
+          850,
+          900,
+          950,
+          1000
+        ],
+        "grpo_n32": [
+          50,
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450,
+          500,
+          550,
+          600,
+          650,
+          700,
+          750,
+          800,
+          850,
+          900,
+          950,
+          1000
+        ],
+        "reinforce_ada_n8_normstdtrue": [
+          50,
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450,
+          500,
+          550,
+          600,
+          650,
+          700,
+          750,
+          800,
+          850,
+          900,
+          950,
+          1000
+        ]
+      },
+      "manifest": [
+        {
+          "run": "grpo_n8",
+          "origin": 250,
+          "destination": 350,
+          "past": [
+            50,
+            100,
+            150,
+            200,
+            250
+          ],
+          "split": "train"
+        },
+        {
+          "run": "grpo_n8",
+          "origin": 300,
+          "destination": 400,
+          "past": [
+            100,
+            150,
+            200,
+            250,
+            300
+          ],
+          "split": "train"
+        },
+        {
+          "run": "grpo_n8",
+          "origin": 350,
+          "destination": 450,
+          "past": [
+            150,
+            200,
+            250,
+            300,
+            350
+          ],
+          "split": "train"
+        },
+        {
+          "run": "grpo_n8",
+          "origin": 400,
+          "destination": 500,
+          "past": [
+            200,
+            250,
+            300,
+            350,
+            400
+          ],
+          "split": "train"
+        },
+        {
+          "run": "grpo_n16",
+          "origin": 250,
+          "destination": 350,
+          "past": [
+            50,
+            100,
+            150,
+            200,
+            250
+          ],
+          "split": "train"
+        },
+        {
+          "run": "grpo_n16",
+          "origin": 300,
+          "destination": 400,
+          "past": [
+            100,
+            150,
+            200,
+            250,
+            300
+          ],
+          "split": "train"
+        },
+        {
+          "run": "grpo_n16",
+          "origin": 350,
+          "destination": 450,
+          "past": [
+            150,
+            200,
+            250,
+            300,
+            350
+          ],
+          "split": "train"
+        },
+        {
+          "run": "grpo_n16",
+          "origin": 400,
+          "destination": 500,
+          "past": [
+            200,
+            250,
+            300,
+            350,
+            400
+          ],
+          "split": "train"
+        },
+        {
+          "run": "reinforce_ada_n8",
+          "origin": 250,
+          "destination": 350,
+          "past": [
+            50,
+            100,
+            150,
+            200,
+            250
+          ],
+          "split": "train"
+        },
+        {
+          "run": "reinforce_ada_n8",
+          "origin": 300,
+          "destination": 400,
+          "past": [
+            100,
+            150,
+            200,
+            250,
+            300
+          ],
+          "split": "train"
+        },
+        {
+          "run": "reinforce_ada_n8",
+          "origin": 350,
+          "destination": 450,
+          "past": [
+            150,
+            200,
+            250,
+            300,
+            350
+          ],
+          "split": "train"
+        },
+        {
+          "run": "reinforce_ada_n8",
+          "origin": 400,
+          "destination": 500,
+          "past": [
+            200,
+            250,
+            300,
+            350,
+            400
+          ],
+          "split": "train"
+        },
+        {
+          "run": "grpo_n32",
+          "origin": 550,
+          "destination": 650,
+          "past": [
+            350,
+            400,
+            450,
+            500,
+            550
+          ],
+          "split": "test"
+        },
+        {
+          "run": "grpo_n32",
+          "origin": 600,
+          "destination": 700,
+          "past": [
+            400,
+            450,
+            500,
+            550,
+            600
+          ],
+          "split": "test"
+        },
+        {
+          "run": "grpo_n32",
+          "origin": 650,
+          "destination": 750,
+          "past": [
+            450,
+            500,
+            550,
+            600,
+            650
+          ],
+          "split": "test"
+        },
+        {
+          "run": "grpo_n32",
+          "origin": 700,
+          "destination": 800,
+          "past": [
+            500,
+            550,
+            600,
+            650,
+            700
+          ],
+          "split": "test"
+        },
+        {
+          "run": "grpo_n32",
+          "origin": 750,
+          "destination": 850,
+          "past": [
+            550,
+            600,
+            650,
+            700,
+            750
+          ],
+          "split": "test"
+        },
+        {
+          "run": "grpo_n32",
+          "origin": 800,
+          "destination": 900,
+          "past": [
+            600,
+            650,
+            700,
+            750,
+            800
+          ],
+          "split": "test"
+        },
+        {
+          "run": "grpo_n32",
+          "origin": 850,
+          "destination": 950,
+          "past": [
+            650,
+            700,
+            750,
+            800,
+            850
+          ],
+          "split": "test"
+        },
+        {
+          "run": "grpo_n32",
+          "origin": 900,
+          "destination": 1000,
+          "past": [
+            700,
+            750,
+            800,
+            850,
+            900
+          ],
+          "split": "test"
+        },
+        {
+          "run": "reinforce_ada_n8_normstdtrue",
+          "origin": 550,
+          "destination": 650,
+          "past": [
+            350,
+            400,
+            450,
+            500,
+            550
+          ],
+          "split": "test"
+        },
+        {
+          "run": "reinforce_ada_n8_normstdtrue",
+          "origin": 600,
+          "destination": 700,
+          "past": [
+            400,
+            450,
+            500,
+            550,
+            600
+          ],
+          "split": "test"
+        },
+        {
+          "run": "reinforce_ada_n8_normstdtrue",
+          "origin": 650,
+          "destination": 750,
+          "past": [
+            450,
+            500,
+            550,
+            600,
+            650
+          ],
+          "split": "test"
+        },
+        {
+          "run": "reinforce_ada_n8_normstdtrue",
+          "origin": 700,
+          "destination": 800,
+          "past": [
+            500,
+            550,
+            600,
+            650,
+            700
+          ],
+          "split": "test"
+        },
+        {
+          "run": "reinforce_ada_n8_normstdtrue",
+          "origin": 750,
+          "destination": 850,
+          "past": [
+            550,
+            600,
+            650,
+            700,
+            750
+          ],
+          "split": "test"
+        },
+        {
+          "run": "reinforce_ada_n8_normstdtrue",
+          "origin": 800,
+          "destination": 900,
+          "past": [
+            600,
+            650,
+            700,
+            750,
+            800
+          ],
+          "split": "test"
+        },
+        {
+          "run": "reinforce_ada_n8_normstdtrue",
+          "origin": 850,
+          "destination": 950,
+          "past": [
+            650,
+            700,
+            750,
+            800,
+            850
+          ],
+          "split": "test"
+        },
+        {
+          "run": "reinforce_ada_n8_normstdtrue",
+          "origin": 900,
+          "destination": 1000,
+          "past": [
+            700,
+            750,
+            800,
+            850,
+            900
+          ],
+          "split": "test"
+        }
+      ]
+    }
+  },
+  "model": "Step-only (no verified general CE or physical compute); ridge alpha=1 on weighted sum SSE with equal total weight per train run normalized to training count. Train-only weighted standardization. Level on logit scale or increment relative to origin; nested step, step+origin+target slope, add precursor levels, first derivatives, second derivatives; one-sided quadratic fit of raw pass@1 against (step-origin)/100; linear target trend from one-sided linear fit; persistence, mean increment. Clip probabilities at 1e-6; equal-run macro metrics, calibration bins, per-run effects, nonoverlap and contiguous 3-horizon block sensitivity; no independent-family CI.",
+  "emergence": "40%/50% two consecutive observations confirmed by horizon; use all target coordinates; at least 5 distinct trajectories per class per split required; no event classifier possible."
+}

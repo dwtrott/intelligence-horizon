@@ -1,0 +1,138 @@
+{
+  "source_blob": "7f35624cdda179e28974e128cfd0f8eeb04d74de",
+  "source": "https://github.com/allenai/olmicro/blob/main/src/olmicro/recipes.py",
+  "interval": 10000,
+  "rows": [
+    {
+      "size": "275m",
+      "stage": "P",
+      "tokens_per_step": 2621440
+    },
+    {
+      "size": "450m",
+      "stage": "P",
+      "tokens_per_step": 4194304
+    },
+    {
+      "size": "810m",
+      "stage": "P",
+      "tokens_per_step": 5242880
+    },
+    {
+      "size": "1.4b",
+      "stage": "P",
+      "tokens_per_step": 8388608
+    },
+    {
+      "size": "2.7b",
+      "stage": "P",
+      "tokens_per_step": 8388608
+    },
+    {
+      "size": "275m",
+      "stage": "M",
+      "tokens_per_step": 2621440
+    },
+    {
+      "size": "450m",
+      "stage": "M",
+      "tokens_per_step": 2621440
+    },
+    {
+      "size": "810m",
+      "stage": "M",
+      "tokens_per_step": 4194304
+    },
+    {
+      "size": "1.4b",
+      "stage": "M",
+      "tokens_per_step": 8388608
+    },
+    {
+      "size": "2.7b",
+      "stage": "M",
+      "tokens_per_step": 8388608
+    },
+    {
+      "size": "275m",
+      "stage": "L",
+      "tokens_per_step": 2097152
+    },
+    {
+      "size": "450m",
+      "stage": "L",
+      "tokens_per_step": 2097152
+    },
+    {
+      "size": "810m",
+      "stage": "L",
+      "tokens_per_step": 4194304
+    },
+    {
+      "size": "1.4b",
+      "stage": "L",
+      "tokens_per_step": 4194304
+    },
+    {
+      "size": "2.7b",
+      "stage": "L",
+      "tokens_per_step": 4194304
+    }
+  ],
+  "pretrain": [
+    {
+      "size": "275m",
+      "stage": "P",
+      "tokens_per_step": 2621440,
+      "scheduled_eval_token_interval": 26214400000
+    },
+    {
+      "size": "450m",
+      "stage": "P",
+      "tokens_per_step": 4194304,
+      "scheduled_eval_token_interval": 41943040000
+    },
+    {
+      "size": "810m",
+      "stage": "P",
+      "tokens_per_step": 5242880,
+      "scheduled_eval_token_interval": 52428800000
+    },
+    {
+      "size": "1.4b",
+      "stage": "P",
+      "tokens_per_step": 8388608,
+      "scheduled_eval_token_interval": 83886080000
+    },
+    {
+      "size": "2.7b",
+      "stage": "P",
+      "tokens_per_step": 8388608,
+      "scheduled_eval_token_interval": 83886080000
+    }
+  ],
+  "common_regular_token_horizon": 419430400000,
+  "common_horizon_eval_intervals": [
+    {
+      "size": "275m",
+      "intervals": 16
+    },
+    {
+      "size": "450m",
+      "intervals": 10
+    },
+    {
+      "size": "810m",
+      "intervals": 8
+    },
+    {
+      "size": "1.4b",
+      "intervals": 5
+    },
+    {
+      "size": "2.7b",
+      "intervals": 5
+    }
+  ],
+  "status": "configuration only; actual histories and realized token counts not acquired"
+}

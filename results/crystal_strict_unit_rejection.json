@@ -1,0 +1,56 @@
+{
+  "divisors": {},
+  "raw_sha256": "ac49a9353db2a52c86d449b65355b8c74087af90403949fa550b8ed2e105881f",
+  "status": "rejected_training_unit_gate",
+  "training": {
+    "ARC-E 0 shot": {
+      "checks": {
+        "1": {
+          "in_range": false,
+          "max_count_error": 0.496000000013737,
+          "passed": false
+        },
+        "100": {
+          "in_range": true,
+          "max_count_error": 0.010959999999840875,
+          "passed": false
+        }
+      },
+      "distinct": 33,
+      "n": 2376
+    },
+    "GSM8K 5 shot": {
+      "checks": {
+        "1": {
+          "in_range": false,
+          "max_count_error": 0.49800000000050204,
+          "passed": false
+        },
+        "100": {
+          "in_range": true,
+          "max_count_error": 0.006470000000000198,
+          "passed": false
+        }
+      },
+      "distinct": 30,
+      "n": 1319
+    },
+    "HellaSwag 0 shot": {
+      "checks": {
+        "1": {
+          "in_range": false,
+          "max_count_error": 0.49399999994784594,
+          "passed": false
+        },
+        "100": {
+          "in_range": true,
+          "max_count_error": 0.049759999999878346,
+          "passed": false
+        }
+      },
+      "distinct": 39,
+      "n": 10042
+    }
+  },
+  "training_coordinates": 42
+}

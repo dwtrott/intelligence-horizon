@@ -1,0 +1,110 @@
+{
+  "protocol": "research/smol_attention_frozen.md",
+  "revision": "9242b1e837f3e89178776dac0ef2d7634486ab3e",
+  "execution": {
+    "commit": "5bed2085bdd79d7a932fbe7204b3815ba12b9786",
+    "run": 46817810349,
+    "conclusion": "success",
+    "artifact": 15572764938,
+    "artifact_sha256": "55f667c42c2cf74e25288e131e5d1d9bf3be85560f1b93528cb71d7683239234",
+    "json_sha256": "83d90ac91a0c2a22dfd6c67f5306617f451edf482ac2e9e2afd333767d654758",
+    "local_verifier_blob": "003e343b9d39435cab4c5448da8fced84cfead48",
+    "local_verifier_runs": 2,
+    "byte_identical": true,
+    "max_prediction_error": 1.1102230246251565e-16
+  },
+  "design": {
+    "runs": 6,
+    "training_rows_per_outer_fold": 25,
+    "test_rows": 60,
+    "disjoint_test_rows": 12,
+    "horizon_tokens": 4718592000,
+    "latest_allowed_train_target": 18874368000,
+    "earliest_test_feature": 20447232000,
+    "duplicate_eval_records": 42,
+    "source_outcome_export_before_freeze": false
+  },
+  "test": {
+    "persistence": {
+      "log_loss": 0.6917472330230894,
+      "mse": 0.00009123307159826693,
+      "bias": -0.00632216888260688,
+      "ece": 0.00632216888260688
+    },
+    "loss_tokens": {
+      "log_loss": 0.6922430164889917,
+      "mse": 0.00033764537581728953,
+      "bias": -0.015859141342666905,
+      "ece": 0.015859141342666905
+    },
+    "target_history": {
+      "log_loss": 0.6926151640693272,
+      "mse": 0.0005220423237439389,
+      "bias": -0.02054733414677125,
+      "ece": 0.02054733414677125
+    },
+    "static_precursor": {
+      "log_loss": 0.6926549082676873,
+      "mse": 0.0005417094936290211,
+      "bias": -0.020974083652651417,
+      "ece": 0.020974083652651417
+    },
+    "velocity": {
+      "log_loss": 0.6926943323663204,
+      "mse": 0.0005612126920853499,
+      "bias": -0.02150195328187806,
+      "ece": 0.02150195328187806
+    },
+    "acceleration": {
+      "log_loss": 0.6927146495107305,
+      "mse": 0.0005712619820318904,
+      "bias": -0.021667798295505025,
+      "ece": 0.021667798295505025
+    }
+  },
+  "contrasts": {
+    "static_precursor_minus_velocity": {
+      "pooled_log_loss_improvement": -0.0000394240986331,
+      "descriptive_equal_run_bootstrap_95": [
+        -0.00010647213389094097,
+        0.000015568564425231617
+      ],
+      "disjoint_improvement": -0.000014540828052966859,
+      "positive_runs": 2
+    },
+    "velocity_minus_acceleration": {
+      "pooled_log_loss_improvement": -0.0000203171444101,
+      "descriptive_equal_run_bootstrap_95": [
+        -0.00005200567002254216,
+        0.000001314465086443839
+      ],
+      "disjoint_improvement": -0.000005386334686052763,
+      "positive_runs": 3
+    },
+    "target_history_minus_acceleration": {
+      "pooled_log_loss_improvement": -0.0000994854414033,
+      "descriptive_equal_run_bootstrap_95": [
+        -0.00016876237382335013,
+        -0.00004857773710707317
+      ],
+      "disjoint_improvement": -0.00005077920576301853,
+      "positive_runs": 0
+    },
+    "persistence_minus_acceleration": {
+      "pooled_log_loss_improvement": -0.0009674164876411,
+      "descriptive_equal_run_bootstrap_95": [
+        -0.0015793189508508572,
+        -0.00039802498507977385
+      ],
+      "disjoint_improvement": -0.0009499774026636709,
+      "positive_runs": 0
+    }
+  },
+  "limitations": [
+    "Soft-label log loss; not individual-response log loss or Brier score.",
+    "Token count is compute proxy; loss provenance not established as general validation loss.",
+    "Few related attention trajectories, overlapping fitted training sets; bootstrap range descriptive.",
+    "Public qualitative trends known; no advanced math or parameter-scale validation.",
+    "Forecast model regularization may explain underprediction; no post-hoc changes to frozen pilot."
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "run": 46585817736,
+  "job": 142431341016,
+  "source_commit": "e939c34d8c900484effb6363b25ebfbdc8c3ed31",
+  "source": "decoded CI job log, metric values not retained",
+  "records": [
+    {
+      "common_count": 68,
+      "metrics": {
+        "arithmetic": {
+          "500": {
+            "at_or_above_budget": false,
+            "count": 68,
+            "first": 740000,
+            "last": 1410000,
+            "step_sha256": "6d3555a9622fe68f9b9f9b3655a9cfd47d6ed21a0c4124883012b10499d16bf6"
+          },
+          "2000": {
+            "at_or_above_budget": false,
+            "count": 68,
+            "first": 740000,
+            "last": 1410000,
+            "step_sha256": "6d3555a9622fe68f9b9f9b3655a9cfd47d6ed21a0c4124883012b10499d16bf6"
+          },
+          "same_step_set": true
+        },
+        "gold_math_bpb": {
+          "500": {
+            "at_or_above_budget": false,
+            "count": 68,
+            "first": 740000,
+            "last": 1410000,
+            "step_sha256": "6d3555a9622fe68f9b9f9b3655a9cfd47d6ed21a0c4124883012b10499d16bf6"
+          },
+          "2000": {
+            "at_or_above_budget": false,
+            "count": 68,
+            "first": 740000,
+            "last": 1410000,
+            "step_sha256": "6d3555a9622fe68f9b9f9b3655a9cfd47d6ed21a0c4124883012b10499d16bf6"
+          },
+          "same_step_set": true
+        },
+        "target": {
+          "500": {
+            "at_or_above_budget": false,
+            "count": 68,
+            "first": 740000,
+            "last": 1410000,
+            "step_sha256": "6d3555a9622fe68f9b9f9b3655a9cfd47d6ed21a0c4124883012b10499d16bf6"
+          },
+          "2000": {
+            "at_or_above_budget": false,
+            "count": 68,
+            "first": 740000,
+            "last": 1410000,
+            "step_sha256": "6d3555a9622fe68f9b9f9b3655a9cfd47d6ed21a0c4124883012b10499d16bf6"
+          },
+          "same_step_set": true
+        },
+        "tokens": {
+          "2000": {
+            "at_or_above_budget": true,
+            "count": 2000,
+            "first": 736875,
+            "last": 1412643,
+            "step_sha256": "0e4fbd5a337063f3a47cc8ab386af2eb54871c00c57172b70680beeb38540590"
+          }
+        },
+        "validation_ce": {
+          "500": {
+            "at_or_above_budget": false,
+            "count": 68,
+            "first": 740000,
+            "last": 1410000,
+            "step_sha256": "6d3555a9622fe68f9b9f9b3655a9cfd47d6ed21a0c4124883012b10499d16bf6"
+          },
+          "2000": {
+            "at_or_above_budget": false,
+            "count": 68,
+            "first": 740000,
+            "last": 1410000,
+            "step_sha256": "6d3555a9622fe68f9b9f9b3655a9cfd47d6ed21a0c4124883012b10499d16bf6"
+          },
+          "same_step_set": true
+        }
+      },
+      "project": "Olmo-3-1025-7B",
+      "run": "ej79z38y",
+      "token_common_count": 1
+    },
+    {
+      "common_count": 197,
+      "metrics": {
+        "arithmetic": {
+          "500": {
+            "at_or_above_budget": false,
+            "count": 197,
+            "first": 136000,
+            "last": 332000,
+            "step_sha256": "d956a8ab57fd42dc2f4e10005c58d002f467111e9a59a8faf4d117f36c2bcb02"
+          },
+          "2000": {
+            "at_or_above_budget": false,
+            "count": 197,
+            "first": 136000,
+            "last": 332000,
+            "step_sha256": "d956a8ab57fd42dc2f4e10005c58d002f467111e9a59a8faf4d117f36c2bcb02"
+          },
+          "same_step_set": true
+        },
+        "gold_math_bpb": {
+          "500": {
+            "at_or_above_budget": false,
+            "count": 197,
+            "first": 136000,
+            "last": 332000,
+            "step_sha256": "d956a8ab57fd42dc2f4e10005c58d002f467111e9a59a8faf4d117f36c2bcb02"
+          },
+          "2000": {
+            "at_or_above_budget": false,
+            "count": 197,
+            "first": 136000,
+            "last": 332000,
+            "step_sha256": "d956a8ab57fd42dc2f4e10005c58d002f467111e9a59a8faf4d117f36c2bcb02"
+          },
+          "same_step_set": true
+        },
+        "target": {
+          "500": {
+            "at_or_above_budget": false,
+            "count": 197,
+            "first": 136000,
+            "last": 332000,
+            "step_sha256": "d956a8ab57fd42dc2f4e10005c58d002f467111e9a59a8faf4d117f36c2bcb02"
+          },
+          "2000": {
+            "at_or_above_budget": false,
+            "count": 197,
+            "first": 136000,
+            "last": 332000,
+            "step_sha256": "d956a8ab57fd42dc2f4e10005c58d002f467111e9a59a8faf4d117f36c2bcb02"
+          },
+          "same_step_set": true
+        },
+        "tokens": {
+          "2000": {
+            "at_or_above_budget": true,
+            "count": 2000,
+            "first": 135098,
+            "last": 332891,
+            "step_sha256": "b3b94b7b276733f31b2e035035e26e38f5ee7b4dba4f241454fc6a22e6eb113d"
+          }
+        },
+        "validation_ce": {
+          "500": {
+            "at_or_above_budget": false,
+            "count": 197,
+            "first": 136000,
+            "last": 332000,
+            "step_sha256": "d956a8ab57fd42dc2f4e10005c58d002f467111e9a59a8faf4d117f36c2bcb02"
+          },
+          "2000": {
+            "at_or_above_budget": false,
+            "count": 197,
+            "first": 136000,
+            "last": 332000,
+            "step_sha256": "d956a8ab57fd42dc2f4e10005c58d002f467111e9a59a8faf4d117f36c2bcb02"
+          },
+          "same_step_set": true
+        }
+      },
+      "project": "Olmo-3-1125-32B",
+      "run": "9o6ojvac",
+      "token_common_count": 5
+    },
+    {
+      "common_count": 71,
+      "metrics": {
+        "arithmetic": {
+          "500": {
+            "at_or_above_budget": false,
+            "count": 71,
+            "first": 608000,
+            "last": 678000,
+            "step_sha256": "cf8c62f18c52b75d3273271f3df3f995ad88d95d890ff759ceb2cf87be515e98"
+          },
+          "2000": {
+            "at_or_above_budget": false,
+            "count": 71,
+            "first": 608000,
+            "last": 678000,
+            "step_sha256": "cf8c62f18c52b75d3273271f3df3f995ad88d95d890ff759ceb2cf87be515e98"
+          },
+          "same_step_set": true
+        },
+        "gold_math_bpb": {
+          "500": {
+            "at_or_above_budget": false,
+            "count": 71,
+            "first": 608000,
+            "last": 678000,
+            "step_sha256": "cf8c62f18c52b75d3273271f3df3f995ad88d95d890ff759ceb2cf87be515e98"
+          },
+          "2000": {
+            "at_or_above_budget": false,
+            "count": 71,
+            "first": 608000,
+            "last": 678000,
+            "step_sha256": "cf8c62f18c52b75d3273271f3df3f995ad88d95d890ff759ceb2cf87be515e98"
+          },
+          "same_step_set": true
+        },
+        "target": {
+          "500": {
+            "at_or_above_budget": false,
+            "count": 71,
+            "first": 608000,
+            "last": 678000,
+            "step_sha256": "cf8c62f18c52b75d3273271f3df3f995ad88d95d890ff759ceb2cf87be515e98"
+          },
+          "2000": {
+            "at_or_above_budget": false,
+            "count": 71,
+            "first": 608000,
+            "last": 678000,
+            "step_sha256": "cf8c62f18c52b75d3273271f3df3f995ad88d95d890ff759ceb2cf87be515e98"
+          },
+          "same_step_set": true
+        },
+        "tokens": {
+          "2000": {
+            "at_or_above_budget": true,
+            "count": 2000,
+            "first": 607016,
+            "last": 678952,
+            "step_sha256": "dcf719158abc81f052bb464c095abfab5fe8cd851b4a503408ad3835728c7d18"
+          }
+        },
+        "validation_ce": {
+          "500": {
+            "at_or_above_budget": false,
+            "count": 71,
+            "first": 608000,
+            "last": 678000,
+            "step_sha256": "cf8c62f18c52b75d3273271f3df3f995ad88d95d890ff759ceb2cf87be515e98"
+          },
+          "2000": {
+            "at_or_above_budget": false,
+            "count": 71,
+            "first": 608000,
+            "last": 678000,
+            "step_sha256": "cf8c62f18c52b75d3273271f3df3f995ad88d95d890ff759ceb2cf87be515e98"
+          },
+          "same_step_set": true
+        }
+      },
+      "project": "Olmo-3-1125-32B",
+      "run": "0ttgnsmq",
+      "token_common_count": 1
+    }
+  ]
+}

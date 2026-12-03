@@ -1,0 +1,66 @@
+[
+  {
+    "run": "math_orig_6epochs_full_lr0.0002_bs24",
+    "step": 312,
+    "hashes": {
+      "test_answer_types5_seed2.npy": "965cd673a74c43155808f87d474ac8f98ab1f201",
+      "train_answer_types5_seed2.npy": "312f5d17684151d548a760bc230099a4da446469",
+      "train_num_tokens.npy": "19881780ad564aeae04ec05702d9d1dfd4685d0a",
+      "train_perplexities.npy": "6b7344701f5716da2924f7b237fdd6a32e1ee6fc"
+    },
+    "train": {
+      "counts": [
+        560,
+        29975,
+        6965
+      ],
+      "correct": 0.014933333333333333,
+      "recognized": 0.8142666666666667,
+      "conditional": 0.01833961028328148
+    },
+    "test": {
+      "counts": [
+        370,
+        20231,
+        4399
+      ],
+      "correct": 0.0148,
+      "recognized": 0.82404,
+      "conditional": 0.017960293189650988
+    },
+    "train_token_weighted_nll": 1.1741384190556206,
+    "train_solution_tokens": 1650026
+  },
+  {
+    "run": "math_orig_6epochs_full_lr0.0002_bs24",
+    "step": 625,
+    "hashes": {
+      "test_answer_types5_seed2.npy": "acd3137a735fba34f3aeb91e47235016eb9d10be",
+      "train_answer_types5_seed2.npy": "f95f5d7c330ee0fa6ccfed76d55743cfdc7e7e65",
+      "train_num_tokens.npy": "19881780ad564aeae04ec05702d9d1dfd4685d0a",
+      "train_perplexities.npy": "b10cb0448c21eef43f410366762ca1b6eaab1f61"
+    },
+    "train": {
+      "counts": [
+        1065,
+        35292,
+        1143
+      ],
+      "correct": 0.0284,
+      "recognized": 0.96952,
+      "conditional": 0.02929284594438485
+    },
+    "test": {
+      "counts": [
+        555,
+        23803,
+        642
+      ],
+      "correct": 0.0222,
+      "recognized": 0.97432,
+      "conditional": 0.022785121931193038
+    },
+    "train_token_weighted_nll": 0.7163354364066409,
+    "train_solution_tokens": 1650026
+  }
+]

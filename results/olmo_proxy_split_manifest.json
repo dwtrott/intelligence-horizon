@@ -1,0 +1,58 @@
+{
+  "status": "frozen before outcome inspection; conditional on exact coordinate verification",
+  "coverage_run": 46585817736,
+  "source_revision": "f11e3608ffd637c3bfcadda3fda96d5db4fe4867",
+  "target": "eval/downstream/arc_challenge_test_mc_5shot_fast (accuracy v2)",
+  "loss": "eval/lm/c4_en-validation/CE loss",
+  "precursor": "negative eval/downstream/basic_skills_arithmetic_rc_5shot (log soft loss v2)",
+  "secondary_precursor": "negative eval/downstream/minerva_math_500_gold_bpb_0shot (BPB v2); teacher forced, no independent solve-rate claim",
+  "horizon_tokens": 83886080000,
+  "segments": [
+    {
+      "run": "ej79z38y",
+      "size": 7000000000,
+      "batch_tokens": 4194304,
+      "train_origin_min": 740000,
+      "train_destination_max": 1100000,
+      "test_origin_min": 1120000,
+      "test_destination_max": 1410000
+    },
+    {
+      "run": "9o6ojvac",
+      "size": 32000000000,
+      "batch_tokens": 8388608,
+      "test_origin_min": 136000,
+      "test_destination_max": 332000
+    },
+    {
+      "run": "0ttgnsmq",
+      "size": 32000000000,
+      "batch_tokens": 8388608,
+      "test_origin_min": 608000,
+      "test_destination_max": 678000
+    }
+  ],
+  "join_rule": "exact validated global checkpoint step and exact horizon only; require logged coordinate agreement; do not join segments or use nearest future observation",
+  "derivatives": "one-sided OLS linear/quadratic fits on last 5 distinct precursor measurements within same segment at or before origin, x measured in horizon units, centered at origin; complete 5-point history required in all compared variants",
+  "models": [
+    "loss only",
+    "loss and log nominal 6*N*destination_tokens",
+    "add origin target and target slope",
+    "add static precursors",
+    "add precursor slopes",
+    "add precursor curvatures"
+  ],
+  "controls": [
+    "persistence",
+    "clipped one-sided target trend"
+  ],
+  "fit": "fixed ridge alpha=1 on standardized train features only; predict logit of clipped destination accuracy, intercept unpenalized; no held-out tuning; disclose approximate nominal compute and single training size",
+  "scores": [
+    "fractional Bernoulli log loss",
+    "Brier score on aggregate target fraction",
+    "calibration mean bias and fixed 0.1-wide reliability bins",
+    "paired temporal block bootstrap 5 consecutive forecast origins within segment, descriptive only"
+  ],
+  "uncertainty": "segments of same 32B model dependent; no family-level inference, scale trend or independent trajectory count; report each segment separately",
+  "emergence": "not assessed by this regression; retain prior .40/.50 sustained-crossing rule and minimum trajectory count for separate emergence classifier"
+}
