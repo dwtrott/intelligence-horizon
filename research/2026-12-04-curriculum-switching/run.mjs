@@ -24,9 +24,9 @@ return {a,critical,matched,rows,scaling,verification:{grid:rows.length,branches:
 }
 function plot(r){
 const colors=["#0072B2","#D55E00","#009E73","#CC79A7"], W=850,H=390;
-const X=k=>65+ k/2.5*330, Y=y=>315-(y+.8)/1.3*275, X2=k=>480+k/2.5*330,Y2=y=>315-y/1.5*275;
+const X=k=>65+ k/2.5*330, Y=y=>315-(y+.8)/1.8*275, X2=k=>480+k/2.5*330,Y2=y=>315-y/1.5*275;
 let s=`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><rect width="100%" height="100%" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#202124"><text x="65" y="23" font-size="16">A. Per-update Floquet growth</text><text x="480" y="23" font-size="16">B. Stable periodic branch amplitude</text>`;
-for(const v of [-.8,-.6,-.4,-.2,0,.2,.4])s+=`<path d="M65 ${Y(v)}H395" stroke="${v===0?"#333":"#ddd"}"/><text x="58" y="${Y(v)+4}" text-anchor="end">${v.toFixed(1)}</text>`;
+for(const v of [-.8,-.6,-.4,-.2,0,.2,.4,.6,.8,1])s+=`<path d="M65 ${Y(v)}H395" stroke="${v===0?"#333":"#ddd"}"/><text x="58" y="${Y(v)+4}" text-anchor="end">${v.toFixed(1)}</text>`;
 for(const v of [0,.5,1,1.5])s+=`<path d="M480 ${Y2(v)}H810" stroke="#ddd"/><text x="473" y="${Y2(v)+4}" text-anchor="end">${v.toFixed(1)}</text>`;
 for(const k of [0,.5,1,1.5,2,2.5])for(const x of [X(k),X2(k)])s+=`<text x="${x}" y="334" text-anchor="middle">${k}</text>`;
 for(const c of r.critical){let rows=r.rows.filter(x=>x.m===c.m),col=colors[c.m-1];s+=`<path d="M${rows.map(x=>`${X(x.k)},${Y(x.perStepLogGrowth)}`).join(" L")}" fill="none" stroke="${col}" stroke-width="2"/><path d="M${X(c.kc)} 40V315" stroke="${col}" stroke-dasharray="3 5" opacity=".55"/>`;let p=[[c.kc,0],...rows.filter(x=>x.branch?.converged).map(x=>[x.k,x.branch.amplitude])];s+=`<path d="M${p.map(([k,v])=>`${X2(k)},${Y2(v)}`).join(" L")}" stroke="${col}" stroke-width="2" fill="none"/><text x="${70+(c.m-1)*190}" y="378" fill="${col}">m=${c.m}, threshold ${c.kc.toFixed(4)}</text>`}
