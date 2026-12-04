@@ -1,0 +1,168 @@
+{
+  "accuracy": {
+    "contrasts": {
+      "additive-interactions": [
+        0.00001713033283598499,
+        -0.00015027954710718344,
+        0.00015200675541012087
+      ],
+      "null-additive": [
+        0.00011169537677692538,
+        -0.000038953106250434094,
+        0.00032537231080300756
+      ],
+      "null-interactions": [
+        0.0001288257096129104,
+        -0.00002050224820768356,
+        0.0002813369998146961
+      ]
+    },
+    "events": null,
+    "groups": 6,
+    "metrics": {
+      "additive": [
+        0.45535842279937183,
+        0.14076485463274008,
+        -0.001464049092527185
+      ],
+      "historical": [
+        0.4550748546495981,
+        0.1406772843822844,
+        0.00253846153846154
+      ],
+      "interactions": [
+        0.4553412924665359,
+        0.1407586966997005,
+        -0.0014310430280892856
+      ],
+      "null": [
+        0.4554701181761488,
+        0.14079481620108011,
+        -0.0015136263096529074
+      ],
+      "persistence": [
+        0.4564175234853433,
+        0.14104982517482517,
+        0.0017016317016317025
+      ]
+    },
+    "n": 149,
+    "runs": 13
+  },
+  "contrast_order": [
+    "improvement",
+    "lo",
+    "hi"
+  ],
+  "events": {
+    "contrasts": {
+      "additive-interactions": [
+        -0.04165277072729323,
+        -0.07349449209193835,
+        -0.01439050425358489
+      ],
+      "null-additive": [
+        0.05893081604148734,
+        0.023753528122753234,
+        0.09810768018048195
+      ],
+      "null-interactions": [
+        0.01727804531419411,
+        -0.006758374262180025,
+        0.03688876546559286
+      ]
+    },
+    "events": 15,
+    "groups": 6,
+    "metrics": {
+      "additive": [
+        0.509250662394403,
+        0.14357261710373095,
+        -0.04832849912732646
+      ],
+      "interactions": [
+        0.5509034331216962,
+        0.14621579811748447,
+        -0.050941653012553316
+      ],
+      "null": [
+        0.5681814784358904,
+        0.15309516101280166,
+        -0.04530154428533891
+      ],
+      "prevalence": [
+        0.40159461697591964,
+        0.12044562236099651,
+        -0.018999728545168088
+      ]
+    },
+    "n": 126,
+    "runs": 13
+  },
+  "folds": {
+    "C4|750M": {
+      "at_risk": 23,
+      "event_fit_has_both_classes": true,
+      "events": 1,
+      "test": 24,
+      "threshold": 0.21
+    },
+    "DCLM-Baseline (QC 10%)|300M": {
+      "at_risk": 22,
+      "event_fit_has_both_classes": true,
+      "events": 0,
+      "test": 22,
+      "threshold": 0.21
+    },
+    "DCLM-Baseline (QC 20%)|300M": {
+      "at_risk": 17,
+      "event_fit_has_both_classes": true,
+      "events": 3,
+      "test": 22,
+      "threshold": 0.2
+    },
+    "DCLM-Baseline (QC 7%, FW2)|300M": {
+      "at_risk": 23,
+      "event_fit_has_both_classes": true,
+      "events": 5,
+      "test": 33,
+      "threshold": 0.2
+    },
+    "DCLM-Baseline (QC 7%, FW3)|750M": {
+      "at_risk": 22,
+      "event_fit_has_both_classes": true,
+      "events": 1,
+      "test": 24,
+      "threshold": 0.21
+    },
+    "Dolma1.6++|750M": {
+      "at_risk": 19,
+      "event_fit_has_both_classes": true,
+      "events": 5,
+      "test": 24,
+      "threshold": 0.2
+    }
+  },
+  "matched_groups": 6,
+  "matched_origins": 149,
+  "matched_runs": 13,
+  "metric_order": [
+    "logloss",
+    "brier",
+    "bias"
+  ],
+  "pooled_singular_values": [
+    0.18200803280465352,
+    0.14286628096841905,
+    0.1148082981256582
+  ],
+  "strata": {
+    "1": 203,
+    "2": 58,
+    "3": 11
+  },
+  "within_stratum_ranks": {
+    "1": 58,
+    "2": 11
+  }
+}
