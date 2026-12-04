@@ -1,0 +1,41 @@
+[
+  {
+    "A": -1,
+    "points": 3000,
+    "minimum_sample_margin": 0.6566521316861625,
+    "minimum_exact_error_margin": 0.7199322849289467,
+    "mesh_correction": 0.031234619361006227,
+    "continuous_margin": 0.6254175123251563,
+    "passed": true,
+    "direct_counts": [
+      0,
+      0
+    ]
+  },
+  {
+    "A": 0,
+    "points": 3000,
+    "minimum_sample_margin": 0.2689371627907171,
+    "minimum_exact_error_margin": 0.2800496434779605,
+    "mesh_correction": 0.031234619361006227,
+    "continuous_margin": 0.2377025434297109,
+    "passed": true,
+    "direct_counts": [
+      1,
+      1
+    ]
+  },
+  {
+    "A": -0.28,
+    "points": 3000,
+    "minimum_sample_margin": 0.000049643477960148224,
+    "minimum_exact_error_margin": 0.00004964347796047336,
+    "mesh_correction": 0.031234619361006227,
+    "continuous_margin": -0.031184975883046077,
+    "passed": false,
+    "direct_counts": [
+      1,
+      1
+    ]
+  }
+]
