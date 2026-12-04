@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360">
+<rect width="720" height="360" fill="white"/>
+<g font-family="sans-serif" fill="#17263a"><text x="20" y="28" font-size="19">Relative accuracy: incremental interaction advantage</text><text x="20" y="48" font-size="12">91 pairs; six corpus-size groups; descriptive bootstrap; positive favors interactions</text>
+<line x1="288.8888888888889" x2="288.8888888888889" y1="65" y2="310" stroke="#777"/><text x="288.8888888888889" y="328" font-size="12" text-anchor="middle">0.000</text>
+<line x1="386.6666666666667" x2="386.6666666666667" y1="65" y2="310" stroke="#e5e7eb"/><text x="386.6666666666667" y="328" font-size="12" text-anchor="middle">0.004</text>
+<line x1="484.44444444444446" x2="484.44444444444446" y1="65" y2="310" stroke="#e5e7eb"/><text x="484.44444444444446" y="328" font-size="12" text-anchor="middle">0.008</text>
+<line x1="582.2222222222223" x2="582.2222222222223" y1="65" y2="310" stroke="#e5e7eb"/><text x="582.2222222222223" y="328" font-size="12" text-anchor="middle">0.012</text>
+<line x1="680.0000000000001" x2="680.0000000000001" y1="65" y2="310" stroke="#e5e7eb"/><text x="680.0000000000001" y="328" font-size="12" text-anchor="middle">0.016</text>
+<text x="20" y="92" font-size="14">Additive</text><line x1="273.2562791870278" x2="302.3342201751772" y1="88" y2="88" stroke="#216c96" stroke-width="3"/><circle cx="290.4114238523303" cy="88" r="5" fill="#216c96"/>
+<text x="20" y="140" font-size="14">Constant 0.5</text><line x1="271.42624891364187" x2="328.86652649565883" y1="136" y2="136" stroke="#216c96" stroke-width="3"/><circle cx="299.6951263655287" cy="136" r="5" fill="#216c96"/>
+<text x="20" y="188" font-size="14">Common driver</text><line x1="296.72459080885204" x2="311.8236292629831" y1="184" y2="184" stroke="#216c96" stroke-width="3"/><circle cx="304.52466448365664" cy="184" r="5" fill="#216c96"/>
+<text x="20" y="236" font-size="14">Historical average</text><line x1="324.90094276388527" x2="453.2934492184528" y1="232" y2="232" stroke="#216c96" stroke-width="3"/><circle cx="380.7189001172096" cy="232" r="5" fill="#216c96"/>
+<text x="20" y="284" font-size="14">Persistence</text><line x1="453.88804344845414" x2="647.5022761831757" y1="280" y2="280" stroke="#216c96" stroke-width="3"/><circle cx="542.8353119575349" cy="280" r="5" fill="#216c96"/>
+<text x="460" y="348" font-size="12" text-anchor="middle">Log loss reduction</text></g></svg>
