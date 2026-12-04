@@ -1,0 +1,23 @@
+# 2026-12-03 — Critical-mode correction after eliminating stable capabilities
+
+## Result 1: spectral inertia, not just contraction
+
+For a frozen equilibrium of c'=sigmoid(a+Wc)-c in the cube, W symmetric, put D=diag(c_i(1-c_i))>0. The Jacobian J=DW-I is similar to the symmetric matrix K=D^(1/2) W D^(1/2)-I. This is a frozen-equilibrium statement, not stability of a time-dependent trajectory. Use an orthogonal retained/transverse split in these symmetrized coordinates (which need not equal the original Euclidean capability coordinates). Write K=[[A,B^T],[B,H]], H<=-gamma I with gamma>0. Then define S=A-B^T H^(-1) B. Block Gaussian elimination by an invertible congruence gives diag(S,H), so by Sylvester inertia K and S have exactly the same number of positive and zero eigenvalues. In particular K is strictly stable iff S<0. For a zero eigenvector v of S, the full eigenvector is (v,-H^(-1)Bv). The correction is positive semidefinite and bounded by ||B||^2/gamma, hence naive projection A systematically underestimates the frozen instability in Loewner order. If lambda_max(A)<-||B||^2/gamma then K<0; if lambda_max(A)>0 then K has a positive eigenvalue. Between those bounds the naive quotient cannot decide. The exact test via S resolves that gap. At zero, the eliminated coordinate need not be zero. For lambda outside spec(H), exact eigenvalue equation is [A+B^T(lambda I-H)^(-1)B]v=lambda v, so S is a zero-frequency correction, not a guarantee of eigenvalue or time-course equality. For |lambda|<gamma the correction relative to S has norm <= ||B||^2 |lambda|/[gamma(gamma-|lambda|)]. This follows directly from the resolvent identity. The bound is informative for slow modes well separated from transverse decay.
+
+For nonsymmetric J one can still use Schur complement at zero when H invertible, but the inertia/positive-semidefinite conclusions do not follow. Also, at a nonhyperbolic equilibrium, a zero eigenvalue alone does not certify a saddle-node: require transversality and quadratic nondegeneracy as in the earlier fold theorem.
+
+## Result 2: exact linear memory explains why naive Markov compression can fail
+
+For constant linearized blocks, m'=Am+B^T e, e'=Bm+He, variation of constants gives exactly
+
+m'(t)=Am(t)+B^T exp(tH)e(0)+integral_0^t B^T exp((t-s)H) B m(s) ds.
+
+The kernel norm is <= ||B||^2 exp(-gamma t). Replacing the memory by its infinite-time static integral yields S m. If ||m||<=M and ||m'||<=V on [0,t], the instantaneous difference from the static corrected field is bounded by ||B|| exp(-gamma t)||e(0)|| + ||B||^2 [M exp(-gamma t)/gamma + V/gamma^2]. Split the convolution into difference m(s)-m(t), then bound the missing tail. This is not a uniform relative error near criticality; integrating the defect can amplify it. A reduced model with memory can preserve response information that a same-dimensional Markov projection discards. For time-dependent blocks a propagator replaces exp(tH); no frozen stability argument alone is adequate.
+
+## Testable implication
+
+If independent small perturbations at matched state and driver identify the response J, compare a fixed-rank PCA quotient, naive projected Jacobian, and memory/Schur-corrected quotient on held-out perturbations and driver regimes. A positive upper confidence bound on transverse contraction is not enough to certify criticality: need a negative upper bound for transverse symmetric block, a well-conditioned intervention basis, and error small relative to spectral margin. A sufficient certification with operator error <=eta on K is lambda_max(Khat)+eta<0 or lambda_max(Khat)-eta>0 (Weyl); otherwise abstain. If estimating J instead of K, D uncertainty and similarity conditioning must be propagated. No claim that benchmark scores are true capability coordinates or that a reduced model decreases network parameter count.
+
+## Executed analytical illustration (synthetic, not LLM evidence)
+
+Take a two-capability sigmoid system with fixed equilibrium c=(1/4,1/4), D=3/16 I, and W=(K+I)/D, a=logit(c)-Wc. In mean/difference orthonormal coordinates set A=mu, H=-gamma, B=b. The actual eigenvalue crossing occurs at mu=-b^2/gamma, whereas the naive scalar quotient crosses at zero. The example moves the driver with mu to maintain an equilibrium; it demonstrates a spectral crossing, not a saddle-node. sweep.js computes eigenvalues, determinant, inertia, corrected slow eigenvalue error bound and original-coordinate equilibrium/Jacobian reconstruction. It also renders actual SVG curves from the sweep. No empirical fitting, no paid compute, no novelty claim for standard Schur complements or memory identities. The contribution is their explicit application and falsifiable constraints for the Intelligence Horizon model.
