@@ -1,0 +1,54 @@
+{
+  "files": 19921,
+  "identity_valid": 18540,
+  "identity_mismatches": 1381,
+  "mismatch_task": "lambada_openai",
+  "tasks": 101,
+  "zip_sha256": "ac3067d90a3b9331009e23f8f3402da4dbbc91c3bd310f89a8c711cecc1af92e",
+  "inventory_sha256": "f6f8887d9557f327c976a3d3bfc9a72e9977d0ce5e9627f3c7d21b5615063870",
+  "task_groups": {
+    "blimp": {
+      "groups": 2158,
+      "multiple_valid_files": 581,
+      "no_valid_file": 0
+    },
+    "arc_challenge": {
+      "groups": 2771,
+      "multiple_valid_files": 0,
+      "no_valid_file": 0
+    },
+    "lambada_openai": {
+      "groups": 2410,
+      "multiple_valid_files": 169,
+      "no_valid_file": 976
+    },
+    "hendrycks_math": {
+      "groups": 640,
+      "multiple_valid_files": 134,
+      "no_valid_file": 0
+    },
+    "winogender": {
+      "groups": 4191,
+      "multiple_valid_files": 7,
+      "no_valid_file": 0
+    }
+  },
+  "geometry_frozen": {
+    "fit_seeds": [
+      1,
+      3,
+      4,
+      6,
+      7
+    ],
+    "test_seeds": [
+      8,
+      9
+    ],
+    "origins_per_seed": 44,
+    "fit_n": 220,
+    "test_n": 88,
+    "model_size": "14M",
+    "loss_control": false
+  }
+}
