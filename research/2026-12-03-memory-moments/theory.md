@@ -1,0 +1,16 @@
+# 2026-12-03 — First-order memory correction near criticality
+
+Follow-up to critical-schur/theory.md. Consider the frozen symmetric representation K=[[A,B^T],[B,H]], H <= -gamma I. Exact retained eigenproblem for |lambda|<gamma: [A+B^T(lambda I-H)^(-1)B]v=lambda v. Set T=-H>0, S=A+B^T T^(-1)B and M=I+B^T T^(-2)B.
+
+Resolvent expansion (exact):
+(T+lambda I)^(-1)=T^(-1)-lambda T^(-2)+lambda^2 T^(-2)(T+lambda I)^(-1).
+Consequently (S-lambda M)v=-lambda^2 B^T T^(-2)(T+lambda I)^(-1)Bv.
+The residual of the mass-corrected reduced eigenproblem is bounded by ||B||^2 |lambda|^2/[gamma^2(gamma-|lambda|)] times ||v||. This is quadratic rather than linear in frequency. Define L=M^(-1/2) S M^(-1/2). For real full eigenvalue lambda in this disk, w=M^(1/2)v is nonzero, and ||(L-lambda I)w||/||w|| is bounded by the same expression because ||M^(-1/2)||<=1. Symmetry then gives dist(lambda,spec(L)) <= that bound. This is a one-sided spectral proximity result, not a bijection of all eigenvalues or uniform relative error. L has exactly the inertia of S; hence all positive and zero eigenvalue counts of K are retained. The effective model M m'=S m retains the static threshold and the leading slow-mode response without storing the full transverse state.
+
+At a simple crossing, K(mu) smooth and H uniformly negative, S(mu0)v=0, normalize v^Tv=1. Full zero eigenvector is z=(v,T^-1 Bv). The derivative of the simple full eigenvalue is z^T K' z/(z^T z)=v^T S' v/(v^T Mv), by differentiating S and using z. The simple generalized eigenvalue derivative of S v=lambda Mv at lambda=0 is the same. Static S alone generally predicts the wrong slope. This statement is about a frozen spectral crossing, not a nonlinear saddle-node or time-dependent stability. For a saddle-node, center-manifold quadratic and driver transversality conditions are still required.
+
+For time-domain use, the approximation assumes slow retained motion and transverse initial conditions near their forced response. The exact kernel and initial transient from previous note remain necessary for rapid interventions. Frequency-dependent reduction and moment matching are established methods (e.g. https://vannevar.ece.uw.edu/techsite/papers/refer/UWEETR-2003-0021.html); this is an application to the proposed capability model, not a priority claim.
+
+Falsification design: at matched frozen checkpoints estimate local small-intervention responses at several delays, identify H,B only with sufficient excitation and independent perturbations. Compare rank-matched static and mass-corrected models on held-out impulse responses, predeclare a slow frequency band based on independent training data and reject if residual exceeds the propagated measurement bound. No prediction of architectural compression: compare parameter count, actual inference FLOPs, latency and memory on equal evaluation/inference budgets separately. No inference from benchmark manifolds.
+
+Numerical illustration: 2x2 symmetric K with A=mu, H=-0.6, B=0.3; choose S in [-0.10,0.10] in 0.002 increments, so mu=S-0.15. Compare exact eigenvalue closest to zero, static S, mass-corrected S/M. Verify inertia sign, quadratic bound, derivative at crossing. Synthetic analytic example, no empirical LLM claim.
