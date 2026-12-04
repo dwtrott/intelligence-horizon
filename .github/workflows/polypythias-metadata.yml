@@ -1,0 +1,24 @@
+name: PolyPythias pinned metadata sample
+on:
+  pull_request:
+    paths:
+      - 'research/2026-12-03-polypythias/metadata.py'
+      - '.github/workflows/polypythias-metadata.yml'
+permissions:
+  contents: read
+jobs:
+  metadata:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install huggingface_hub==0.30.2
+      - run: python research/2026-12-03-polypythias/metadata.py output
+      - uses: actions/upload-artifact@v4
+        with:
+          name: polypythias-score-blind-metadata
+          path: output/
+          if-no-files-found: error
