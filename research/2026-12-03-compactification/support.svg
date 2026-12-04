@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340">
+<rect width="720" height="340" fill="white"/>
+<g font-family="sans-serif" fill="#182b40">
+<text x="24" y="30" font-size="19">Driver-support audit: held-out origins outside training support</text>
+<text x="24" y="53" font-size="13">Blue: nearest-neighbor distance above fitting 95th percentile; orange: any control outside range</text>
+<text x="24" y="88" font-size="14">DataDecide</text>
+<rect x="170" y="95" width="480" height="18" fill="#e9edf1"/><rect x="170" y="95" width="475.897" height="18" fill="#3274a1"/><text x="660" y="109" font-size="13">116/117</text>
+<rect x="170" y="119" width="480" height="18" fill="#e9edf1"/><rect x="170" y="119" width="480.000" height="18" fill="#c46c24"/><text x="660" y="133" font-size="13">117/117</text>
+<text x="24" y="166" font-size="14">Unseen530</text>
+<rect x="170" y="173" width="480" height="18" fill="#e9edf1"/><rect x="170" y="173" width="480.000" height="18" fill="#3274a1"/><text x="660" y="187" font-size="13">117/117</text>
+<rect x="170" y="197" width="480" height="18" fill="#e9edf1"/><rect x="170" y="197" width="480.000" height="18" fill="#c46c24"/><text x="660" y="211" font-size="13">117/117</text>
+<text x="24" y="244" font-size="14">OLMo2</text>
+<rect x="170" y="251" width="480" height="18" fill="#e9edf1"/><rect x="170" y="251" width="171.429" height="18" fill="#3274a1"/><text x="660" y="265" font-size="13">10/28</text>
+<rect x="170" y="275" width="480" height="18" fill="#e9edf1"/><rect x="170" y="275" width="480.000" height="18" fill="#c46c24"/><text x="660" y="289" font-size="13">28/28</text>
+</g></svg>
