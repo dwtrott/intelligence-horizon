@@ -1,0 +1,108 @@
+{
+  "files": 554,
+  "valid_files": 527,
+  "mismatched_files": 27,
+  "mismatch_task": "lambada_openai",
+  "mismatch_runs": [
+    {
+      "run": "pythia-410m-seed1",
+      "steps": [
+        0,
+        66000,
+        143000
+      ]
+    },
+    {
+      "run": "pythia-410m-seed2",
+      "steps": [
+        0,
+        66000,
+        143000
+      ]
+    },
+    {
+      "run": "pythia-410m-seed3",
+      "steps": [
+        0,
+        66000,
+        143000
+      ]
+    },
+    {
+      "run": "pythia-410m-seed4",
+      "steps": [
+        0,
+        66000,
+        143000
+      ]
+    },
+    {
+      "run": "pythia-410m-seed5",
+      "steps": [
+        0,
+        66000,
+        143000
+      ]
+    },
+    {
+      "run": "pythia-410m-seed6",
+      "steps": [
+        0,
+        66000,
+        143000
+      ]
+    },
+    {
+      "run": "pythia-410m-seed7",
+      "steps": [
+        0,
+        66000,
+        143000
+      ]
+    },
+    {
+      "run": "pythia-410m-seed8",
+      "steps": [
+        0,
+        66000,
+        143000
+      ]
+    },
+    {
+      "run": "pythia-410m-seed9",
+      "steps": [
+        0,
+        66000,
+        143000
+      ]
+    }
+  ],
+  "task_groups": {
+    "blimp": {
+      "groups": 99,
+      "multiple_valid_files": 27,
+      "no_valid_file": 0
+    },
+    "arc_challenge": {
+      "groups": 54,
+      "multiple_valid_files": 0,
+      "no_valid_file": 0
+    },
+    "lambada_openai": {
+      "groups": 62,
+      "multiple_valid_files": 6,
+      "no_valid_file": 11
+    },
+    "winogender": {
+      "groups": 85,
+      "multiple_valid_files": 7,
+      "no_valid_file": 0
+    },
+    "hendrycks_math": {
+      "groups": 10,
+      "multiple_valid_files": 2,
+      "no_valid_file": 0
+    }
+  },
+  "full_local_output_sha256": "3c1e78b9e2422bce8148f0ec00020686406a0fc651ccd1cbef97aa7ddd527923"
+}
