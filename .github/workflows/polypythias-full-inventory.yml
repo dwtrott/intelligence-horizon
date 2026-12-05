@@ -1,0 +1,28 @@
+name: PolyPythias full pinned inventory
+on:
+  pull_request:
+    paths:
+      - 'research/2026-12-03-polypythias/full_inventory.py'
+      - '.github/workflows/polypythias-full-inventory.yml'
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch pinned public metadata git tree
+        env:
+          GIT_LFS_SKIP_SMUDGE: '1'
+        run: |
+          git init upstream
+          git -C upstream remote add origin https://huggingface.co/datasets/EleutherAI/polypythias-evals
+          git -C upstream fetch --depth=1 origin 0ed1e408923479f8bb89333a21f8638a3077a7ea
+          git -C upstream checkout --detach FETCH_HEAD
+      - run: python research/2026-12-03-polypythias/full_inventory.py upstream output
+      - uses: actions/upload-artifact@v4
+        with:
+          name: polypythias-full-score-blind-inventory
+          path: output/
+          if-no-files-found: error

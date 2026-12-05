@@ -1,0 +1,69 @@
+{
+  "DataDecide": {
+    "train": 352,
+    "test": 117,
+    "rank": 10,
+    "features": 10,
+    "train_reference_q95": 0.5959885942254646,
+    "train_median": 0.3618789934300263,
+    "test_median": 1.1238365628322533,
+    "test_above_q95": 116,
+    "test_any_outside_range": 117,
+    "outside_by_control": [
+      6,
+      90,
+      0,
+      117,
+      4,
+      2,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "Unseen530": {
+    "train": 254,
+    "test": 117,
+    "rank": 10,
+    "features": 10,
+    "train_reference_q95": 0.627146811829519,
+    "train_median": 0.36590969437536924,
+    "test_median": 1.3213853800871567,
+    "test_above_q95": 117,
+    "test_any_outside_range": 117,
+    "outside_by_control": [
+      6,
+      90,
+      0,
+      117,
+      4,
+      3,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "OLMo2": {
+    "train": 63,
+    "test": 28,
+    "rank": 8,
+    "features": 8,
+    "train_reference_q95": 1.303043557600479,
+    "train_median": 0.5667653868473699,
+    "test_median": 1.2445815823179867,
+    "test_above_q95": 10,
+    "test_any_outside_range": 28,
+    "outside_by_control": [
+      28,
+      28,
+      17,
+      28,
+      0,
+      0,
+      5,
+      3
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+name: PolyPythias frozen syntax memory forecast
+on:
+  pull_request:
+    paths:
+      - 'research/2026-12-04-polypythias-syntax/forecast.py'
+      - '.github/workflows/polypythias-syntax.yml'
+permissions:
+  contents: read
+jobs:
+  forecast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 scipy==1.15.3
+      - name: Fetch pinned upstream
+        env:
+          GIT_LFS_SKIP_SMUDGE: '1'
+        run: |
+          git init upstream
+          git -C upstream remote add origin https://huggingface.co/datasets/EleutherAI/polypythias-evals
+          git -C upstream fetch --depth=1 origin 0ed1e408923479f8bb89333a21f8638a3077a7ea
+          git -C upstream checkout --detach FETCH_HEAD
+      - run: |
+          export OPENBLAS_NUM_THREADS=1
+          python research/2026-12-04-polypythias-syntax/forecast.py upstream output
+          python research/2026-12-04-polypythias-syntax/forecast.py upstream repeat
+          diff -r output repeat
+      - uses: actions/upload-artifact@v4
+        with:
+          name: polypythias-syntax-memory
+          path: output/
+          if-no-files-found: error

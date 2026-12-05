@@ -1,0 +1,8 @@
+// node plot.js > forecast.svg
+const fs=require("node:fs");const path=require("node:path");
+function plot(s){
+ const keys=["historical","persistence","null","static","memory","interactions"],labels=["Historical mean","Persistence","Flexible common driver","Static precursors","Causal memory","Cross-capability interactions"],x0=220,w=410;
+ const max=1.2;const b=(v)=>Math.max(0,v/max*w);
+ return `<svg xmlns="http://www.w3.org/2000/svg" width="720" height="380" viewBox="0 0 720 380"><rect width="720" height="380" fill="white"/><g font-family="sans-serif" fill="#243746" font-size="12"><text x="360" y="25" font-size="19" text-anchor="middle">Independent-seed syntax forecast</text><text x="360" y="45" text-anchor="middle">Excess held-out log loss above flexible common driver × 1000</text>${[0,.3,.6,.9,1.2].map(v=>`<line x1="${x0+b(v)}" x2="${x0+b(v)}" y1="60" y2="315" stroke="#ddd"/><text x="${x0+b(v)}" y="334" text-anchor="middle">${v.toFixed(1)}</text>`).join('')}${keys.map((k,i)=>{const y=68+i*42;return `<text x="10" y="${y+17}">${labels[i]}</text>${["seeds_accuracy","scale_accuracy"].map((j,l)=>{const v=1000*(s[j].metrics[k].log_loss-s[j].metrics.null.log_loss);return `<rect x="${x0}" y="${y+l*15}" width="${b(v)}" height="12" fill="${l?"#ab6334":"#326e95"}"/><text x="${x0+b(v)+4}" y="${y+l*15+10}" font-size="10">${v.toFixed(3)}</text>`}).join('')}`}).join('')}<rect x="235" y="352" width="12" height="12" fill="#326e95"/><text x="252" y="362">Held-out seeds</text><rect x="388" y="352" width="12" height="12" fill="#ab6334"/><text x="405" y="362">Unseen 70M size</text></g></svg>\n`;
+}
+process.stdout.write(plot(JSON.parse(fs.readFileSync(path.join(__dirname,"logged-summary.json"),"utf8"))));

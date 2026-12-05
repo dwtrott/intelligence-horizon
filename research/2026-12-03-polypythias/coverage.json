@@ -1,0 +1,83 @@
+{
+  "revision": "0ed1e408923479f8bb89333a21f8638a3077a7ea",
+  "run": 47257950485,
+  "artifact": 15804982389,
+  "zip_sha256": "90d15f22854cc61ff32a880140f8f42bb2ef69d0cc070593e3b301b6aefc2925",
+  "metadata_sha256": "4a654a311aec7a2c8867bb608f24ee41fbc5385824b4c9f9300a4b0b9d13c57e",
+  "runs": 50,
+  "checkpoint_groups": 6786,
+  "result_files": 19921,
+  "sample_files": 554,
+  "sampled_groups": 150,
+  "ignored_paths": 3,
+  "columns": [
+    "size",
+    "listed_groups",
+    "sample_groups",
+    "blimp",
+    "arc_challenge",
+    "lambada_openai",
+    "hendrycks_math",
+    "winogender",
+    "blimp_arc_lambada_overlap"
+  ],
+  "coverage": [
+    [
+      "14M",
+      1540,
+      30,
+      20,
+      27,
+      16,
+      10,
+      24,
+      13
+    ],
+    [
+      "31M",
+      1540,
+      30,
+      20,
+      27,
+      6,
+      0,
+      22,
+      4
+    ],
+    [
+      "70M",
+      1265,
+      30,
+      20,
+      0,
+      5,
+      0,
+      19,
+      0
+    ],
+    [
+      "160M",
+      901,
+      30,
+      22,
+      0,
+      6,
+      0,
+      14,
+      0
+    ],
+    [
+      "410M",
+      1540,
+      30,
+      17,
+      0,
+      29,
+      0,
+      6,
+      0
+    ]
+  ],
+  "math_sample_files": 12,
+  "loss_like_sample_task_names": 0
+}

@@ -1,0 +1,32 @@
+name: OLMo2 frozen mathematical generation
+on:
+  pull_request:
+    paths:
+      - 'scripts/olmo2_math_generation.py'
+      - '.github/workflows/olmo2-math-generation.yml'
+permissions:
+  contents: read
+jobs:
+  forecast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==1.26.4 scipy==1.14.1 pyarrow==18.1.0
+      - run: curl --fail --location --retry 2 --max-time 120 https://huggingface.co/datasets/allenai/signal-and-noise/resolve/main/data/core-00000-of-00001.parquet -o core.parquet
+      - run: |
+          python scripts/olmo2_math_generation.py core.parquet > results.json
+          python scripts/olmo2_math_generation.py core.parquet > repeat.json
+          cmp results.json repeat.json
+          sha256sum core.parquet results.json
+          python -c 'import json; r=json.load(open("results.json")); print(json.dumps({k:r[k] for k in ["metrics","contrasts"]},indent=2))'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: olmo2-math-generation
+          path: results.json
+          if-no-files-found: error

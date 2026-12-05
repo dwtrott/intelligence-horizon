@@ -1,0 +1,435 @@
+{
+  "source": {
+    "run": 47182279072,
+    "job": 144524529560,
+    "head": "906d5f30446808c2e0a39e46091c39cc213dc38d",
+    "artifact": 15765220501,
+    "artifact_digest_reported": "sha256:21399dbeed157b16bce5f1bf28099f89361cc71f45e5b657a7f6e532b701b4af",
+    "file_sha256_runner_reported": {
+      "metadata.json": "d80e4f90d90647b0ce3fa1c36dcdfaa852ce47a3b3622e5fd408acc03db6c2d7",
+      "controlled.json": "42c0c841577ce60a872d4e3dd8bd037222322bbd7574f2df0c9fc798c299da17",
+      "verification.txt": "e796631a07195d14033438b70326c0f482db03b7a86f78e8febfe726611745ba"
+    }
+  },
+  "verification": {
+    "maximum_absolute_discrepancies": {
+      "530M": 1.4099832412739488e-13,
+      "main": 1.4099832412739488e-13
+    },
+    "passed": true,
+    "verification": "Independent normal-equation derivatives, coefficient gradient, predictions, and metrics; not independent raw-data acquisition or optimizer."
+  },
+  "summary": {
+    "contrasts": {
+      "broad": {
+        "controls minus acceleration": {
+          "by_group": {
+            "Falcon": -0.0002690109557643862,
+            "FineWeb": -0.0004105021246425888
+          },
+          "equal_run_mean": -0.00031617467872378704
+        },
+        "controls minus static": {
+          "by_group": {
+            "Falcon": -0.00012044975701178342,
+            "FineWeb": -0.00006236337633788795
+          },
+          "equal_run_mean": -0.00010108763012048494
+        },
+        "persistence minus acceleration": {
+          "by_group": {
+            "Falcon": 0.0003121190703731158,
+            "FineWeb": 0.0006585881298045998
+          },
+          "equal_run_mean": 0.0004276087568502771
+        },
+        "static minus velocity": {
+          "by_group": {
+            "Falcon": -0.0001311839661199509,
+            "FineWeb": -0.00018085313547742493
+          },
+          "equal_run_mean": -0.00014774035590577557
+        },
+        "trend minus acceleration": {
+          "by_group": {
+            "Falcon": 0.007624023756855568,
+            "FineWeb": 0.00676953351837319
+          },
+          "equal_run_mean": 0.007339193677361442
+        },
+        "velocity minus acceleration": {
+          "by_group": {
+            "Falcon": -0.00001737723263265179,
+            "FineWeb": -0.00016728561282727602
+          },
+          "equal_run_mean": -0.00006734669269752654
+        }
+      },
+      "corpus": {
+        "controls minus acceleration": {
+          "by_group": {
+            "Falcon": -0.0011170298614010061,
+            "Falcon+CC (QC 10%)": -0.00011916425533413057,
+            "Falcon+CC (QC 20%)": -0.000032617067653053843,
+            "Falcon+CC (QC Orig 10%)": 0.000011284516877927509,
+            "Falcon+CC (QC Tulu 10%)": -0.00036782358395398134,
+            "FineWeb-Edu": -0.00017552865859869228,
+            "FineWeb-Pro": -0.0008804490567303822
+          },
+          "descriptive_95": [
+            -0.0006466877046473579,
+            -0.00009344961436794299
+          ],
+          "equal_run_mean": -0.00031617467872378704
+        },
+        "controls minus static": {
+          "by_group": {
+            "Falcon": -0.0006184266842284229,
+            "Falcon+CC (QC 10%)": 0.0000041876143759064986,
+            "Falcon+CC (QC 20%)": 0.000007680834567548916,
+            "Falcon+CC (QC Orig 10%)": -0.00016220528166183132,
+            "Falcon+CC (QC Tulu 10%)": 0.0002082702565379295,
+            "FineWeb-Edu": 0.000041482640330678184,
+            "FineWeb-Pro": -0.0002700554096750203
+          },
+          "descriptive_95": [
+            -0.00027966101934626445,
+            0.000042962370812756206
+          ],
+          "equal_run_mean": -0.00010108763012048495
+        },
+        "persistence minus acceleration": {
+          "by_group": {
+            "Falcon": -0.000702648731741123,
+            "Falcon+CC (QC 10%)": 0.0010705722057942281,
+            "Falcon+CC (QC 20%)": 0.000011040644091370641,
+            "Falcon+CC (QC Orig 10%)": 0.0008644179977268817,
+            "Falcon+CC (QC Tulu 10%)": -0.00023508569135954465,
+            "FineWeb-Edu": 0.0006546564906065141,
+            "FineWeb-Pro": 0.0006664514082007722
+          },
+          "descriptive_95": [
+            -0.00006800932210069573,
+            0.0007652074458591371
+          ],
+          "equal_run_mean": 0.0004276087568502773
+        },
+        "static minus velocity": {
+          "by_group": {
+            "Falcon": -0.0002896506200485982,
+            "Falcon+CC (QC 10%)": -0.0001186223187967282,
+            "Falcon+CC (QC 20%)": -0.00000615011565250858,
+            "Falcon+CC (QC Orig 10%)": 0.00006488312380886977,
+            "Falcon+CC (QC Tulu 10%)": -0.0005024469898396103,
+            "FineWeb-Edu": -0.00012730188183201406,
+            "FineWeb-Pro": -0.0002879556427682468
+          },
+          "descriptive_95": [
+            -0.00029513926125009077,
+            -0.000031073665967954745
+          ],
+          "equal_run_mean": -0.0001477403559057756
+        },
+        "trend minus acceleration": {
+          "by_group": {
+            "Falcon": 0.003600523237565588,
+            "Falcon+CC (QC 10%)": 0.005914845040481203,
+            "Falcon+CC (QC 20%)": 0.0028285647712068024,
+            "Falcon+CC (QC Orig 10%)": 0.014027054648414786,
+            "Falcon+CC (QC Tulu 10%)": 0.005346100195050236,
+            "FineWeb-Edu": 0.005894527743642735,
+            "FineWeb-Pro": 0.008519545067834108
+          },
+          "descriptive_95": [
+            0.004488522092545211,
+            0.010529003480422653
+          ],
+          "equal_run_mean": 0.007339193677361443
+        },
+        "velocity minus acceleration": {
+          "by_group": {
+            "Falcon": -0.00020895255712398528,
+            "Falcon+CC (QC 10%)": -0.000004729550913308887,
+            "Falcon+CC (QC 20%)": -0.000034147786568094176,
+            "Falcon+CC (QC Orig 10%)": 0.0001086066747308891,
+            "Falcon+CC (QC Tulu 10%)": -0.0000736468506523006,
+            "FineWeb-Edu": -0.00008970941709735645,
+            "FineWeb-Pro": -0.00032243800428711524
+          },
+          "descriptive_95": [
+            -0.00017774608724212805,
+            0.00002705845658047147
+          ],
+          "equal_run_mean": -0.00006734669269752654
+        }
+      },
+      "run": {
+        "controls minus acceleration": {
+          "by_group": {
+            "('Falcon', '530M', 'small aux 3', '5xC')": -0.0011170298614010061,
+            "('Falcon+CC (QC 10%)', '530M', 'small aux 3', '5xC')": -0.00011916425533413057,
+            "('Falcon+CC (QC 20%)', '530M', 'small aux 3', '5xC')": -0.000032617067653053843,
+            "('Falcon+CC (QC Orig 10%)', '530M', 'small aux 2', '5xC')": 0.000012400581781569527,
+            "('Falcon+CC (QC Orig 10%)', '530M', 'small aux 3', '5xC')": 0.0000101684519742855,
+            "('Falcon+CC (QC Tulu 10%)', '530M', 'small aux 2', '5xC')": -0.00036782358395398134,
+            "('FineWeb-Edu', '530M', 'small aux 2', '5xC')": -0.00022453077328925798,
+            "('FineWeb-Edu', '530M', 'small aux 3', '5xC')": -0.00012652654390812653,
+            "('FineWeb-Pro', '530M', 'small aux 3', '5xC')": -0.0008804490567303822
+          },
+          "descriptive_95": [
+            -0.0005828349541649782,
+            -0.00008977267049305021
+          ],
+          "equal_run_mean": -0.00031617467872378704
+        },
+        "controls minus static": {
+          "by_group": {
+            "('Falcon', '530M', 'small aux 3', '5xC')": -0.0006184266842284229,
+            "('Falcon+CC (QC 10%)', '530M', 'small aux 3', '5xC')": 0.0000041876143759064986,
+            "('Falcon+CC (QC 20%)', '530M', 'small aux 3', '5xC')": 0.000007680834567548916,
+            "('Falcon+CC (QC Orig 10%)', '530M', 'small aux 2', '5xC')": -0.00006056441609839731,
+            "('Falcon+CC (QC Orig 10%)', '530M', 'small aux 3', '5xC')": -0.0002638461472252654,
+            "('Falcon+CC (QC Tulu 10%)', '530M', 'small aux 2', '5xC')": 0.0002082702565379295,
+            "('FineWeb-Edu', '530M', 'small aux 2', '5xC')": 0.00010246332302685018,
+            "('FineWeb-Edu', '530M', 'small aux 3', '5xC')": -0.00001949804236549386,
+            "('FineWeb-Pro', '530M', 'small aux 3', '5xC')": -0.0002700554096750203
+          },
+          "descriptive_95": [
+            -0.00026412282376474125,
+            0.00003812701301225067
+          ],
+          "equal_run_mean": -0.00010108763012048495
+        },
+        "persistence minus acceleration": {
+          "by_group": {
+            "('Falcon', '530M', 'small aux 3', '5xC')": -0.000702648731741123,
+            "('Falcon+CC (QC 10%)', '530M', 'small aux 3', '5xC')": 0.0010705722057942281,
+            "('Falcon+CC (QC 20%)', '530M', 'small aux 3', '5xC')": 0.000011040644091370641,
+            "('Falcon+CC (QC Orig 10%)', '530M', 'small aux 2', '5xC')": 0.0010399145230164555,
+            "('Falcon+CC (QC Orig 10%)', '530M', 'small aux 3', '5xC')": 0.0006889214724373078,
+            "('Falcon+CC (QC Tulu 10%)', '530M', 'small aux 2', '5xC')": -0.00023508569135954465,
+            "('FineWeb-Edu', '530M', 'small aux 2', '5xC')": 0.001212106782774562,
+            "('FineWeb-Edu', '530M', 'small aux 3', '5xC')": 0.00009720619843846574,
+            "('FineWeb-Pro', '530M', 'small aux 3', '5xC')": 0.0006664514082007722
+          },
+          "descriptive_95": [
+            0.000008613483444651948,
+            0.0008176232650591677
+          ],
+          "equal_run_mean": 0.00042760875685027706
+        },
+        "static minus velocity": {
+          "by_group": {
+            "('Falcon', '530M', 'small aux 3', '5xC')": -0.0002896506200485982,
+            "('Falcon+CC (QC 10%)', '530M', 'small aux 3', '5xC')": -0.0001186223187967282,
+            "('Falcon+CC (QC 20%)', '530M', 'small aux 3', '5xC')": -0.00000615011565250858,
+            "('Falcon+CC (QC Orig 10%)', '530M', 'small aux 2', '5xC')": 0.00006622130843508824,
+            "('Falcon+CC (QC Orig 10%)', '530M', 'small aux 3', '5xC')": 0.00006354493918265133,
+            "('Falcon+CC (QC Tulu 10%)', '530M', 'small aux 2', '5xC')": -0.0005024469898396103,
+            "('FineWeb-Edu', '530M', 'small aux 2', '5xC')": -0.00021503006566729707,
+            "('FineWeb-Edu', '530M', 'small aux 3', '5xC')": -0.00003957369799673094,
+            "('FineWeb-Pro', '530M', 'small aux 3', '5xC')": -0.0002879556427682468
+          },
+          "descriptive_95": [
+            -0.0002704589300411675,
+            -0.000034787397339535004
+          ],
+          "equal_run_mean": -0.0001477403559057756
+        },
+        "trend minus acceleration": {
+          "by_group": {
+            "('Falcon', '530M', 'small aux 3', '5xC')": 0.003600523237565588,
+            "('Falcon+CC (QC 10%)', '530M', 'small aux 3', '5xC')": 0.005914845040481203,
+            "('Falcon+CC (QC 20%)', '530M', 'small aux 3', '5xC')": 0.0028285647712068024,
+            "('Falcon+CC (QC Orig 10%)', '530M', 'small aux 2', '5xC')": 0.009068823606617957,
+            "('Falcon+CC (QC Orig 10%)', '530M', 'small aux 3', '5xC')": 0.018985285690211618,
+            "('Falcon+CC (QC Tulu 10%)', '530M', 'small aux 2', '5xC')": 0.005346100195050236,
+            "('FineWeb-Edu', '530M', 'small aux 2', '5xC')": 0.007315084537263022,
+            "('FineWeb-Edu', '530M', 'small aux 3', '5xC')": 0.004473970950022448,
+            "('FineWeb-Pro', '530M', 'small aux 3', '5xC')": 0.008519545067834108
+          },
+          "descriptive_95": [
+            0.00487571452839311,
+            0.010707640971268214
+          ],
+          "equal_run_mean": 0.007339193677361443
+        },
+        "velocity minus acceleration": {
+          "by_group": {
+            "('Falcon', '530M', 'small aux 3', '5xC')": -0.00020895255712398528,
+            "('Falcon+CC (QC 10%)', '530M', 'small aux 3', '5xC')": -0.000004729550913308887,
+            "('Falcon+CC (QC 20%)', '530M', 'small aux 3', '5xC')": -0.000034147786568094176,
+            "('Falcon+CC (QC Orig 10%)', '530M', 'small aux 2', '5xC')": 0.000006743689444878617,
+            "('Falcon+CC (QC Orig 10%)', '530M', 'small aux 3', '5xC')": 0.0002104696600168996,
+            "('Falcon+CC (QC Tulu 10%)', '530M', 'small aux 2', '5xC')": -0.0000736468506523006,
+            "('FineWeb-Edu', '530M', 'small aux 2', '5xC')": -0.00011196403064881111,
+            "('FineWeb-Edu', '530M', 'small aux 3', '5xC')": -0.00006745480354590174,
+            "('FineWeb-Pro', '530M', 'small aux 3', '5xC')": -0.00032243800428711524
+          },
+          "descriptive_95": [
+            -0.00015859090181119718,
+            0.000024510876088260756
+          ],
+          "equal_run_mean": -0.00006734669269752654
+        }
+      },
+      "size": {
+        "controls minus acceleration": {
+          "by_group": {
+            "530M": -0.00031617467872378704
+          },
+          "equal_run_mean": -0.00031617467872378704
+        },
+        "controls minus static": {
+          "by_group": {
+            "530M": -0.00010108763012048493
+          },
+          "equal_run_mean": -0.00010108763012048493
+        },
+        "persistence minus acceleration": {
+          "by_group": {
+            "530M": 0.00042760875685027717
+          },
+          "equal_run_mean": 0.00042760875685027717
+        },
+        "static minus velocity": {
+          "by_group": {
+            "530M": -0.00014774035590577563
+          },
+          "equal_run_mean": -0.00014774035590577563
+        },
+        "trend minus acceleration": {
+          "by_group": {
+            "530M": 0.007339193677361442
+          },
+          "equal_run_mean": 0.007339193677361442
+        },
+        "velocity minus acceleration": {
+          "by_group": {
+            "530M": -0.00006734669269752654
+          },
+          "equal_run_mean": -0.00006734669269752654
+        }
+      }
+    },
+    "loss_column": "eval/wikitext_103-validation/Perplexity",
+    "metrics": {
+      "acceleration": {
+        "bias": -0.005574981034106156,
+        "brier": 0.14148938514203394,
+        "logloss": 0.4568173863154492
+      },
+      "controls": {
+        "bias": -0.003915579740729421,
+        "brier": 0.1414018462516043,
+        "logloss": 0.45650121163672536
+      },
+      "loss": {
+        "bias": 0.0015010454586941756,
+        "brier": 0.14149475779160767,
+        "logloss": 0.45683449204443316
+      },
+      "loss_compute": {
+        "bias": -0.000506980949302206,
+        "brier": 0.1414815660475731,
+        "logloss": 0.45678814802801915
+      },
+      "mean": {
+        "bias": -0.0029572649572649533,
+        "brier": 0.14129227350427354,
+        "logloss": 0.45610506331053324
+      },
+      "persistence": {
+        "bias": -0.0025641025641025632,
+        "brier": 0.141608547008547,
+        "logloss": 0.4572449950722994
+      },
+      "static": {
+        "bias": -0.0035129187285738144,
+        "brier": 0.14142952240102197,
+        "logloss": 0.4566022992668458
+      },
+      "trend": {
+        "bias": -0.002208572816506417,
+        "brier": 0.143254105624322,
+        "logloss": 0.4641565799928106
+      },
+      "velocity": {
+        "bias": -0.004956779374347793,
+        "brier": 0.14147063691256598,
+        "logloss": 0.4567500396227517
+      }
+    },
+    "test": 117,
+    "train": 352,
+    "unseen_size": {
+      "530M": {
+        "acceleration": 0.4571844542024275,
+        "controls": 0.4567756408090453,
+        "loss": 0.45687746998977297,
+        "loss_compute": 0.4567773679295219,
+        "mean": 0.45610506331053324,
+        "persistence": 0.4572449950722994,
+        "static": 0.4568533963149959,
+        "trend": 0.4641565799928106,
+        "velocity": 0.45700283704196665
+      }
+    }
+  },
+  "independent_log_summary_audit": {
+    "controls minus acceleration": {
+      "n": 9,
+      "positive": 2,
+      "mean": -0.0003161746787237871,
+      "leave_one_run_out_range": [
+        -0.0003572465862869567,
+        -0.0002160677808891347
+      ]
+    },
+    "controls minus static": {
+      "n": 9,
+      "positive": 4,
+      "mean": -0.00010108763012048497,
+      "leave_one_run_out_range": [
+        -0.00013975736595278677,
+        -0.000036420248356992734
+      ]
+    },
+    "persistence minus acceleration": {
+      "n": 9,
+      "positive": 7,
+      "mean": 0.0004276087568502772,
+      "leave_one_run_out_range": [
+        0.0003295465036097416,
+        0.0005688909429242022
+      ]
+    },
+    "static minus velocity": {
+      "n": 9,
+      "positive": 2,
+      "mean": -0.0001477403559057756,
+      "leave_one_run_out_range": [
+        -0.0001744855639483836,
+        -0.00010340202666404628
+      ]
+    },
+    "trend minus acceleration": {
+      "n": 9,
+      "positive": 9,
+      "mean": 0.007339193677361443,
+      "leave_one_run_out_range": [
+        0.005883432175755172,
+        0.007903022290630774
+      ]
+    },
+    "velocity minus acceleration": {
+      "n": 9,
+      "positive": 2,
+      "mean": -0.00006734669269752654,
+      "leave_one_run_out_range": [
+        -0.00010207373678682981,
+        -0.00003546027874882795
+      ]
+    }
+  }
+}
