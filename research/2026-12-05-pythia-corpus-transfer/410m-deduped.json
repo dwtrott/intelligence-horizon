@@ -1,0 +1,107 @@
+[
+  {
+    "size": "410m",
+    "corpus": "dedup",
+    "step": 13000,
+    "path": "evals/pythia-v1/pythia-410m-deduped/zero-shot/410m-deduped_step13000.json",
+    "sha": "9f48a3e15a68d7172deef40ae7dbe9bed218c775",
+    "values": [
+      0.4743265993265993,
+      0.19368600682593856,
+      0.6376496191512514,
+      0.774,
+      0.4956590370955012,
+      0.39375121288569764
+    ]
+  },
+  {
+    "size": "410m",
+    "corpus": "dedup",
+    "step": 33000,
+    "path": "evals/pythia-v1/pythia-410m-deduped/zero-shot/410m-deduped_step33000.json",
+    "sha": "82a3befc4e0708fd34acb504dbb29ca401aacc0b",
+    "values": [
+      0.49284511784511786,
+      0.2030716723549488,
+      0.6485310119695321,
+      0.799,
+      0.5201262825572218,
+      0.4478944304288764
+    ]
+  },
+  {
+    "size": "410m",
+    "corpus": "dedup",
+    "step": 53000,
+    "path": "evals/pythia-v1/pythia-410m-deduped/zero-shot/410m-deduped_step53000.json",
+    "sha": "86b5b2f64029c528aeae27635f16cb5ff38e0154",
+    "values": [
+      0.4941077441077441,
+      0.21245733788395904,
+      0.6664853101196954,
+      0.799,
+      0.5146014206787688,
+      0.48981176013972444
+    ]
+  },
+  {
+    "size": "410m",
+    "corpus": "dedup",
+    "step": 73000,
+    "path": "evals/pythia-v1/pythia-410m-deduped/zero-shot/410m-deduped_step73000.json",
+    "sha": "07f6be30e833f4ba3ae5a627a435705418ebb25b",
+    "values": [
+      0.51010101010101,
+      0.19368600682593856,
+      0.6594124047878128,
+      0.809,
+      0.5201262825572218,
+      0.49660392004657483
+    ]
+  },
+  {
+    "size": "410m",
+    "corpus": "dedup",
+    "step": 93000,
+    "path": "evals/pythia-v1/pythia-410m-deduped/zero-shot/410m-deduped_step93000.json",
+    "sha": "2c8b1928a0550625c3682600bcb855dc57e1b683",
+    "values": [
+      0.5256734006734006,
+      0.2090443686006826,
+      0.6702937976060935,
+      0.824,
+      0.5303867403314917,
+      0.5286241024645837
+    ]
+  },
+  {
+    "size": "410m",
+    "corpus": "dedup",
+    "step": 113000,
+    "path": "evals/pythia-v1/pythia-410m-deduped/zero-shot/410m-deduped_step113000.json",
+    "sha": "1f13d7b90a40cef066c49cb69c21eaa7ab97de0e",
+    "values": [
+      0.5252525252525253,
+      0.21245733788395904,
+      0.6741022850924918,
+      0.825,
+      0.5177584846093133,
+      0.5047545119347953
+    ]
+  },
+  {
+    "size": "410m",
+    "corpus": "dedup",
+    "step": 133000,
+    "path": "evals/pythia-v1/pythia-410m-deduped/zero-shot/410m-deduped_step133000.json",
+    "sha": "80047249949d2fa3a1c7b3ed6e3f51de3aa2a669",
+    "values": [
+      0.5223063973063973,
+      0.2030716723549488,
+      0.675734494015234,
+      0.818,
+      0.5335438042620363,
+      0.5315350281389482
+    ]
+  }
+]

@@ -1,0 +1,1112 @@
+[
+  {
+    "size": "160m",
+    "corpus": "ordinary",
+    "step": 13000,
+    "path": "evals/pythia-v1/pythia-160m/zero-shot/160m_step13000.json",
+    "sha": "8de2bd642a1f4b20317d34accbd451fccff97595",
+    "values": [
+      0.4364478114478115,
+      0.17150170648464164,
+      0.6131664853101197,
+      0.77,
+      0.510655090765588,
+      0.2998253444595381
+    ]
+  },
+  {
+    "size": "160m",
+    "corpus": "ordinary",
+    "step": 33000,
+    "path": "evals/pythia-v1/pythia-160m/zero-shot/160m_step33000.json",
+    "sha": "aca529a20607ee18e2dc08c80206af0b2abcab83",
+    "values": [
+      0.4452861952861953,
+      0.18515358361774745,
+      0.6322089227421109,
+      0.772,
+      0.5169692186266772,
+      0.33145740345429847
+    ]
+  },
+  {
+    "size": "160m",
+    "corpus": "ordinary",
+    "step": 53000,
+    "path": "evals/pythia-v1/pythia-160m/zero-shot/160m_step53000.json",
+    "sha": "28f16ff25d3d8ea9faa7c07895e93bb37a15e7ef",
+    "values": [
+      0.44612794612794615,
+      0.20819112627986347,
+      0.6273122959738846,
+      0.767,
+      0.5090765588003157,
+      0.3450417232679992
+    ]
+  },
+  {
+    "size": "160m",
+    "corpus": "ordinary",
+    "step": 73000,
+    "path": "evals/pythia-v1/pythia-160m/zero-shot/160m_step73000.json",
+    "sha": "3a02b4d904434be767e66cd5192e38e079a1de2c",
+    "values": [
+      0.45875420875420875,
+      0.20392491467576793,
+      0.6354733405875952,
+      0.768,
+      0.5074980268350434,
+      0.3735687948767708
+    ]
+  },
+  {
+    "size": "160m",
+    "corpus": "ordinary",
+    "step": 93000,
+    "path": "evals/pythia-v1/pythia-160m/zero-shot/160m_step93000.json",
+    "sha": "2c4ed0f031f7ca3396cfdcd03af1ec32347ba7fe",
+    "values": [
+      0.46254208754208753,
+      0.19197952218430034,
+      0.6245919477693145,
+      0.764,
+      0.5122336227308603,
+      0.3679410052396662
+    ]
+  },
+  {
+    "size": "160m",
+    "corpus": "ordinary",
+    "step": 113000,
+    "path": "evals/pythia-v1/pythia-160m/zero-shot/160m_step113000.json",
+    "sha": "3012f94204540d882b05f9120b6157d6b129eb44",
+    "values": [
+      0.4335016835016835,
+      0.18344709897610922,
+      0.6229597388465724,
+      0.721,
+      0.5153906866614049,
+      0.3465942169609936
+    ]
+  },
+  {
+    "size": "160m",
+    "corpus": "ordinary",
+    "step": 133000,
+    "path": "evals/pythia-v1/pythia-160m/zero-shot/160m_step133000.json",
+    "sha": "4abe946ed958b3e3774b2e4d7a72129f705ad3e3",
+    "values": [
+      0.4313973063973064,
+      0.1885665529010239,
+      0.6158868335146899,
+      0.699,
+      0.5122336227308603,
+      0.3134096642732389
+    ]
+  },
+  {
+    "size": "160m",
+    "corpus": "dedup",
+    "step": 13000,
+    "path": "evals/pythia-v1/pythia-160m-deduped/zero-shot/160m-deduped_step13000.json",
+    "sha": "63627b3f8421bc0c33ddb1671496eb6bcabdc7ef",
+    "values": [
+      0.44276094276094274,
+      0.19965870307167236,
+      0.6104461371055495,
+      0.723,
+      0.49171270718232046,
+      0.2856588395109645
+    ]
+  },
+  {
+    "size": "160m",
+    "corpus": "dedup",
+    "step": 33000,
+    "path": "evals/pythia-v1/pythia-160m-deduped/zero-shot/160m-deduped_step33000.json",
+    "sha": "c59949c56ca20debaced8a0f51f469e4fb2b9437",
+    "values": [
+      0.4385521885521885,
+      0.1885665529010239,
+      0.6327529923830251,
+      0.764,
+      0.5035516969218626,
+      0.35435668542596543
+    ]
+  },
+  {
+    "size": "160m",
+    "corpus": "dedup",
+    "step": 53000,
+    "path": "evals/pythia-v1/pythia-160m-deduped/zero-shot/160m-deduped_step53000.json",
+    "sha": "07475979084bfdf12ef0bc644a75fd15c2bb56b2",
+    "values": [
+      0.4494949494949495,
+      0.19539249146757678,
+      0.6251360174102285,
+      0.751,
+      0.5177584846093133,
+      0.3694934989326606
+    ]
+  },
+  {
+    "size": "160m",
+    "corpus": "dedup",
+    "step": 73000,
+    "path": "evals/pythia-v1/pythia-160m-deduped/zero-shot/160m-deduped_step73000.json",
+    "sha": "78c77e64d054bb603cf81d7c8fa2a58e237ce392",
+    "values": [
+      0.44865319865319864,
+      0.19539249146757678,
+      0.6262241566920566,
+      0.783,
+      0.5059194948697711,
+      0.3788084610906268
+    ]
+  },
+  {
+    "size": "160m",
+    "corpus": "dedup",
+    "step": 93000,
+    "path": "evals/pythia-v1/pythia-160m-deduped/zero-shot/160m-deduped_step93000.json",
+    "sha": "f2dbd79659e84aa5d21201065b4bd5da69be5671",
+    "values": [
+      0.4553872053872054,
+      0.19965870307167236,
+      0.6284004352557128,
+      0.774,
+      0.5193370165745856,
+      0.3982146322530565
+    ]
+  },
+  {
+    "size": "160m",
+    "corpus": "dedup",
+    "step": 113000,
+    "path": "evals/pythia-v1/pythia-160m-deduped/zero-shot/160m-deduped_step113000.json",
+    "sha": "4cdec53769c4798182fe8dc8ac14e8b8e09154a1",
+    "values": [
+      0.4574915824915825,
+      0.1825938566552901,
+      0.6218715995647442,
+      0.76,
+      0.5232833464877664,
+      0.32660586066369107
+    ]
+  },
+  {
+    "size": "160m",
+    "corpus": "dedup",
+    "step": 133000,
+    "path": "evals/pythia-v1/pythia-160m-deduped/zero-shot/160m-deduped_step133000.json",
+    "sha": "26b8ef23ee25c86311f0ac5f8c753e81229d66b9",
+    "values": [
+      0.44991582491582494,
+      0.19197952218430034,
+      0.6305767138193689,
+      0.727,
+      0.4925019731649566,
+      0.3516398214632253
+    ]
+  },
+  {
+    "size": "410m",
+    "corpus": "ordinary",
+    "step": 13000,
+    "path": "evals/pythia-v1/pythia-410m/zero-shot/410m_step13000.json",
+    "sha": "b85cfaa84b3be99df5b3800b3f321eae9415a71f",
+    "values": [
+      0.45580808080808083,
+      0.181740614334471,
+      0.6289445048966268,
+      0.777,
+      0.5153906866614049,
+      0.41606830972249176
+    ]
+  },
+  {
+    "size": "410m",
+    "corpus": "ordinary",
+    "step": 33000,
+    "path": "evals/pythia-v1/pythia-410m/zero-shot/410m_step33000.json",
+    "sha": "b7b9a148d7b0e55ea007513c6509e0dd5d0b34ae",
+    "values": [
+      0.49158249158249157,
+      0.20733788395904437,
+      0.6490750816104461,
+      0.8,
+      0.5248618784530387,
+      0.4414903939452746
+    ]
+  },
+  {
+    "size": "410m",
+    "corpus": "ordinary",
+    "step": 53000,
+    "path": "evals/pythia-v1/pythia-410m/zero-shot/410m_step53000.json",
+    "sha": "092b00d32de4c01e60c6314332ff40984600e1da",
+    "values": [
+      0.51010101010101,
+      0.20477815699658702,
+      0.6474428726877041,
+      0.812,
+      0.5209155485398579,
+      0.4566272074519697
+    ]
+  },
+  {
+    "size": "410m",
+    "corpus": "ordinary",
+    "step": 73000,
+    "path": "evals/pythia-v1/pythia-410m/zero-shot/410m_step73000.json",
+    "sha": "055fad850d0fb8bc3368a2f82430635db6292faf",
+    "values": [
+      0.5185185185185185,
+      0.19795221843003413,
+      0.6681175190424374,
+      0.807,
+      0.5248618784530387,
+      0.47739181059576946
+    ]
+  },
+  {
+    "size": "410m",
+    "corpus": "ordinary",
+    "step": 93000,
+    "path": "evals/pythia-v1/pythia-410m/zero-shot/410m_step93000.json",
+    "sha": "95628a25cb151b5ef07f0acad067d006ea085730",
+    "values": [
+      0.5122053872053872,
+      0.21843003412969283,
+      0.6670293797606094,
+      0.808,
+      0.5248618784530387,
+      0.5004851542790607
+    ]
+  },
+  {
+    "size": "410m",
+    "corpus": "ordinary",
+    "step": 113000,
+    "path": "evals/pythia-v1/pythia-410m/zero-shot/410m_step113000.json",
+    "sha": "e361311f2347e06f454c346c07e8d8f4d242a673",
+    "values": [
+      0.5180976430976431,
+      0.21331058020477817,
+      0.6724700761697497,
+      0.81,
+      0.531965272296764,
+      0.51309916553464
+    ]
+  },
+  {
+    "size": "410m",
+    "corpus": "ordinary",
+    "step": 133000,
+    "path": "evals/pythia-v1/pythia-410m/zero-shot/410m_step133000.json",
+    "sha": "b4670c2b931a36c5967e34d1beb6150a77953508",
+    "values": [
+      0.5185185185185185,
+      0.20733788395904437,
+      0.6751904243743199,
+      0.815,
+      0.5303867403314917,
+      0.5224141276926062
+    ]
+  },
+  {
+    "size": "410m",
+    "corpus": "dedup",
+    "step": 13000,
+    "path": "evals/pythia-v1/pythia-410m-deduped/zero-shot/410m-deduped_step13000.json",
+    "sha": "9f48a3e15a68d7172deef40ae7dbe9bed218c775",
+    "values": [
+      0.4743265993265993,
+      0.19368600682593856,
+      0.6376496191512514,
+      0.774,
+      0.4956590370955012,
+      0.39375121288569764
+    ]
+  },
+  {
+    "size": "410m",
+    "corpus": "dedup",
+    "step": 33000,
+    "path": "evals/pythia-v1/pythia-410m-deduped/zero-shot/410m-deduped_step33000.json",
+    "sha": "82a3befc4e0708fd34acb504dbb29ca401aacc0b",
+    "values": [
+      0.49284511784511786,
+      0.2030716723549488,
+      0.6485310119695321,
+      0.799,
+      0.5201262825572218,
+      0.4478944304288764
+    ]
+  },
+  {
+    "size": "410m",
+    "corpus": "dedup",
+    "step": 53000,
+    "path": "evals/pythia-v1/pythia-410m-deduped/zero-shot/410m-deduped_step53000.json",
+    "sha": "86b5b2f64029c528aeae27635f16cb5ff38e0154",
+    "values": [
+      0.4941077441077441,
+      0.21245733788395904,
+      0.6664853101196954,
+      0.799,
+      0.5146014206787688,
+      0.48981176013972444
+    ]
+  },
+  {
+    "size": "410m",
+    "corpus": "dedup",
+    "step": 73000,
+    "path": "evals/pythia-v1/pythia-410m-deduped/zero-shot/410m-deduped_step73000.json",
+    "sha": "07f6be30e833f4ba3ae5a627a435705418ebb25b",
+    "values": [
+      0.51010101010101,
+      0.19368600682593856,
+      0.6594124047878128,
+      0.809,
+      0.5201262825572218,
+      0.49660392004657483
+    ]
+  },
+  {
+    "size": "410m",
+    "corpus": "dedup",
+    "step": 93000,
+    "path": "evals/pythia-v1/pythia-410m-deduped/zero-shot/410m-deduped_step93000.json",
+    "sha": "2c8b1928a0550625c3682600bcb855dc57e1b683",
+    "values": [
+      0.5256734006734006,
+      0.2090443686006826,
+      0.6702937976060935,
+      0.824,
+      0.5303867403314917,
+      0.5286241024645837
+    ]
+  },
+  {
+    "size": "410m",
+    "corpus": "dedup",
+    "step": 113000,
+    "path": "evals/pythia-v1/pythia-410m-deduped/zero-shot/410m-deduped_step113000.json",
+    "sha": "1f13d7b90a40cef066c49cb69c21eaa7ab97de0e",
+    "values": [
+      0.5252525252525253,
+      0.21245733788395904,
+      0.6741022850924918,
+      0.825,
+      0.5177584846093133,
+      0.5047545119347953
+    ]
+  },
+  {
+    "size": "410m",
+    "corpus": "dedup",
+    "step": 133000,
+    "path": "evals/pythia-v1/pythia-410m-deduped/zero-shot/410m-deduped_step133000.json",
+    "sha": "80047249949d2fa3a1c7b3ed6e3f51de3aa2a669",
+    "values": [
+      0.5223063973063973,
+      0.2030716723549488,
+      0.675734494015234,
+      0.818,
+      0.5335438042620363,
+      0.5315350281389482
+    ]
+  },
+  {
+    "size": "2.8b",
+    "corpus": "ordinary",
+    "step": 13000,
+    "path": "evals/pythia-v1/pythia-2.8b/zero-shot/2.8b_step13000.json",
+    "sha": "c9b164e4b471f224a70d93705ca021249a34e5d5",
+    "values": [
+      0.5437710437710438,
+      0.22610921501706485,
+      0.6779107725788901,
+      0.829,
+      0.5359116022099447,
+      0.5189210168833689
+    ]
+  },
+  {
+    "size": "2.8b",
+    "corpus": "ordinary",
+    "step": 33000,
+    "path": "evals/pythia-v1/pythia-2.8b/zero-shot/2.8b_step33000.json",
+    "sha": "56f56a2f520db6e0fcbf411a5af440e1743bc0e5",
+    "values": [
+      0.5782828282828283,
+      0.25853242320819114,
+      0.7018498367791077,
+      0.857,
+      0.5445935280189423,
+      0.5882010479332428
+    ]
+  },
+  {
+    "size": "2.8b",
+    "corpus": "ordinary",
+    "step": 53000,
+    "path": "evals/pythia-v1/pythia-2.8b/zero-shot/2.8b_step53000.json",
+    "sha": "4080f491b157f10409dd342a2e540166b7df7e8b",
+    "values": [
+      0.5980639730639731,
+      0.2645051194539249,
+      0.7257889009793254,
+      0.864,
+      0.5714285714285714,
+      0.6089656510770425
+    ]
+  },
+  {
+    "size": "2.8b",
+    "corpus": "ordinary",
+    "step": 73000,
+    "path": "evals/pythia-v1/pythia-2.8b/zero-shot/2.8b_step73000.json",
+    "sha": "5e5c6a36d41568739f348e2a7a3ec82325518451",
+    "values": [
+      0.6094276094276094,
+      0.2781569965870307,
+      0.7328618063112078,
+      0.879,
+      0.5824782951854776,
+      0.6260430816999806
+    ]
+  },
+  {
+    "size": "2.8b",
+    "corpus": "ordinary",
+    "step": 93000,
+    "path": "evals/pythia-v1/pythia-2.8b/zero-shot/2.8b_step93000.json",
+    "sha": "d0e53f20087c0c7305d02bf1d7e0d96bdd494b90",
+    "values": [
+      0.6220538720538721,
+      0.28071672354948807,
+      0.7312295973884657,
+      0.875,
+      0.5919494869771112,
+      0.6330293033184553
+    ]
+  },
+  {
+    "size": "2.8b",
+    "corpus": "ordinary",
+    "step": 113000,
+    "path": "evals/pythia-v1/pythia-2.8b/zero-shot/2.8b_step113000.json",
+    "sha": "89db4d9be9c9e2b6b27f3fee4f09886cc12cfd8a",
+    "values": [
+      0.6372053872053872,
+      0.2883959044368601,
+      0.7453754080522307,
+      0.887,
+      0.5935280189423836,
+      0.6448670677275373
+    ]
+  },
+  {
+    "size": "2.8b",
+    "corpus": "ordinary",
+    "step": 133000,
+    "path": "evals/pythia-v1/pythia-2.8b/zero-shot/2.8b_step133000.json",
+    "sha": "5821573df9c267042430bdd8917909761ca5ff34",
+    "values": [
+      0.6405723905723906,
+      0.29948805460750855,
+      0.7404787812840044,
+      0.892,
+      0.5998421468034728,
+      0.6444789443042888
+    ]
+  },
+  {
+    "size": "2.8b",
+    "corpus": "dedup",
+    "step": 13000,
+    "path": "evals/pythia-v1/pythia-2.8b-deduped/zero-shot/2.8b-deduped_step13000.json",
+    "sha": "189292af15699d61242ed6a7a89999d86d7fe428",
+    "values": [
+      0.5441919191919192,
+      0.22610921501706485,
+      0.675734494015234,
+      0.828,
+      0.5343330702446725,
+      0.5189210168833689
+    ]
+  },
+  {
+    "size": "2.8b",
+    "corpus": "dedup",
+    "step": 33000,
+    "path": "evals/pythia-v1/pythia-2.8b-deduped/zero-shot/2.8b-deduped_step33000.json",
+    "sha": "397e619a1b90f3c86d4eddc6e34f0032f85850a1",
+    "values": [
+      0.5782828282828283,
+      0.26109215017064846,
+      0.7018498367791077,
+      0.857,
+      0.5461720599842147,
+      0.5882010479332428
+    ]
+  },
+  {
+    "size": "2.8b",
+    "corpus": "dedup",
+    "step": 53000,
+    "path": "evals/pythia-v1/pythia-2.8b-deduped/zero-shot/2.8b-deduped_step53000.json",
+    "sha": "d342f646dbaad6f863a6f22eebce8dedb439289e",
+    "values": [
+      0.5997474747474747,
+      0.2696245733788396,
+      0.7268770402611534,
+      0.864,
+      0.5659037095501184,
+      0.6070250339607995
+    ]
+  },
+  {
+    "size": "2.8b",
+    "corpus": "dedup",
+    "step": 73000,
+    "path": "evals/pythia-v1/pythia-2.8b-deduped/zero-shot/2.8b-deduped_step73000.json",
+    "sha": "e4986b5f53d0e599d4748f1df649930f0e214778",
+    "values": [
+      0.6115319865319865,
+      0.2764505119453925,
+      0.7236126224156693,
+      0.877,
+      0.580110497237569,
+      0.6233262177372404
+    ]
+  },
+  {
+    "size": "2.8b",
+    "corpus": "dedup",
+    "step": 93000,
+    "path": "evals/pythia-v1/pythia-2.8b-deduped/zero-shot/2.8b-deduped_step93000.json",
+    "sha": "a14760e091e8978ca02a8698af587f938aea86e6",
+    "values": [
+      0.6216329966329966,
+      0.2883959044368601,
+      0.7328618063112078,
+      0.882,
+      0.5832675611681136,
+      0.632835241606831
+    ]
+  },
+  {
+    "size": "2.8b",
+    "corpus": "dedup",
+    "step": 113000,
+    "path": "evals/pythia-v1/pythia-2.8b-deduped/zero-shot/2.8b-deduped_step113000.json",
+    "sha": "fb24ca1f8cdfa3a83dca8af5f5c4b76825e260fa",
+    "values": [
+      0.6338383838383839,
+      0.29266211604095566,
+      0.7459194776931447,
+      0.881,
+      0.5927387529597474,
+      0.6448670677275373
+    ]
+  },
+  {
+    "size": "2.8b",
+    "corpus": "dedup",
+    "step": 133000,
+    "path": "evals/pythia-v1/pythia-2.8b-deduped/zero-shot/2.8b-deduped_step133000.json",
+    "sha": "6a179475522d4662bbd121a8545682cead65f3d9",
+    "values": [
+      0.6422558922558923,
+      0.29436860068259385,
+      0.7426550598476604,
+      0.895,
+      0.5951065509076559,
+      0.6512711042111391
+    ]
+  },
+  {
+    "size": "70m",
+    "corpus": "ordinary",
+    "step": 73000,
+    "path": "evals/pythia-v1/pythia-70m/zero-shot/70m_step73000.json",
+    "sha": "c97bb3c8c0ef9013472cbb8dfcb015942b6fb4e9",
+    "values": [
+      0.4090909090909091,
+      0.18003412969283278,
+      0.5984766050054406,
+      0.696,
+      0.5146014206787688,
+      0.22627595575392975
+    ]
+  },
+  {
+    "size": "70m",
+    "corpus": "ordinary",
+    "step": 93000,
+    "path": "evals/pythia-v1/pythia-70m/zero-shot/70m_step93000.json",
+    "sha": "f525068856816e9713105ede58f2c54aceea2f73",
+    "values": [
+      0.359006734006734,
+      0.17235494880546076,
+      0.5979325353645266,
+      0.642,
+      0.5082872928176796,
+      0.21405006792159906
+    ]
+  },
+  {
+    "size": "70m",
+    "corpus": "ordinary",
+    "step": 113000,
+    "path": "evals/pythia-v1/pythia-70m/zero-shot/70m_step113000.json",
+    "sha": "52feb9493336bb7610fe4e9111abe43e879f1f95",
+    "values": [
+      0.3720538720538721,
+      0.1757679180887372,
+      0.5914036996735582,
+      0.617,
+      0.5185477505919495,
+      0.21618474674946633
+    ]
+  },
+  {
+    "size": "70m",
+    "corpus": "ordinary",
+    "step": 133000,
+    "path": "evals/pythia-v1/pythia-70m/zero-shot/70m_step133000.json",
+    "sha": "57628fb48a56da8f16ae7a8020b3bf6cf707894b",
+    "values": [
+      0.3707912457912458,
+      0.17491467576791808,
+      0.5984766050054406,
+      0.617,
+      0.5232833464877664,
+      0.19347952648942363
+    ]
+  },
+  {
+    "size": "70m",
+    "corpus": "dedup",
+    "step": 73000,
+    "path": "evals/pythia-v1/pythia-70m-deduped/zero-shot/70m-deduped_step73000.json",
+    "sha": "32269728a2cf55f44fd04e37a3c459e260101db7",
+    "values": [
+      0.39646464646464646,
+      0.1757679180887372,
+      0.5984766050054406,
+      0.673,
+      0.5019731649565904,
+      0.25654958276732
+    ]
+  },
+  {
+    "size": "70m",
+    "corpus": "dedup",
+    "step": 93000,
+    "path": "evals/pythia-v1/pythia-70m-deduped/zero-shot/70m-deduped_step93000.json",
+    "sha": "b16dc2cc83b5867d0acb56ddf391d66f417a25c2",
+    "values": [
+      0.380050505050505,
+      0.17747440273037543,
+      0.5854189336235038,
+      0.654,
+      0.510655090765588,
+      0.23035125169803997
+    ]
+  },
+  {
+    "size": "70m",
+    "corpus": "dedup",
+    "step": 113000,
+    "path": "evals/pythia-v1/pythia-70m-deduped/zero-shot/70m-deduped_step113000.json",
+    "sha": "e0e69af9adf8c72262821b842a65bde27a59ab5a",
+    "values": [
+      0.39225589225589225,
+      0.1766211604095563,
+      0.5963003264417845,
+      0.615,
+      0.4909234411996843,
+      0.1895982922569377
+    ]
+  },
+  {
+    "size": "70m",
+    "corpus": "dedup",
+    "step": 133000,
+    "path": "evals/pythia-v1/pythia-70m-deduped/zero-shot/70m-deduped_step133000.json",
+    "sha": "8612fc63e6e2254ea59f27a0c58f4c40fae3a724",
+    "values": [
+      0.37836700336700335,
+      0.1689419795221843,
+      0.5919477693144722,
+      0.604,
+      0.500394632991318,
+      0.16010091209004462
+    ]
+  },
+  {
+    "size": "1.4b",
+    "corpus": "ordinary",
+    "step": 73000,
+    "path": "evals/pythia-v1/pythia-1.4b/zero-shot/1.4b_step73000.json",
+    "sha": "3e981e9eb72d4a2eb38ae710b8ab0c4eb208dcdc",
+    "values": [
+      0.5753367003367004,
+      0.2619453924914676,
+      0.6996735582154516,
+      0.857,
+      0.5524861878453039,
+      0.5905297884727343
+    ]
+  },
+  {
+    "size": "1.4b",
+    "corpus": "ordinary",
+    "step": 93000,
+    "path": "evals/pythia-v1/pythia-1.4b/zero-shot/1.4b_step93000.json",
+    "sha": "4588a4f63b8d235a703823265e233c689149d50b",
+    "values": [
+      0.5942760942760943,
+      0.25341296928327645,
+      0.704570184983678,
+      0.873,
+      0.5603788476716653,
+      0.5918882204541044
+    ]
+  },
+  {
+    "size": "1.4b",
+    "corpus": "ordinary",
+    "step": 113000,
+    "path": "evals/pythia-v1/pythia-1.4b/zero-shot/1.4b_step113000.json",
+    "sha": "672506fcfc7f78cb89da7ffd1f66c4900e30c828",
+    "values": [
+      0.5955387205387206,
+      0.25341296928327645,
+      0.7116430903155604,
+      0.868,
+      0.5753749013417522,
+      0.6134290704444013
+    ]
+  },
+  {
+    "size": "1.4b",
+    "corpus": "ordinary",
+    "step": 133000,
+    "path": "evals/pythia-v1/pythia-1.4b/zero-shot/1.4b_step133000.json",
+    "sha": "54d95f8ec0c1b5e1aab11299ad17e01d986e1758",
+    "values": [
+      0.6064814814814815,
+      0.2551194539249147,
+      0.7078346028291621,
+      0.874,
+      0.5777426992896606,
+      0.6118765767514069
+    ]
+  },
+  {
+    "size": "1.4b",
+    "corpus": "dedup",
+    "step": 73000,
+    "path": "evals/pythia-v1/pythia-1.4b-deduped/zero-shot/1.4b-deduped_step73000.json",
+    "sha": "04e37643f8fada5fa677102dada635e33a56e073",
+    "values": [
+      0.5963804713804713,
+      0.26109215017064846,
+      0.7121871599564744,
+      0.864,
+      0.5603788476716653,
+      0.5833495051426354
+    ]
+  },
+  {
+    "size": "1.4b",
+    "corpus": "dedup",
+    "step": 93000,
+    "path": "evals/pythia-v1/pythia-1.4b-deduped/zero-shot/1.4b-deduped_step93000.json",
+    "sha": "88a6484ddde4d712cc0b9e5d539d9be6e6bd44c4",
+    "values": [
+      0.6094276094276094,
+      0.26621160409556316,
+      0.7154515778019587,
+      0.869,
+      0.5540647198105761,
+      0.5984863186493304
+    ]
+  },
+  {
+    "size": "1.4b",
+    "corpus": "dedup",
+    "step": 113000,
+    "path": "evals/pythia-v1/pythia-1.4b-deduped/zero-shot/1.4b-deduped_step113000.json",
+    "sha": "48e6cbf377a43404a803a86384978182a5b0b659",
+    "values": [
+      0.6157407407407407,
+      0.27986348122866894,
+      0.7225244831338411,
+      0.876,
+      0.5595895816890292,
+      0.6122647001746555
+    ]
+  },
+  {
+    "size": "1.4b",
+    "corpus": "dedup",
+    "step": 133000,
+    "path": "evals/pythia-v1/pythia-1.4b-deduped/zero-shot/1.4b-deduped_step133000.json",
+    "sha": "c4e48197339690fc71ddfca7e2359685f806ea71",
+    "values": [
+      0.6119528619528619,
+      0.26621160409556316,
+      0.7219804134929271,
+      0.866,
+      0.5501183898973955,
+      0.6056666019794295
+    ]
+  },
+  {
+    "size": "6.9b",
+    "corpus": "ordinary",
+    "step": 73000,
+    "path": "evals/pythia-v1/pythia-6.9b/zero-shot/6.9b_step73000.json",
+    "sha": "2ab76ae71a902008fde895c7c5a1926dbdeb0aca",
+    "values": [
+      0.648989898989899,
+      0.3003412969283277,
+      0.735038084874864,
+      0.886,
+      0.6179952644041041,
+      0.6442848825926645
+    ]
+  },
+  {
+    "size": "6.9b",
+    "corpus": "ordinary",
+    "step": 93000,
+    "path": "evals/pythia-v1/pythia-6.9b/zero-shot/6.9b_step93000.json",
+    "sha": "5e9cb44395f650a2cf7b2529a7b41149ec93b650",
+    "values": [
+      0.6565656565656566,
+      0.318259385665529,
+      0.7410228509249184,
+      0.901,
+      0.5927387529597474,
+      0.6567048321366195
+    ]
+  },
+  {
+    "size": "6.9b",
+    "corpus": "ordinary",
+    "step": 113000,
+    "path": "evals/pythia-v1/pythia-6.9b/zero-shot/6.9b_step113000.json",
+    "sha": "57eab096c084aacdd6ec1b3062ec0d8e79a6a991",
+    "values": [
+      0.6708754208754208,
+      0.3122866894197952,
+      0.7551686615886833,
+      0.909,
+      0.6258879242304657,
+      0.6722297690665632
+    ]
+  },
+  {
+    "size": "6.9b",
+    "corpus": "ordinary",
+    "step": 133000,
+    "path": "evals/pythia-v1/pythia-6.9b/zero-shot/6.9b_step133000.json",
+    "sha": "eca4c6dd8fba0352343926330674f50ec2167442",
+    "values": [
+      0.6763468013468014,
+      0.32081911262798635,
+      0.7589771490750816,
+      0.899,
+      0.6053670086819258,
+      0.6776634969920434
+    ]
+  },
+  {
+    "size": "6.9b",
+    "corpus": "dedup",
+    "step": 73000,
+    "path": "evals/pythia-v1/pythia-6.9b-deduped/zero-shot/6.9b-deduped_step73000.json",
+    "sha": "84c722466bf9867a74cdba7eea5aa0ba9d4d9abc",
+    "values": [
+      0.6498316498316499,
+      0.2977815699658703,
+      0.7372143634385201,
+      0.898,
+      0.5935280189423836,
+      0.6462254997089074
+    ]
+  },
+  {
+    "size": "6.9b",
+    "corpus": "dedup",
+    "step": 93000,
+    "path": "evals/pythia-v1/pythia-6.9b-deduped/zero-shot/6.9b-deduped_step93000.json",
+    "sha": "1157f6cdfaa6135b02a56db22109539c825e1627",
+    "values": [
+      0.6670875420875421,
+      0.3191126279863481,
+      0.7464635473340587,
+      0.896,
+      0.6235201262825573,
+      0.6699010285270716
+    ]
+  },
+  {
+    "size": "6.9b",
+    "corpus": "dedup",
+    "step": 113000,
+    "path": "evals/pythia-v1/pythia-6.9b-deduped/zero-shot/6.9b-deduped_step113000.json",
+    "sha": "75bf6982c7b2b40d659eb1c46b7b2d65080497a1",
+    "values": [
+      0.6755050505050505,
+      0.3302047781569966,
+      0.7464635473340587,
+      0.906,
+      0.6195737963693765,
+      0.6836794100523966
+    ]
+  },
+  {
+    "size": "6.9b",
+    "corpus": "dedup",
+    "step": 133000,
+    "path": "evals/pythia-v1/pythia-6.9b-deduped/zero-shot/6.9b-deduped_step133000.json",
+    "sha": "fce5eda2943a56b77808b03513aa63df81e16991",
+    "values": [
+      0.6797138047138047,
+      0.32764505119453924,
+      0.7546245919477693,
+      0.909,
+      0.6227308602999211,
+      0.6836794100523966
+    ]
+  },
+  {
+    "size": "12b",
+    "corpus": "ordinary",
+    "step": 73000,
+    "path": "evals/pythia-v1/pythia-12b/zero-shot/12b_step73000.json",
+    "sha": "1b317d46811c109e7b47db7c1de02a46bbfdb547",
+    "values": [
+      0.6755050505050505,
+      0.3037542662116041,
+      0.7410228509249184,
+      0.904,
+      0.6164167324388319,
+      0.6681544731224529
+    ]
+  },
+  {
+    "size": "12b",
+    "corpus": "ordinary",
+    "step": 93000,
+    "path": "evals/pythia-v1/pythia-12b/zero-shot/12b_step93000.json",
+    "sha": "c3d0a4f95d0e5b62a6732e918c76cee0ba9143cc",
+    "values": [
+      0.686026936026936,
+      0.3122866894197952,
+      0.7546245919477693,
+      0.909,
+      0.6298342541436464,
+      0.6844556568988939
+    ]
+  },
+  {
+    "size": "12b",
+    "corpus": "ordinary",
+    "step": 113000,
+    "path": "evals/pythia-v1/pythia-12b/zero-shot/12b_step113000.json",
+    "sha": "4214498826de71c749fd124f6819f8f357b3a9fb",
+    "values": [
+      0.6910774410774411,
+      0.30887372013651876,
+      0.7595212187159956,
+      0.914,
+      0.6337805840568271,
+      0.6931884339219871
+    ]
+  },
+  {
+    "size": "12b",
+    "corpus": "ordinary",
+    "step": 133000,
+    "path": "evals/pythia-v1/pythia-12b/zero-shot/12b_step133000.json",
+    "sha": "a134adbe187766a02d28a51c92e77957eff42014",
+    "values": [
+      0.7011784511784511,
+      0.32593856655290104,
+      0.76550598476605,
+      0.91,
+      0.6400947119179163,
+      0.7083252474286823
+    ]
+  },
+  {
+    "size": "12b",
+    "corpus": "dedup",
+    "step": 73000,
+    "path": "evals/pythia-v1/pythia-12b-deduped/zero-shot/12b-deduped_step73000.json",
+    "sha": "afb058bc2d6ace3fc0c675dd34965b02547c855b",
+    "values": [
+      0.6654040404040404,
+      0.295221843003413,
+      0.749183895538629,
+      0.917,
+      0.6148382004735596,
+      0.6823209780710265
+    ]
+  },
+  {
+    "size": "12b",
+    "corpus": "dedup",
+    "step": 93000,
+    "path": "evals/pythia-v1/pythia-12b-deduped/zero-shot/12b-deduped_step93000.json",
+    "sha": "018f18c63d9f5e0b416bb599f9c9b91b11a7406d",
+    "values": [
+      0.6906565656565656,
+      0.3250853242320819,
+      0.7546245919477693,
+      0.925,
+      0.6361483820047356,
+      0.6968756064428488
+    ]
+  },
+  {
+    "size": "12b",
+    "corpus": "dedup",
+    "step": 113000,
+    "path": "evals/pythia-v1/pythia-12b-deduped/zero-shot/12b-deduped_step113000.json",
+    "sha": "1b73dcb68c766c1807b83ecd484d7e0ea998f371",
+    "values": [
+      0.696969696969697,
+      0.3370307167235495,
+      0.7606093579978237,
+      0.924,
+      0.6479873717442778,
+      0.7071608771589365
+    ]
+  },
+  {
+    "size": "12b",
+    "corpus": "dedup",
+    "step": 133000,
+    "path": "evals/pythia-v1/pythia-12b-deduped/zero-shot/12b-deduped_step133000.json",
+    "sha": "b8324fd1997f9d2fc08a80da6ba3e4cf46b7f55e",
+    "values": [
+      0.7087542087542088,
+      0.3378839590443686,
+      0.7595212187159956,
+      0.926,
+      0.6511444356748224,
+      0.7083252474286823
+    ]
+  }
+]

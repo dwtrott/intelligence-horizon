@@ -1,0 +1,48 @@
+{
+  "repository": "alihasnaink/finetune-ground-scale",
+  "ref": "5adccf426a5a983ab7910e7bccdb09359ee45c26",
+  "files": [
+    {
+      "dataset": "math",
+      "kind": "allocation",
+      "path": "task3/results/math/allocation.csv",
+      "sha": "78974ca2e01a682ae8a7edeb8865e53ccc373df4",
+      "csv": "N,oracle,sc_accuracy,selection_gap,distinct_groups,correct_share_in_sc_selection_failures_pct,new_groups,new_candidates_repeating_pct,oracle_gain_pct\n1,63.5875,63.5875,0.0,1.0,,,,\n2,72.3375,63.5875,8.750000000000002,1.377375,50.0,0.377375,62.262499999999996,8.75\n4,79.0,69.0,10.000000000000009,1.9295,27.9375,0.552125,72.39375,6.6625000000000005\n8,84.3875,71.6125,12.775000000000002,2.766125,19.61839530332681,0.836625,79.08437500000001,5.3875\n16,88.275,73.15,15.125,4.01875,15.495867768595042,1.252625,84.3421875,3.8875\n32,91.375,74.02499999999999,17.349999999999998,5.90375,13.438850864553315,1.885,88.21875,3.1\n"
+    },
+    {
+      "dataset": "math",
+      "kind": "adaptive_eval",
+      "path": "task3/results/math/adaptive_eval.csv",
+      "sha": "40d545964877bab008be6eee98b5dbb5ae200f95",
+      "csv": "policy,accuracy,mean_cost,mean_rollouts,stop@4 (%),stop@8 (%),stop@16 (%),stop@32 (%),fixed_SC_acc_at_same_cost\nagreement (tau=0.625),73.73750000000001,10112.18275,11.7925,66.71249999999999,5.425,1.4125,26.450000000000003,72.98923767078543\n\"quality (tau=0.5, gamma=0.0)\",73.075,7565.411875,8.863,77.0,5.6625000000000005,1.3625,15.975,72.25420079825342\n"
+    },
+    {
+      "dataset": "math",
+      "kind": "adaptive_boot",
+      "path": "task3/results/math/adaptive_boot.csv",
+      "sha": "6ce768a4b5de7d0a71e527108514a85250869605",
+      "csv": "policy,a,b,diff_pp,ci_lo_pp,ci_hi_pp\nagreement,adaptive-agreement,SC@32,-0.28749999999999987,-0.6753125000000001,0.0753124999999998\nquality,adaptive-quality,SC@32,-0.95,-1.6378125000000001,-0.2875\nagreement,adaptive-agreement,SC@8,2.125,1.2249999999999999,3.088125\nagreement,adaptive-agreement,SC@16,0.5875,-0.07499999999999984,1.2003125\nquality,adaptive-quality,SC@8,1.4625000000000001,0.8125,2.2006249999999996\nquality,adaptive-quality,SC@16,-0.07499999999999996,-0.6000000000000001,0.4875000000000001\nboth,adaptive-quality,adaptive-agreement,-0.6624999999999999,-1.1124999999999998,-0.23718750000000016\n"
+    },
+    {
+      "dataset": "mathvista",
+      "kind": "allocation",
+      "path": "task3/results/mathvista/allocation.csv",
+      "sha": "2a0555bc182b5afea3646c67b0f7218ab92a00d4",
+      "csv": "N,oracle,sc_accuracy,selection_gap,distinct_groups,correct_share_in_sc_selection_failures_pct,new_groups,new_candidates_repeating_pct,oracle_gain_pct\n1,53.862500000000004,53.862500000000004,0.0,1.0,,,,\n2,66.75,53.862500000000004,12.887499999999996,1.451375,50.0,0.451375,54.86249999999999,12.8875\n4,76.14999999999999,58.699999999999996,17.45,2.037125,30.01432664756447,0.58575,70.7125,9.4\n8,82.89999999999999,60.78750000000001,22.11249999999999,2.78125,24.399378179762575,0.744125,81.39687500000001,6.75\n16,86.96249999999999,62.4625,24.5,3.7245,21.310586734693878,0.94325,88.209375,4.0625\n32,89.5,63.2,26.3,4.90125,20.052578422053234,1.17675,92.6453125,2.5375\n"
+    },
+    {
+      "dataset": "mathvista",
+      "kind": "adaptive_eval",
+      "path": "task3/results/mathvista/adaptive_eval.csv",
+      "sha": "3965c1d8bf01b6eb8a6e2c3ff541284e0b0518eb",
+      "csv": "policy,accuracy,mean_cost,mean_rollouts,stop@4 (%),stop@8 (%),stop@16 (%),stop@32 (%),fixed_SC_acc_at_same_cost\nagreement (tau=0.625),63.0625,4528.443,13.459000000000001,58.025000000000006,8.15,2.1125000000000003,31.7125,62.47637410139594\n\"quality (tau=0.5, gamma=0.25)\",63.1375,3967.33125,12.154000000000002,59.675,10.5375,3.8,25.9875,62.10322358285862\n"
+    },
+    {
+      "dataset": "mathvista",
+      "kind": "adaptive_boot",
+      "path": "task3/results/mathvista/adaptive_boot.csv",
+      "sha": "3d23f8f6de07d4102cea8fefb1cd296cbdbec154",
+      "csv": "policy,a,b,diff_pp,ci_lo_pp,ci_hi_pp\nagreement,adaptive-agreement,SC@32,-0.13749999999999973,-0.7378125,0.46250000000000013\nquality,adaptive-quality,SC@32,-0.06249999999999977,-0.7999999999999997,0.7875000000000002\nagreement,adaptive-agreement,SC@8,2.2750000000000004,1.3375000000000001,3.2253125000000007\nagreement,adaptive-agreement,SC@16,0.6,-0.2003124999999999,1.3628124999999995\nquality,adaptive-quality,SC@8,2.35,1.525,3.200624999999999\nquality,adaptive-quality,SC@16,0.675,-0.04999999999999986,1.4000000000000001\nboth,adaptive-quality,adaptive-agreement,0.07500000000000004,-0.38750000000000007,0.5375\n"
+    }
+  ]
+}
