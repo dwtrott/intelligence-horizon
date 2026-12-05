@@ -1,0 +1,58 @@
+{
+  "source_tree": "b9338536dbbc989398cf05fed5c8beb6c3fcb4e8",
+  "subsample_index_sets": [
+    {
+      "name": "quarter",
+      "count": 1875,
+      "complement": 5625,
+      "min": 5,
+      "max": 7499,
+      "sha": "0c2dcd9bd54bcb89d26639a32b8868e03fade349"
+    },
+    {
+      "name": "half",
+      "count": 3750,
+      "complement": 3750,
+      "min": 3,
+      "max": 7498,
+      "sha": "da82d3a4f5bd2d9f49d115172d5d07d07805f0f6"
+    }
+  ],
+  "intersection": 933,
+  "union": 4692,
+  "expected_intersection_if_independent": 937.5,
+  "training_only_format_decomposition": {
+    "train": {
+      "delta_correct": 0.013466666666666668,
+      "format_component": 0.003697548802099646,
+      "conditional_component": 0.009769117864567021,
+      "format_share": 0.2745704556014588,
+      "latent_correct_bounds": [
+        [
+          0.014933333333333333,
+          0.20066666666666655
+        ],
+        [
+          0.0284,
+          0.05887999999999993
+        ]
+      ]
+    },
+    "test": {
+      "delta_correct": 0.0074,
+      "format_component": 0.003061610492180219,
+      "conditional_component": 0.00433838950781978,
+      "format_share": 0.4137311475919215,
+      "latent_correct_bounds": [
+        [
+          0.0148,
+          0.19075999999999993
+        ],
+        [
+          0.0222,
+          0.047880000000000034
+        ]
+      ]
+    }
+  }
+}

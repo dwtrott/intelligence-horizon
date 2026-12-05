@@ -1,0 +1,22 @@
+name: MathCAMPS score-blind checkpoint gate
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/mathcamps-score-blind.yml'
+      - 'scripts/mathcamps_score_blind.py'
+permissions:
+  contents: read
+jobs:
+  metadata:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Acquire and audit coordinate metadata only
+        run: |
+          python scripts/mathcamps_score_blind.py > mathcamps_metadata.json
+          cat mathcamps_metadata.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mathcamps-score-blind
+          path: mathcamps_metadata.json
