@@ -4,6 +4,8 @@ Forecast emerging AI capabilities from predictive loss and prerequisite skills.
 
 ## Results and figures
 
+**Latest findings (December 3–5):** [Start here for the new reports and figures](results/README.md), including OLMo2, DataDecide, and the nonlinear coupling and compactification work. The reports are on research branches; the index labels merged research and draft work separately.
+
 - [Results archive by research track](results/README.md): write-ups, data, protocols, and evidence.
 - [Figure gallery](figures/README.md): seven downloadable vector figures, with [reproduction code](scripts/plot_results.py).
 - [Source revisions and archive scope](results/README.md#archive-and-reproduction) document the four research branches and distinguish completed evaluations from data feasibility checks.
