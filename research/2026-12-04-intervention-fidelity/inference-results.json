@@ -1,0 +1,126 @@
+[
+  {
+    "dataset": "math",
+    "rows": [
+      {
+        "n": 1,
+        "oracle": 63.5875,
+        "sc": 63.5875,
+        "gap": 0
+      },
+      {
+        "n": 2,
+        "oracle": 72.3375,
+        "sc": 63.5875,
+        "gap": 8.750000000000007
+      },
+      {
+        "n": 4,
+        "oracle": 79,
+        "sc": 69,
+        "gap": 10
+      },
+      {
+        "n": 8,
+        "oracle": 84.3875,
+        "sc": 71.6125,
+        "gap": 12.775000000000006
+      },
+      {
+        "n": 16,
+        "oracle": 88.275,
+        "sc": 73.15,
+        "gap": 15.125
+      },
+      {
+        "n": 32,
+        "oracle": 91.375,
+        "sc": 74.02499999999999,
+        "gap": 17.35000000000001
+      }
+    ],
+    "adaptive": [
+      {
+        "policy": "agreement (tau=0.625)",
+        "accuracy": 73.73750000000001,
+        "meanCost": 10112.18275,
+        "meanRollouts": 11.7925,
+        "interpolatedFixed": 72.98923767078543,
+        "gain": 0.7482623292145831
+      },
+      {
+        "policy": "quality (tau=0.5, gamma=0.0)",
+        "accuracy": 73.075,
+        "meanCost": 7565.411875,
+        "meanRollouts": 8.863,
+        "interpolatedFixed": 72.25420079825342,
+        "gain": 0.8207992017465813
+      }
+    ],
+    "homogeneousIndependentOracle32": 99.99999999999909,
+    "actualOracle32": 91.375,
+    "actualDeployable32": 74.02499999999999
+  },
+  {
+    "dataset": "mathvista",
+    "rows": [
+      {
+        "n": 1,
+        "oracle": 53.862500000000004,
+        "sc": 53.862500000000004,
+        "gap": 0
+      },
+      {
+        "n": 2,
+        "oracle": 66.75,
+        "sc": 53.862500000000004,
+        "gap": 12.887499999999996
+      },
+      {
+        "n": 4,
+        "oracle": 76.14999999999999,
+        "sc": 58.699999999999996,
+        "gap": 17.449999999999996
+      },
+      {
+        "n": 8,
+        "oracle": 82.89999999999999,
+        "sc": 60.78750000000001,
+        "gap": 22.112499999999983
+      },
+      {
+        "n": 16,
+        "oracle": 86.96249999999999,
+        "sc": 62.4625,
+        "gap": 24.499999999999993
+      },
+      {
+        "n": 32,
+        "oracle": 89.5,
+        "sc": 63.2,
+        "gap": 26.299999999999997
+      }
+    ],
+    "adaptive": [
+      {
+        "policy": "agreement (tau=0.625)",
+        "accuracy": 63.0625,
+        "meanCost": 4528.443,
+        "meanRollouts": 13.459000000000001,
+        "interpolatedFixed": 62.47637410139594,
+        "gain": 0.5861258986040596
+      },
+      {
+        "policy": "quality (tau=0.5, gamma=0.25)",
+        "accuracy": 63.1375,
+        "meanCost": 3967.33125,
+        "meanRollouts": 12.154000000000002,
+        "interpolatedFixed": 62.10322358285862,
+        "gain": 1.0342764171413847
+      }
+    ],
+    "homogeneousIndependentOracle32": 99.99999999822282,
+    "actualOracle32": 89.5,
+    "actualDeployable32": 63.2
+  }
+]
