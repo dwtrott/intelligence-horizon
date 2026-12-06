@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640"><rect width="100%" height="100%" fill="white"/><g font-family="Arial,sans-serif" font-size="13" fill="#202020">
+<text x="30" y="32" font-size="21" font-weight="bold">DataDecide: recipe-family holdouts and separate temporal calibration</text>
+<text x="30" y="53" fill="#555">3,091 paired-contrast targets; 80 large changes; 4 heuristic recipe families</text>
+<text x="30" y="85" font-weight="bold" font-size="15">A   Point prediction (pooled MSE × 10⁷)</text>
+<text x="505" y="85" font-weight="bold" font-size="15">B   Event log loss (pooled)</text>
+<text x="30" y="122" >Persistence</text>
+<rect x="183" y="108" width="173.84154123132856" height="20" fill="#969696"/>
+<text x="361.84154123132856" y="122" font-size="12">4.44</text>
+<text x="505" y="122" >Persistence</text>
+<rect x="660" y="108" width="195.22163887663487" height="20" fill="#969696"/>
+<text x="860.2216388766349" y="122" font-size="12">0.100</text>
+<text x="30" y="154" >Own history</text>
+<rect x="183" y="140" width="188.9419014215398" height="20" fill="#969696"/>
+<text x="376.9419014215398" y="154" font-size="12">4.82</text>
+<text x="505" y="154" >Own history</text>
+<rect x="660" y="140" width="202.30365806378143" height="20" fill="#969696"/>
+<text x="867.3036580637814" y="154" font-size="12">0.103</text>
+<text x="30" y="186" >Pooled history</text>
+<rect x="183" y="172" width="173.97456025393984" height="20" fill="#969696"/>
+<text x="361.97456025393984" y="186" font-size="12">4.44</text>
+<text x="505" y="186" >Pooled history</text>
+<rect x="660" y="172" width="195.22163887663487" height="20" fill="#969696"/>
+<text x="860.2216388766349" y="186" font-size="12">0.100</text>
+<text x="30" y="218" >Own-state</text>
+<rect x="183" y="204" width="131.67911447399635" height="20" fill="#0072B2"/>
+<text x="319.6791144739964" y="218" font-size="12">3.36</text>
+<text x="505" y="218" >Own-state</text>
+<rect x="660" y="204" width="179.74889967145845" height="20" fill="#0072B2"/>
+<text x="844.7488996714585" y="218" font-size="12">0.092</text>
+<text x="30" y="250" >Aggregate proxy</text>
+<rect x="183" y="236" width="133.61697869920215" height="20" fill="#969696"/>
+<text x="321.61697869920215" y="250" font-size="12">3.41</text>
+<text x="505" y="250" >Aggregate proxy</text>
+<rect x="660" y="236" width="181.00394726954062" height="20" fill="#969696"/>
+<text x="846.0039472695406" y="250" font-size="12">0.092</text>
+<text x="30" y="282" >Compact nonlinear</text>
+<rect x="183" y="268" width="137.90709210780835" height="20" fill="#009E73"/>
+<text x="325.90709210780835" y="282" font-size="12">3.52</text>
+<text x="505" y="282" >Compact nonlinear</text>
+<rect x="660" y="268" width="183.5402168945991" height="20" fill="#009E73"/>
+<text x="848.5402168945991" y="282" font-size="12">0.094</text>
+<text x="30" y="314" >Full nonlinear</text>
+<rect x="183" y="300" width="180.2032901729188" height="20" fill="#D55E00"/>
+<text x="368.2032901729188" y="314" font-size="12">4.60</text>
+<text x="505" y="314" >Full nonlinear</text>
+<rect x="660" y="300" width="207.67452292849146" height="20" fill="#D55E00"/>
+<text x="872.6745229284915" y="314" font-size="12">0.106</text>
+<path d="M855.2216388766349 101 V329" stroke="#333" stroke-dasharray="4 3" fill="none"/>
+<text x="505" y="347" font-size="12" fill="#555">Dashed: calibration event prevalence</text>
+<text x="30" y="347" font-size="12" fill="#555">Lower is better in both panels</text>
+<text x="30" y="392" font-weight="bold" font-size="15">C   Excess MSE relative to own-state model, by held family (× 10⁷)</text>
+<path d="M205 420 V584" stroke="#ddd"/>
+<text x="205" y="601" text-anchor="middle" font-size="12">0</text>
+<path d="M357.5 420 V584" stroke="#ddd"/>
+<text x="357.5" y="601" text-anchor="middle" font-size="12">1</text>
+<path d="M510 420 V584" stroke="#ddd"/>
+<text x="510" y="601" text-anchor="middle" font-size="12">2</text>
+<path d="M662.5 420 V584" stroke="#ddd"/>
+<text x="662.5" y="601" text-anchor="middle" font-size="12">3</text>
+<path d="M815 420 V584" stroke="#ddd"/>
+<text x="815" y="601" text-anchor="middle" font-size="12">4</text>
+<text x="30" y="438" >C4 (n=132)</text>
+<rect x="205" y="422" width="92.77315270850079" height="12" fill="#009E73"/>
+<text x="303.7731527085008" y="432" font-size="11">0.61</text>
+<rect x="205" y="437" width="560.235802082701" height="12" fill="#D55E00"/>
+<text x="771.235802082701" y="447" font-size="11">3.67</text>
+<text x="30" y="478" >Falcon (n=693)</text>
+<rect x="205" y="462" width="59.37218421264132" height="12" fill="#009E73"/>
+<text x="270.37218421264134" y="472" font-size="11">0.39</text>
+<rect x="205" y="477" width="226.03661265256355" height="12" fill="#D55E00"/>
+<text x="437.0366126525636" y="487" font-size="11">1.48</text>
+<text x="30" y="518" >FineWeb (n=242)</text>
+<rect x="205" y="502" width="12.089045215206399" height="12" fill="#009E73"/>
+<text x="223.0890452152064" y="512" font-size="11">0.08</text>
+<rect x="205" y="517" width="162.5901089766253" height="12" fill="#D55E00"/>
+<text x="373.5901089766253" y="527" font-size="11">1.07</text>
+<text x="30" y="558" >Dolma-DCLM (n=2024)</text>
+<rect x="205" y="542" width="9.208617660708834" height="12" fill="#009E73"/>
+<text x="220.20861766070882" y="552" font-size="11">0.06</text>
+<rect x="205" y="557" width="155.1657159857779" height="12" fill="#D55E00"/>
+<text x="366.16571598577787" y="567" font-size="11">1.02</text>
+<rect x="30" y="615" width="12" height="12" fill="#009E73"/>
+<text x="48" y="625" >Compact nonlinear (36 features)</text>
+<rect x="290" y="615" width="12" height="12" fill="#D55E00"/>
+<text x="308" y="625" >Full nonlinear (144 features)</text>
+<text x="600" y="625" fill="#555">Own-state: 24 features</text>
+</g></svg>
