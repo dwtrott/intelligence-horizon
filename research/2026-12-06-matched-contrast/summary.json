@@ -1,0 +1,238 @@
+{
+  "sourceRows": 29665,
+  "matchedLabels": 100,
+  "corpora": 25,
+  "trainingTransitions": 1499,
+  "missingPairOrigins": 19,
+  "scoredPairOrigins": 281,
+  "targets": 3091,
+  "events": 80,
+  "methods": {
+    "persistence": {
+      "mse": 4.4385074356934917e-7,
+      "brier": 0.02302797333268211,
+      "logloss": 0.07964806695357916
+    },
+    "history": {
+      "mse": 4.824048546932926e-7,
+      "brier": 0.024508236915464242,
+      "logloss": 0.08404001410246843
+    },
+    "pooled": {
+      "mse": 4.433442646737385e-7,
+      "brier": 0.02302797333268211,
+      "logloss": 0.07964806695357916
+    },
+    "common": {
+      "mse": 3.0760595683674635e-7,
+      "brier": 0.02007825014745372,
+      "logloss": 0.07015311194579855
+    },
+    "proxy": {
+      "mse": 3.103523056798655e-7,
+      "brier": 0.020206971137348814,
+      "logloss": 0.07049524716421172
+    },
+    "additive": {
+      "mse": 3.250746802232949e-7,
+      "brier": 0.020127020622964824,
+      "logloss": 0.0700563478313423
+    },
+    "mixed": {
+      "mse": 3.4888184090822244e-7,
+      "brier": 0.020760306921888926,
+      "logloss": 0.07113565090111877
+    },
+    "prevalence": {
+      "mse": null,
+      "brier": 0.02302797333268211,
+      "logloss": 0.07964806695357916
+    }
+  },
+  "origins": {
+    "12500": {
+      "persistence": {
+        "mse": 5.064695868197791e-7,
+        "brier": 0.026768278128104884,
+        "logloss": 0.08789216150028617
+      },
+      "history": {
+        "mse": 5.588770463454139e-7,
+        "brier": 0.028551986338121955,
+        "logloss": 0.09282723548613907
+      },
+      "pooled": {
+        "mse": 5.053714648244234e-7,
+        "brier": 0.026768278128104884,
+        "logloss": 0.08789216150028617
+      },
+      "common": {
+        "mse": 4.0647589282068445e-7,
+        "brier": 0.02563659677149897,
+        "logloss": 0.08437714417807794
+      },
+      "proxy": {
+        "mse": 4.091288641992321e-7,
+        "brier": 0.025812355649531694,
+        "logloss": 0.08470564031983552
+      },
+      "additive": {
+        "mse": 4.3297619996658125e-7,
+        "brier": 0.02547837546870518,
+        "logloss": 0.08301244391872645
+      },
+      "mixed": {
+        "mse": 4.4215080776701506e-7,
+        "brier": 0.026627816102192343,
+        "logloss": 0.08557866455909528
+      },
+      "prevalence": {
+        "mse": null,
+        "brier": 0.026768278128104884,
+        "logloss": 0.08789216150028617
+      }
+    },
+    "17500": {
+      "persistence": {
+        "mse": 5.618035103534408e-7,
+        "brier": 0.02578675132964488,
+        "logloss": 0.0880051535876231
+      },
+      "history": {
+        "mse": 6.002002106763357e-7,
+        "brier": 0.02694239916463738,
+        "logloss": 0.09126764477157968
+      },
+      "pooled": {
+        "mse": 5.615543316848187e-7,
+        "brier": 0.02578675132964488,
+        "logloss": 0.0880051535876231
+      },
+      "common": {
+        "mse": 3.320765572441534e-7,
+        "brier": 0.021352384621332578,
+        "logloss": 0.07449073895005957
+      },
+      "proxy": {
+        "mse": 3.355862267909616e-7,
+        "brier": 0.021468303041243315,
+        "logloss": 0.07482454198797671
+      },
+      "additive": {
+        "mse": 3.5185327742714775e-7,
+        "brier": 0.02155426167498571,
+        "logloss": 0.07536267023500727
+      },
+      "mixed": {
+        "mse": 3.8093803150657205e-7,
+        "brier": 0.022279274873484148,
+        "logloss": 0.07622458263558123
+      },
+      "prevalence": {
+        "mse": null,
+        "brier": 0.02578675132964488,
+        "logloss": 0.0880051535876231
+      }
+    },
+    "22500": {
+      "persistence": {
+        "mse": 2.5032033102725357e-7,
+        "brier": 0.015995669943176843,
+        "logloss": 0.06174371404147159
+      },
+      "history": {
+        "mse": 2.737864474538098e-7,
+        "brier": 0.017484656074533297,
+        "logloss": 0.06673051996206196
+      },
+      "pooled": {
+        "mse": 2.5019356901296704e-7,
+        "brier": 0.015995669943176843,
+        "logloss": 0.06174371404147159
+      },
+      "common": {
+        "mse": 1.7289258419942116e-7,
+        "brier": 0.012612108465417769,
+        "logloss": 0.04990938051698852
+      },
+      "proxy": {
+        "mse": 1.7493554928277526e-7,
+        "brier": 0.012702556742290773,
+        "logloss": 0.05027533432505218
+      },
+      "additive": {
+        "mse": 1.7797875806594713e-7,
+        "brier": 0.012727094400799914,
+        "logloss": 0.050185654320012985
+      },
+      "mixed": {
+        "mse": 2.1232408058904713e-7,
+        "brier": 0.012695150886835066,
+        "logloss": 0.049857280996384395
+      },
+      "prevalence": {
+        "mse": null,
+        "brier": 0.015995669943176843,
+        "logloss": 0.06174371404147159
+      }
+    }
+  },
+  "uncertainty": {
+    "persistence": {
+      "mean": 9.393056987641284e-8,
+      "lo": 2.5308498569879076e-8,
+      "hi": 1.7417084156375248e-7,
+      "positive": 18,
+      "n": 25
+    },
+    "history": {
+      "mean": 1.325099269272592e-7,
+      "lo": 5.3040286230297176e-8,
+      "hi": 2.1319947534168905e-7,
+      "positive": 21,
+      "n": 25
+    },
+    "pooled": {
+      "mean": 9.337131598501868e-8,
+      "lo": 2.6903354938381023e-8,
+      "hi": 1.6717179044491283e-7,
+      "positive": 18,
+      "n": 25
+    },
+    "common": {
+      "mean": -4.0862923103627856e-8,
+      "lo": -7.17540805742354e-8,
+      "hi": -1.341361740878002e-8,
+      "positive": 6,
+      "n": 25
+    },
+    "proxy": {
+      "mean": -3.781636354379607e-8,
+      "lo": -6.692183807164405e-8,
+      "hi": -1.176257142011409e-8,
+      "positive": 7,
+      "n": 25
+    },
+    "additive": {
+      "mean": -2.2513853105527433e-8,
+      "lo": -4.8480870574563115e-8,
+      "hi": 1.6388862840425269e-9,
+      "positive": 9,
+      "n": 25
+    }
+  },
+  "domainNames": [
+    "eval/wikitext_103-validation/Perplexity",
+    "eval/pile-validation/Perplexity",
+    "eval/m2d2_s2orc-validation/Perplexity",
+    "eval/ice-validation/Perplexity",
+    "eval/dolma_wiki-validation/Perplexity",
+    "eval/dolma_stack-validation/Perplexity",
+    "eval/dolma_reddit-validation/Perplexity",
+    "eval/dolma_pes2o-validation/Perplexity",
+    "eval/dolma_common-crawl-validation/Perplexity",
+    "eval/dolma_books-validation/Perplexity",
+    "eval/c4_en-validation/Perplexity"
+  ],
+  "mutationRows": 0
+}
