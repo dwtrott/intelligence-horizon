@@ -1,0 +1,28 @@
+function study(raw,mutation=false){
+const lines=raw.trim().split(/\r?\n/),domains=lines[0].split(",").slice(2), n=11, origins=[12500,17500,22500],step=1250,threshold=.002;
+const pairs=new Map();
+for(const l of lines.slice(1)){const a=l.split(","),g=a[0].match(/^(.*)-(60M|90M|150M|300M)-5xC-(14|15)$/);if(!g)continue;const t=+a[1];if(t%step||t>23750)continue;const k=g[1]+"|"+g[2],p=pairs.get(k)||{corpus:g[1],size:parseInt(g[2]),runs:{14:new Map(),15:new Map()}};pairs.set(k,p);const v=a.slice(2).map(Number);if(v.length===n&&a.slice(2).every(s=>s.trim()!=="")&&v.every(x=>Number.isFinite(x)&&x>=1)){if(p.runs[g[3]].has(t))throw Error("duplicate "+k+" "+t);p.runs[g[3]].set(t,v)}}
+const corp=[...new Set([...pairs.values()].map(p=>p.corpus))].sort(), fold=c=>corp.indexOf(c)%5;
+let changed=0;
+if(mutation)for(const p of pairs.values())if(fold(p.corpus)===0&&p.runs[14].has(23750)){p.runs[14].set(23750,p.runs[14].get(23750).map(v=>v*2));changed++}
+const rows=[],missing=[];
+for(const [id,p] of pairs){const states=new Map();for(const [t,v] of p.runs[14]){const w=p.runs[15].get(t);if(!w)continue;const a=v.map(q=>1/(1+Math.log(q))),b=w.map(q=>1/(1+Math.log(q)));states.set(t,{d:a.map((q,i)=>(q-b[i])/2),m:a.map((q,i)=>(q+b[i])/2)})}
+const ts=[...states.keys()].sort((a,b)=>a-b),first=ts[0];
+for(let t=3750;t<=22500;t+=step){const cur=states.get(t),prev=states.get(t-step),dest=states.get(t+step),f=states.get(first);if(!cur||!prev||!dest||!f||first>=t){if(origins.includes(t))missing.push([id,t]);continue}const dd=cur.d.map((v,i)=>v-prev.d[i]),dm=cur.m.map((v,i)=>v-prev.m[i]);rows.push({id,corpus:p.corpus,size:p.size,t,d:cur.d,m:cur.m,dd,dm,history:cur.d.map((v,i)=>(v-f.d[i])*step/(t-first)),y:dest.d.map((v,i)=>v-cur.d[i])})}}
+const avg=a=>a.reduce((s,x)=>s+x,0)/a.length;
+function feat(r,i,kind){const d=r.d[i],v=r.dd[i],other=r.d.filter((_,j)=>j!==i),ov=r.dd.filter((_,j)=>j!==i),om=avg(r.m.filter((_,j)=>j!==i)),odm=avg(r.dm.filter((_,j)=>j!==i));const drivers=[1,r.m[i],r.dm[i],Math.log(r.t/1250),Math.log(r.size/60)];let x=[...drivers.map(a=>a*d),...drivers.map(a=>a*v),d**3,v**3];if(kind==="proxy")x.push(avg(other),avg(ov));if(kind==="additive"||kind==="mixed")x.push(...other,...ov);if(kind==="mixed"){for(const q of [...other,...ov])x.push(q*r.m[i],q*r.dm[i],q*om,q*odm,q*drivers[3],q*drivers[4],q**3)}return x}
+function fit(X,y){const m=X[0].length,N=X.length,scale=Array.from({length:m},(_,j)=>Math.sqrt(avg(X.map(x=>x[j]**2)))||1),a=Array.from({length:m},()=>new Float64Array(m+1));for(let k=0;k<N;k++){const x=X[k].map((v,j)=>v/scale[j]);for(let j=0;j<m;j++){a[j][m]+=x[j]*y[k];for(let l=0;l<=j;l++)a[j][l]+=x[j]*x[l]}}for(let j=0;j<m;j++){for(let l=0;l<j;l++)a[l][j]=a[j][l];a[j][j]+=10}
+for(let j=0;j<m;j++){const z=a[j][j];if(!(z>0))throw Error("bad pivot");for(let l=j;l<=m;l++)a[j][l]/=z;for(let k=0;k<m;k++){if(k===j)continue;const q=a[k][j];for(let l=j;l<=m;l++)a[k][l]-=q*a[j][l]}}const b=a.map((r,j)=>r[m]/scale[j]);return x=>x.reduce((s,v,j)=>s+v*b[j],0)}
+const methods=["persistence","history","pooled","common","proxy","additive","mixed"], out=[];
+const clip=(v,d)=>Math.max(-.5,Math.min(.5,d+v))-d;
+for(const t of origins)for(let f=0;f<5;f++){const tr=rows.filter(r=>r.t+step<=t&&fold(r.corpus)!==f),te=rows.filter(r=>r.t===t&&fold(r.corpus)===f);if(!tr.length||!te.length)continue;
+for(let i=0;i<n;i++){const y=tr.map(r=>r.y[i]),mean=avg(y), models={persistence:r=>0,history:r=>r.history[i],pooled:r=>mean};for(const kind of ["common","proxy","additive","mixed"]){const model=fit(tr.map(r=>feat(r,i,kind)),y);models[kind]=r=>model(feat(r,i,kind))}
+const residuals=Object.fromEntries(methods.map(k=>[k,tr.map(r=>r.y[i]-clip(models[k](r),r.d[i]))]));const prevalence=(1+y.filter(v=>Math.abs(v)>=threshold).length)/(y.length+2);
+for(const r of te){const predictions={},prob={prevalence};for(const k of methods){const p=clip(models[k](r),r.d[i]);predictions[k]=p;prob[k]=(1+residuals[k].filter(e=>Math.abs(clip(p+e,r.d[i]))>=threshold).length)/(y.length+2)}out.push({id:r.id,corpus:r.corpus,size:r.size,t,fold:f,domain:i,y:r.y[i],predictions,prob})}
+}}
+function score(data){const a={};for(const k of [...methods,"prevalence"]){let mse=0,bs=0,ll=0;for(const r of data){const e=+(Math.abs(r.y)>=threshold),p=r.prob[k];if(k!=="prevalence")mse+=(r.y-r.predictions[k])**2;bs+=(p-e)**2;ll-=e*Math.log(p)+(1-e)*Math.log(1-p)}a[k]={mse:k==="prevalence"?null:mse/data.length,brier:bs/data.length,logloss:ll/data.length}}return a}
+const perCorpus=Object.fromEntries(corp.filter(c=>out.some(r=>r.corpus===c)).map(c=>[c,score(out.filter(r=>r.corpus===c))]));let seed=61206;const rng=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296};const uncertainty={};for(const k of methods.filter(k=>k!=="mixed")){const d=Object.values(perCorpus).map(s=>s[k].mse-s.mixed.mse),bs=Array.from({length:2000},()=>avg(d.map(()=>d[Math.floor(rng()*d.length)]))).sort((a,b)=>a-b);uncertainty[k]={mean:avg(d),lo:bs[50],hi:bs[1949],positive:d.filter(v=>v>0).length,n:d.length}}
+return {summary:{sourceRows:lines.length-1,matchedLabels:pairs.size,corpora:corp.length,trainingTransitions:rows.length,missingPairOrigins:missing.length,scoredPairOrigins:out.length/n,targets:out.length,events:out.filter(r=>Math.abs(r.y)>=threshold).length,methods:score(out),origins:Object.fromEntries(origins.map(t=>[t,score(out.filter(r=>r.t===t))])),uncertainty,domainNames:domains,mutationRows:changed},out}
+}
+module.exports=study;
+if(require.main===module){const fs=require('node:fs');const result=study(fs.readFileSync(process.argv[2],'utf8'));fs.writeFileSync(process.argv[3]||'results.json',JSON.stringify(result,null,2));}
