@@ -1,0 +1,8 @@
+# 2026-12-05 — Equilibrium-preserving nonlinear memory closure and input uncertainty
+Parent 5b23ccd. Exploratory continuation, no paid compute.
+
+Math: compare zero-reset memory to equilibrium-anchored memory in the bounded tanh positive feedback model. Anchor hidden state to its unique fixed point at oldest retained x; prove all constant histories correspond exactly to full fixed points and local spectral side at zero is preserved for every positive integer L. Study transient error separately. Simulate a=[.4,.8], b=[.02,.1,.3], c=[.1,1], d=[.2,.8,.95], L=[1,4,16], 120 steps, x0=.15,q0=.4; use exact initial hidden state for t<L. Compare maximum absolute trajectory errors and local classifications. No architecture compression claim: delay state dimension L+1 and scalar fixed-point solver cost count.
+
+Empirical: reuse Bach et al. archived 15 model-method trajectories; stress test prior nested held-method and held-model nonlinear vs persistence, history, common, additive, shared quadratic. Draw 64 deterministic perturbations of all 135 published means independently uniformly within +/- SD/sqrt(3), clipped to [0,100]. Refit all models and inner penalty selections separately in each draw using parent algorithm. Record paired point MSE and event log-loss contrasts, min/max and positive fraction, including unperturbed. These are scenario ranges, neither exact worst-case bounds nor confidence intervals; independent uniform perturbation is a sensitivity convention, not an estimated sampling law. No new independent data. Do not choose models using perturbed outer results.
+
+Prioritize mathematical exactness and actual numerical artifacts; archive code, results and plot.

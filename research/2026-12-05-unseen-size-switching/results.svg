@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440"><rect width="960" height="440" fill="white"/><g font-family="Arial,sans-serif" fill="#222" font-size="14">
+<text x="30" y="30" font-size="19" font-weight="bold">A. Worst-case switching gain</text>
+<text x="500" y="30" font-size="19" font-weight="bold">B. Unseen-size paired forecasts</text>
+<polyline points="101,255.7313170136663 137,259.3669468481321 173,262.8457235810085 209,266.174414374135 245,269.3594944315963 281,272.4071595957461 317,275.3233383997965 353,278.1137036004189 389,280.7836832127904 425,283.3384710695517" fill="none" stroke="#4477AA" stroke-width="3"/>
+<text x="75" y="53" fill="#4477AA">k/kc = 0.8</text>
+<polyline points="101,251.9317617940565 137,251.9317617940565 173,251.9317617940565 209,251.9317617940565 245,251.9317617940565 281,251.93176179405654 317,251.9317617940565 353,251.9317617940565 389,251.93176179405654 425,251.93176179405654" fill="none" stroke="#777777" stroke-width="3"/>
+<text x="75" y="70" fill="#777777">k/kc = 1</text>
+<polyline points="101,247.99977122427134 137,243.8922287170814 173,239.60129638931284 209,235.11878641911528 245,230.43614542221803 281,225.54443813063193 317,220.43433034265252 353,215.09607111163035 389,209.51947413952195 425,203.69389833971692" fill="none" stroke="#228833" stroke-width="3"/>
+<text x="75" y="87" fill="#228833">k/kc = 1.2</text>
+<polyline points="101,241.86256281722376 137,230.64211146949702 173,218.13878039655162 209,204.20589275461595 245,188.6800015412857 281,171.37897219524848 317,152.099845971857 353,130.61645902976184 389,106.67678929805993 425,80" fill="none" stroke="#CC6677" stroke-width="3"/>
+<text x="75" y="104" fill="#CC6677">k/kc = 1.5</text>
+<line x1="65" y1="340" x2="425" y2="340" stroke="#222"/><text x="245" y="382" text-anchor="middle">Sequence length (1–10)</text><text x="65" y="360">0</text><text x="425" y="360">10</text><text x="55" y="335" text-anchor="end">0</text>
+<text x="500" y="92">persistence</text><rect x="625" y="75" width="117.51686141547431" height="24" fill="#4477AA"/><text x="868" y="92">0.237</text>
+<text x="500" y="147">historical</text><rect x="625" y="130" width="142.45725373399898" height="24" fill="#4477AA"/><text x="868" y="147">0.287</text>
+<text x="500" y="202">common</text><rect x="625" y="185" width="184.47342071818088" height="24" fill="#4477AA"/><text x="868" y="202">0.371</text>
+<text x="500" y="257">additive</text><rect x="625" y="240" width="185.81450337479163" height="24" fill="#4477AA"/><text x="868" y="257">0.374</text>
+<text x="500" y="312">nonlinear</text><rect x="625" y="295" width="235" height="24" fill="#4477AA"/><text x="868" y="312">0.473</text>
+<text x="720" y="382" text-anchor="middle">MSE × 1000 (lower is better)</text><text x="30" y="420" font-size="12">Synthetic spectral norm; empirical scores from unseen Pythia sizes, fixed development-only fit.</text></g></svg>

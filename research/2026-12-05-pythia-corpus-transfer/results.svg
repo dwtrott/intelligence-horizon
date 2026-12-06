@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420"><rect width="1000" height="420" fill="white"/><g font-family="Arial,sans-serif" fill="#222" font-size="14">
+<text x="30" y="26" font-size="18" font-weight="bold">A. Alternating stable modes: two-step growth</text>
+<text x="535" y="26" font-size="18" font-weight="bold">B. Held-out Pythia point forecasts</text>
+<text x="55" y="360" text-anchor="middle">0.5</text>
+<text x="185" y="360" text-anchor="middle">1</text>
+<text x="315" y="360" text-anchor="middle">1.5</text>
+<text x="445" y="360" text-anchor="middle">2</text>
+<line x1="55" x2="445" y1="340" y2="340" stroke="#ddd"/><text x="45" y="344" text-anchor="end">0</text>
+<line x1="55" x2="445" y1="258.57142857142856" y2="258.57142857142856" stroke="#ddd"/><text x="45" y="262.57142857142856" text-anchor="end">1</text>
+<line x1="55" x2="445" y1="177.14285714285714" y2="177.14285714285714" stroke="#ddd"/><text x="45" y="181.14285714285714" text-anchor="end">2</text>
+<line x1="55" x2="445" y1="95.71428571428572" y2="95.71428571428572" stroke="#ddd"/><text x="45" y="99.71428571428572" text-anchor="end">3</text>
+<line x1="185" x2="185" y1="55" y2="340" stroke="#555" stroke-dasharray="5 4"/>
+<polyline points="55,304.3387481980599 182.39999999999998,259.745293459938 185,258.57142857142856 187.60000000000002,257.3866680640882 315,185.76742669069822 445,84.78395511326386" fill="none" stroke="#0072B2" stroke-width="2.5"/><text x="60" y="385" fill="#0072B2">a=0.4</text>
+<polyline points="55,290.33594591658385 182.39999999999998,259.33505958020004 185,258.57142857142856 187.60000000000002,257.8022817141167 315,213.09846429617278 445,152.5429873101316" fill="none" stroke="#D55E00" stroke-width="2.5"/><text x="155" y="385" fill="#D55E00">a=0.6</text>
+<polyline points="55,274.7668886621681 182.39999999999998,258.92822177830317 185,258.57142857142856 187.60000000000002,258.21323815056974 315,238.88685388868325 445,215.34643036194907" fill="none" stroke="#009E73" stroke-width="2.5"/><text x="250" y="385" fill="#009E73">a=0.8</text>
+<polyline points="55,262.64155240149876 182.39999999999998,258.654848515268 185,258.57142857142856 187.60000000000002,258.48792527421153 315,254.2929253424867 445,249.79867373397244" fill="none" stroke="#7B3294" stroke-width="2.5"/><text x="345" y="385" fill="#7B3294">a=0.95</text>
+<text x="250" y="410" text-anchor="middle">Coupling / critical coupling</text><text x="55" y="48">Two-step spectral radius</text>
+<text x="535" y="81">persistence</text><rect x="635" y="67" width="39.72018370124242" height="22" fill="#999"/><text x="905" y="82">0.208</text>
+<text x="535" y="137">historical</text><rect x="635" y="123" width="86.34904418711773" height="22" fill="#999"/><text x="905" y="138">0.453</text>
+<text x="535" y="193">common</text><rect x="635" y="179" width="200.98055313127588" height="22" fill="#999"/><text x="905" y="194">1.053</text>
+<text x="535" y="249">additive</text><rect x="635" y="235" width="216.30215913260596" height="22" fill="#999"/><text x="905" y="250">1.134</text>
+<text x="535" y="305">nonlinear</text><rect x="635" y="291" width="260" height="22" fill="#0072B2"/><text x="905" y="306">1.363</text>
+<text x="760" y="385" text-anchor="middle">MSE × 1,000 (lower is better)</text></g></svg>
