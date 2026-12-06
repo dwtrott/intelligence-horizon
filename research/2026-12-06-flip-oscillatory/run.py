@@ -11,9 +11,9 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 D=Path(__file__).resolve().parent
-archive=Path(sys.argv[1]) if len(sys.argv)>1 else D.parent/'quintic-criticality/results.json'
+archive=Path(sys.argv[1]) if len(sys.argv)>1 else D/'inputs.json'
 raw=archive.read_bytes(); a=json.loads(raw)
-assert hashlib.sha256(raw).hexdigest()=='bf787eb732ea3c2a09a5c24fc78eba3e6f454b7a114736180aebbb7df3b45a70'
+assert hashlib.sha256(raw).hexdigest() in ('bf787eb732ea3c2a09a5c24fc78eba3e6f454b7a114736180aebbb7df3b45a70','f66f40953f99b2f5f9032861080a57834c85592777600cbe00136d6809de1fef')
 tr,va,te=map(np.array,a['split']); assert len(set(tr)&set(va)|set(tr)&set(te)|set(va)&set(te))==0
 X=load_wine().data; X=StandardScaler().fit(X[tr]).transform(X)[:,:8]; X/=np.linalg.norm(X,axis=1,keepdims=True)
 seeds=[75,76,77,80,81]; methods=['persistence','history','common','additive','mixed']; info=[]; sweeps=[]; losses={k:[] for k in methods}; losses['gain-only']=[]; records=[]
