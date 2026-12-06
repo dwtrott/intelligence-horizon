@@ -1,0 +1,75 @@
+{
+  "description": "Comparator loss minus model loss; equal-corpus paired percentile bootstrap, 2000 draws, seed 9714, descriptive only. Positive favors model.",
+  "event": {
+    "common_vs_prevalence_brier": {
+      "mean": 0.002943232814967735,
+      "lo": 0.001381558021690878,
+      "hi": 0.004387147237931957,
+      "positive": 21,
+      "n": 25
+    },
+    "common_vs_prevalence_logloss": {
+      "mean": 0.009440218891058144,
+      "lo": 0.0054552304381238655,
+      "hi": 0.013311801274139525,
+      "positive": 21,
+      "n": 25
+    },
+    "additive_vs_prevalence_brier": {
+      "mean": 0.002806910548635586,
+      "lo": 0.0009320527588799822,
+      "hi": 0.004588850093653689,
+      "positive": 19,
+      "n": 25
+    },
+    "additive_vs_prevalence_logloss": {
+      "mean": 0.009349012552352319,
+      "lo": 0.004668835439697003,
+      "hi": 0.013877114694580814,
+      "positive": 20,
+      "n": 25
+    },
+    "additive_vs_common_brier": {
+      "mean": -0.0001363222663321487,
+      "lo": -0.000987923387714085,
+      "hi": 0.0006487529895763057,
+      "positive": 9,
+      "n": 25
+    },
+    "additive_vs_common_logloss": {
+      "mean": -0.00009120633870582555,
+      "lo": -0.00195907807101979,
+      "hi": 0.001711837162913058,
+      "positive": 10,
+      "n": 25
+    },
+    "mixed_vs_prevalence_brier": {
+      "mean": 0.002174836153487175,
+      "lo": 0.00010313039928541629,
+      "hi": 0.004236660900862645,
+      "positive": 18,
+      "n": 25
+    },
+    "mixed_vs_prevalence_logloss": {
+      "mean": 0.008240339220470443,
+      "lo": 0.0028175214053520726,
+      "hi": 0.013596698710626309,
+      "positive": 19,
+      "n": 25
+    },
+    "mixed_vs_common_brier": {
+      "mean": -0.0007683966614805599,
+      "lo": -0.002158106138645369,
+      "hi": 0.0005318496041220033,
+      "positive": 12,
+      "n": 25
+    },
+    "mixed_vs_common_logloss": {
+      "mean": -0.0011998796705877002,
+      "lo": -0.004774751333271435,
+      "hi": 0.0019610827942973196,
+      "positive": 14,
+      "n": 25
+    }
+  }
+}
