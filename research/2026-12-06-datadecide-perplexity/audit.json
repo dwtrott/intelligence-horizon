@@ -1,0 +1,14 @@
+{
+  "upstreamBlob": "e71f26c1f45c3d89e6b90582ace7ffa22599f770",
+  "refetchedSourceBlob": "861c11ac3b064ade5dabcff4b1861b3d0549ac21",
+  "reproductionOverallIdentical": true,
+  "rawTargetMutation": {
+    "fold": 0,
+    "origin": 20000,
+    "destination": 21250,
+    "changedRows": 30,
+    "unchangedTargetForecastVectors": 308,
+    "unchangedTuning": true
+  },
+  "scope": "One fold/origin raw source audit, not all folds. Mutated rows may affect later origins and other held-out folds; those are deliberately excluded."
+}
