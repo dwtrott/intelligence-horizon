@@ -1,0 +1,3390 @@
+{
+  "domains": [
+    "wikitext_103",
+    "pile",
+    "m2d2_s2orc",
+    "ice",
+    "dolma_wiki",
+    "dolma_stack",
+    "dolma_reddit",
+    "dolma_pes2o",
+    "dolma_common-crawl",
+    "dolma_books",
+    "c4_en"
+  ],
+  "methods": [
+    "persistence",
+    "historical",
+    "common",
+    "proxy",
+    "additive",
+    "mixed",
+    "commonAnchored",
+    "proxyAnchored",
+    "additiveAnchored",
+    "mixedAnchored"
+  ],
+  "groups": 256,
+  "corpora": [
+    "DCLM-baseline",
+    "c4",
+    "dclm_ft7percentile_fw2",
+    "dclm_ft7percentile_fw3",
+    "dclm_fw_top10",
+    "dclm_fw_top3",
+    "dolma-v1-6-and-sources-baseline",
+    "dolma17",
+    "dolma17-25p-DCLM-baseline-75p",
+    "dolma17-50p-DCLM-baseline-50p",
+    "dolma17-75p-DCLM-baseline-25p",
+    "falcon",
+    "falcon_and_cc",
+    "falcon_and_cc_eli5_oh_top10p",
+    "falcon_and_cc_eli5_oh_top20p",
+    "falcon_and_cc_og_eli5_oh_top10p",
+    "falcon_and_cc_tulu_qc_top10",
+    "fineweb_edu_dedup",
+    "no_code",
+    "no_flan",
+    "no_math_no_code",
+    "no_reddit",
+    "pos_eli5_oh_neg_dclm_refinedweb_steps_2000_lr3e4_top10p",
+    "pos_eli5_oh_neg_dclm_refinedweb_steps_2000_lr3e4_top20p",
+    "prox_fineweb_pro"
+  ],
+  "scoredCorp": [
+    "DCLM-baseline",
+    "c4",
+    "dclm_ft7percentile_fw2",
+    "dclm_ft7percentile_fw3",
+    "dclm_fw_top10",
+    "dclm_fw_top3",
+    "dolma-v1-6-and-sources-baseline",
+    "dolma17",
+    "dolma17-25p-DCLM-baseline-75p",
+    "dolma17-50p-DCLM-baseline-50p",
+    "dolma17-75p-DCLM-baseline-25p",
+    "falcon",
+    "falcon_and_cc",
+    "falcon_and_cc_eli5_oh_top10p",
+    "falcon_and_cc_eli5_oh_top20p",
+    "falcon_and_cc_og_eli5_oh_top10p",
+    "falcon_and_cc_tulu_qc_top10",
+    "fineweb_edu_dedup",
+    "no_code",
+    "no_flan",
+    "no_math_no_code",
+    "no_reddit",
+    "pos_eli5_oh_neg_dclm_refinedweb_steps_2000_lr3e4_top10p",
+    "pos_eli5_oh_neg_dclm_refinedweb_steps_2000_lr3e4_top20p",
+    "prox_fineweb_pro"
+  ],
+  "coverage": [
+    {
+      "t": 20000,
+      "f": 0,
+      "train": 577,
+      "innerTrain": 177,
+      "validation": 28,
+      "calibration": 29,
+      "eligible": 19,
+      "scored": 18
+    },
+    {
+      "t": 20000,
+      "f": 1,
+      "train": 588,
+      "innerTrain": 180,
+      "validation": 29,
+      "calibration": 29,
+      "eligible": 20,
+      "scored": 20
+    },
+    {
+      "t": 20000,
+      "f": 2,
+      "train": 578,
+      "innerTrain": 171,
+      "validation": 29,
+      "calibration": 29,
+      "eligible": 22,
+      "scored": 22
+    },
+    {
+      "t": 20000,
+      "f": 3,
+      "train": 580,
+      "innerTrain": 170,
+      "validation": 29,
+      "calibration": 28,
+      "eligible": 21,
+      "scored": 20
+    },
+    {
+      "t": 20000,
+      "f": 4,
+      "train": 577,
+      "innerTrain": 176,
+      "validation": 30,
+      "calibration": 28,
+      "eligible": 22,
+      "scored": 20
+    },
+    {
+      "t": 23750,
+      "f": 0,
+      "train": 924,
+      "innerTrain": 352,
+      "validation": 28,
+      "calibration": 29,
+      "eligible": 20,
+      "scored": 20
+    },
+    {
+      "t": 23750,
+      "f": 1,
+      "train": 936,
+      "innerTrain": 353,
+      "validation": 29,
+      "calibration": 29,
+      "eligible": 18,
+      "scored": 18
+    },
+    {
+      "t": 23750,
+      "f": 2,
+      "train": 924,
+      "innerTrain": 341,
+      "validation": 29,
+      "calibration": 30,
+      "eligible": 21,
+      "scored": 21
+    },
+    {
+      "t": 23750,
+      "f": 3,
+      "train": 924,
+      "innerTrain": 340,
+      "validation": 30,
+      "calibration": 29,
+      "eligible": 22,
+      "scored": 22
+    },
+    {
+      "t": 23750,
+      "f": 4,
+      "train": 920,
+      "innerTrain": 350,
+      "validation": 28,
+      "calibration": 28,
+      "eligible": 21,
+      "scored": 20
+    }
+  ],
+  "tuning": [
+    {
+      "t": 20000,
+      "f": 0,
+      "i": 0,
+      "common": 100,
+      "proxy": 100,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 0,
+      "i": 1,
+      "common": 1,
+      "proxy": 1,
+      "additive": 1,
+      "mixed": 100,
+      "commonAnchored": 0.75,
+      "proxyAnchored": 0.75,
+      "additiveAnchored": 1,
+      "mixedAnchored": 0.75
+    },
+    {
+      "t": 20000,
+      "f": 0,
+      "i": 2,
+      "common": 10,
+      "proxy": 10,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 0,
+      "i": 3,
+      "common": 10,
+      "proxy": 1,
+      "additive": 10,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 0,
+      "i": 4,
+      "common": 100,
+      "proxy": 10,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 0,
+      "i": 5,
+      "common": 1,
+      "proxy": 1,
+      "additive": 10,
+      "mixed": 10,
+      "commonAnchored": 0.5,
+      "proxyAnchored": 0.5,
+      "additiveAnchored": 0.75,
+      "mixedAnchored": 0.5
+    },
+    {
+      "t": 20000,
+      "f": 0,
+      "i": 6,
+      "common": 10,
+      "proxy": 100,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 0,
+      "i": 7,
+      "common": 1,
+      "proxy": 1,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 0,
+      "i": 8,
+      "common": 100,
+      "proxy": 100,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 0,
+      "i": 9,
+      "common": 1,
+      "proxy": 1,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 0.75,
+      "proxyAnchored": 0.75,
+      "additiveAnchored": 0.75,
+      "mixedAnchored": 0.75
+    },
+    {
+      "t": 20000,
+      "f": 0,
+      "i": 10,
+      "common": 10,
+      "proxy": 10,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 1,
+      "i": 0,
+      "common": 100,
+      "proxy": 100,
+      "additive": 100,
+      "mixed": 1,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 1,
+      "i": 1,
+      "common": 1,
+      "proxy": 1,
+      "additive": 10,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 1,
+      "i": 2,
+      "common": 1,
+      "proxy": 10,
+      "additive": 1,
+      "mixed": 1,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 1,
+      "i": 3,
+      "common": 1,
+      "proxy": 1,
+      "additive": 10,
+      "mixed": 10,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 1,
+      "i": 4,
+      "common": 100,
+      "proxy": 100,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 1,
+      "i": 5,
+      "common": 1,
+      "proxy": 1,
+      "additive": 10,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 1,
+      "i": 6,
+      "common": 1,
+      "proxy": 1,
+      "additive": 1,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 1,
+      "i": 7,
+      "common": 10,
+      "proxy": 10,
+      "additive": 10,
+      "mixed": 10,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 1,
+      "i": 8,
+      "common": 1,
+      "proxy": 1,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 1,
+      "i": 9,
+      "common": 1,
+      "proxy": 1,
+      "additive": 1,
+      "mixed": 1,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 1,
+      "i": 10,
+      "common": 1,
+      "proxy": 10,
+      "additive": 10,
+      "mixed": 10,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 2,
+      "i": 0,
+      "common": 100,
+      "proxy": 100,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 2,
+      "i": 1,
+      "common": 100,
+      "proxy": 100,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 2,
+      "i": 2,
+      "common": 100,
+      "proxy": 100,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 2,
+      "i": 3,
+      "common": 100,
+      "proxy": 100,
+      "additive": 1,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 2,
+      "i": 4,
+      "common": 100,
+      "proxy": 100,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 2,
+      "i": 5,
+      "common": 1,
+      "proxy": 100,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 2,
+      "i": 6,
+      "common": 100,
+      "proxy": 10,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 2,
+      "i": 7,
+      "common": 100,
+      "proxy": 100,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 2,
+      "i": 8,
+      "common": 10,
+      "proxy": 10,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 2,
+      "i": 9,
+      "common": 100,
+      "proxy": 100,
+      "additive": 1,
+      "mixed": 1,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 2,
+      "i": 10,
+      "common": 100,
+      "proxy": 100,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 3,
+      "i": 0,
+      "common": 1,
+      "proxy": 100,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 3,
+      "i": 1,
+      "common": 1,
+      "proxy": 10,
+      "additive": 10,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 3,
+      "i": 2,
+      "common": 1,
+      "proxy": 1,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 3,
+      "i": 3,
+      "common": 10,
+      "proxy": 10,
+      "additive": 10,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 3,
+      "i": 4,
+      "common": 10,
+      "proxy": 10,
+      "additive": 10,
+      "mixed": 10,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 3,
+      "i": 5,
+      "common": 10,
+      "proxy": 10,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 3,
+      "i": 6,
+      "common": 10,
+      "proxy": 10,
+      "additive": 100,
+      "mixed": 10,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 3,
+      "i": 7,
+      "common": 10,
+      "proxy": 1,
+      "additive": 10,
+      "mixed": 1,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 3,
+      "i": 8,
+      "common": 1,
+      "proxy": 1,
+      "additive": 10,
+      "mixed": 10,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 3,
+      "i": 9,
+      "common": 10,
+      "proxy": 10,
+      "additive": 10,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 3,
+      "i": 10,
+      "common": 100,
+      "proxy": 100,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 4,
+      "i": 0,
+      "common": 100,
+      "proxy": 100,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 4,
+      "i": 1,
+      "common": 1,
+      "proxy": 1,
+      "additive": 1,
+      "mixed": 10,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 4,
+      "i": 2,
+      "common": 100,
+      "proxy": 100,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 4,
+      "i": 3,
+      "common": 1,
+      "proxy": 10,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 4,
+      "i": 4,
+      "common": 1,
+      "proxy": 10,
+      "additive": 1,
+      "mixed": 10,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 4,
+      "i": 5,
+      "common": 1,
+      "proxy": 10,
+      "additive": 10,
+      "mixed": 1,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 0.75
+    },
+    {
+      "t": 20000,
+      "f": 4,
+      "i": 6,
+      "common": 100,
+      "proxy": 100,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 4,
+      "i": 7,
+      "common": 10,
+      "proxy": 10,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 4,
+      "i": 8,
+      "common": 1,
+      "proxy": 1,
+      "additive": 1,
+      "mixed": 10,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 4,
+      "i": 9,
+      "common": 100,
+      "proxy": 100,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 20000,
+      "f": 4,
+      "i": 10,
+      "common": 1,
+      "proxy": 10,
+      "additive": 10,
+      "mixed": 10,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 0,
+      "i": 0,
+      "common": 10,
+      "proxy": 10,
+      "additive": 10,
+      "mixed": 10,
+      "commonAnchored": 0.75,
+      "proxyAnchored": 1,
+      "additiveAnchored": 0.75,
+      "mixedAnchored": 0.75
+    },
+    {
+      "t": 23750,
+      "f": 0,
+      "i": 1,
+      "common": 1,
+      "proxy": 1,
+      "additive": 1,
+      "mixed": 1,
+      "commonAnchored": 0.75,
+      "proxyAnchored": 0.75,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 0,
+      "i": 2,
+      "common": 1,
+      "proxy": 1,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 0.75,
+      "proxyAnchored": 1,
+      "additiveAnchored": 0.75,
+      "mixedAnchored": 0.75
+    },
+    {
+      "t": 23750,
+      "f": 0,
+      "i": 3,
+      "common": 1,
+      "proxy": 100,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 0.75,
+      "mixedAnchored": 0.75
+    },
+    {
+      "t": 23750,
+      "f": 0,
+      "i": 4,
+      "common": 100,
+      "proxy": 100,
+      "additive": 1,
+      "mixed": 1,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 0,
+      "i": 5,
+      "common": 1,
+      "proxy": 1,
+      "additive": 10,
+      "mixed": 10,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 0,
+      "i": 6,
+      "common": 10,
+      "proxy": 1,
+      "additive": 1,
+      "mixed": 10,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 0,
+      "i": 7,
+      "common": 100,
+      "proxy": 100,
+      "additive": 100,
+      "mixed": 10,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 0,
+      "i": 8,
+      "common": 100,
+      "proxy": 100,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 0,
+      "i": 9,
+      "common": 1,
+      "proxy": 1,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 0.75,
+      "proxyAnchored": 0.75,
+      "additiveAnchored": 0.75,
+      "mixedAnchored": 0.75
+    },
+    {
+      "t": 23750,
+      "f": 0,
+      "i": 10,
+      "common": 100,
+      "proxy": 100,
+      "additive": 1,
+      "mixed": 10,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 1,
+      "i": 0,
+      "common": 10,
+      "proxy": 10,
+      "additive": 100,
+      "mixed": 1,
+      "commonAnchored": 0.75,
+      "proxyAnchored": 0.75,
+      "additiveAnchored": 0.75,
+      "mixedAnchored": 0.75
+    },
+    {
+      "t": 23750,
+      "f": 1,
+      "i": 1,
+      "common": 100,
+      "proxy": 100,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 1,
+      "i": 2,
+      "common": 1,
+      "proxy": 1,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 0.75,
+      "proxyAnchored": 0.75,
+      "additiveAnchored": 0.75,
+      "mixedAnchored": 0.75
+    },
+    {
+      "t": 23750,
+      "f": 1,
+      "i": 3,
+      "common": 100,
+      "proxy": 100,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 1,
+      "i": 4,
+      "common": 1,
+      "proxy": 1,
+      "additive": 10,
+      "mixed": 10,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 1,
+      "i": 5,
+      "common": 10,
+      "proxy": 10,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 1,
+      "i": 6,
+      "common": 1,
+      "proxy": 1,
+      "additive": 10,
+      "mixed": 100,
+      "commonAnchored": 0.75,
+      "proxyAnchored": 0.75,
+      "additiveAnchored": 0.75,
+      "mixedAnchored": 0.75
+    },
+    {
+      "t": 23750,
+      "f": 1,
+      "i": 7,
+      "common": 1,
+      "proxy": 1,
+      "additive": 1,
+      "mixed": 1,
+      "commonAnchored": 0.75,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 1,
+      "i": 8,
+      "common": 1,
+      "proxy": 1,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 1,
+      "i": 9,
+      "common": 10,
+      "proxy": 10,
+      "additive": 10,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 1,
+      "i": 10,
+      "common": 1,
+      "proxy": 100,
+      "additive": 1,
+      "mixed": 1,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 2,
+      "i": 0,
+      "common": 100,
+      "proxy": 100,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 2,
+      "i": 1,
+      "common": 10,
+      "proxy": 100,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 2,
+      "i": 2,
+      "common": 10,
+      "proxy": 10,
+      "additive": 10,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 2,
+      "i": 3,
+      "common": 10,
+      "proxy": 1,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 2,
+      "i": 4,
+      "common": 1,
+      "proxy": 1,
+      "additive": 1,
+      "mixed": 1,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 2,
+      "i": 5,
+      "common": 1,
+      "proxy": 1,
+      "additive": 10,
+      "mixed": 10,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 2,
+      "i": 6,
+      "common": 1,
+      "proxy": 1,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 2,
+      "i": 7,
+      "common": 1,
+      "proxy": 100,
+      "additive": 1,
+      "mixed": 10,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 2,
+      "i": 8,
+      "common": 1,
+      "proxy": 1,
+      "additive": 1,
+      "mixed": 1,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 2,
+      "i": 9,
+      "common": 10,
+      "proxy": 10,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 2,
+      "i": 10,
+      "common": 1,
+      "proxy": 1,
+      "additive": 1,
+      "mixed": 1,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 3,
+      "i": 0,
+      "common": 100,
+      "proxy": 100,
+      "additive": 100,
+      "mixed": 10,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 3,
+      "i": 1,
+      "common": 1,
+      "proxy": 1,
+      "additive": 100,
+      "mixed": 10,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 3,
+      "i": 2,
+      "common": 10,
+      "proxy": 1,
+      "additive": 1,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 3,
+      "i": 3,
+      "common": 1,
+      "proxy": 100,
+      "additive": 10,
+      "mixed": 10,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 3,
+      "i": 4,
+      "common": 1,
+      "proxy": 1,
+      "additive": 1,
+      "mixed": 1,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 3,
+      "i": 5,
+      "common": 1,
+      "proxy": 1,
+      "additive": 1,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 3,
+      "i": 6,
+      "common": 10,
+      "proxy": 10,
+      "additive": 10,
+      "mixed": 10,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 3,
+      "i": 7,
+      "common": 100,
+      "proxy": 100,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 3,
+      "i": 8,
+      "common": 1,
+      "proxy": 1,
+      "additive": 1,
+      "mixed": 1,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 3,
+      "i": 9,
+      "common": 1,
+      "proxy": 1,
+      "additive": 1,
+      "mixed": 10,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 3,
+      "i": 10,
+      "common": 10,
+      "proxy": 10,
+      "additive": 10,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 4,
+      "i": 0,
+      "common": 100,
+      "proxy": 100,
+      "additive": 1,
+      "mixed": 1,
+      "commonAnchored": 0.75,
+      "proxyAnchored": 0.75,
+      "additiveAnchored": 0.75,
+      "mixedAnchored": 0.75
+    },
+    {
+      "t": 23750,
+      "f": 4,
+      "i": 1,
+      "common": 100,
+      "proxy": 100,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 0.75
+    },
+    {
+      "t": 23750,
+      "f": 4,
+      "i": 2,
+      "common": 1,
+      "proxy": 1,
+      "additive": 10,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 4,
+      "i": 3,
+      "common": 1,
+      "proxy": 1,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 0.75,
+      "proxyAnchored": 0.75,
+      "additiveAnchored": 0.75,
+      "mixedAnchored": 0.75
+    },
+    {
+      "t": 23750,
+      "f": 4,
+      "i": 4,
+      "common": 100,
+      "proxy": 100,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 4,
+      "i": 5,
+      "common": 10,
+      "proxy": 10,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 4,
+      "i": 6,
+      "common": 100,
+      "proxy": 100,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 4,
+      "i": 7,
+      "common": 1,
+      "proxy": 1,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 4,
+      "i": 8,
+      "common": 100,
+      "proxy": 100,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 4,
+      "i": 9,
+      "common": 100,
+      "proxy": 100,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    },
+    {
+      "t": 23750,
+      "f": 4,
+      "i": 10,
+      "common": 1,
+      "proxy": 1,
+      "additive": 100,
+      "mixed": 100,
+      "commonAnchored": 1,
+      "proxyAnchored": 1,
+      "additiveAnchored": 1,
+      "mixedAnchored": 1
+    }
+  ],
+  "overall": {
+    "persistence": {
+      "mse": 0.0000014853614971857372,
+      "brier": 0.008560631040830956,
+      "log": 0.0592159613040297
+    },
+    "historical": {
+      "mse": 9.836190625673457e-7,
+      "brier": 0.008554648696799012,
+      "log": 0.059155567187057896
+    },
+    "common": {
+      "mse": 6.627128966865529e-7,
+      "brier": 0.008904985690958033,
+      "log": 0.0595305891335715
+    },
+    "proxy": {
+      "mse": 8.248140605572273e-7,
+      "brier": 0.008248703373750076,
+      "log": 0.0579405003858593
+    },
+    "additive": {
+      "mse": 8.003532967966284e-7,
+      "brier": 0.008477880278856592,
+      "log": 0.058234586100592824
+    },
+    "mixed": {
+      "mse": 7.586532170586867e-7,
+      "brier": 0.008750674443596285,
+      "log": 0.05872399949440758
+    },
+    "commonAnchored": {
+      "mse": 6.752193812830882e-7,
+      "brier": 0.008965089945853159,
+      "log": 0.059579330986597186
+    },
+    "proxyAnchored": {
+      "mse": 8.282299005402043e-7,
+      "brier": 0.008291753241764607,
+      "log": 0.057930384220833624
+    },
+    "additiveAnchored": {
+      "mse": 8.028893168373133e-7,
+      "brier": 0.00850284715241093,
+      "log": 0.058333114158019804
+    },
+    "mixedAnchored": {
+      "mse": 7.500185794850004e-7,
+      "brier": 0.008593646802604497,
+      "log": 0.05861088714838922
+    }
+  },
+  "byCorpus": {
+    "DCLM-baseline": {
+      "persistence": {
+        "mse": 0.0000014435570751136658,
+        "brier": 0.0010405827263267429,
+        "log": 0.03278982282299082
+      },
+      "historical": {
+        "mse": 9.441928173578837e-7,
+        "brier": 0.0010405827263267429,
+        "log": 0.03278982282299082
+      },
+      "common": {
+        "mse": 5.78193275246827e-7,
+        "brier": 0.001770342040893551,
+        "log": 0.03738728763640262
+      },
+      "proxy": {
+        "mse": 6.972367820297243e-7,
+        "brier": 0.001513574874657083,
+        "log": 0.03598456654770908
+      },
+      "additive": {
+        "mse": 5.454187826645301e-7,
+        "brier": 0.001729799856750951,
+        "log": 0.03694700774451066
+      },
+      "mixed": {
+        "mse": 5.761921485108404e-7,
+        "brier": 0.002635241969269017,
+        "log": 0.039625901222646344
+      },
+      "commonAnchored": {
+        "mse": 6.09936840446115e-7,
+        "brier": 0.0016487154884657514,
+        "log": 0.036897153506755265
+      },
+      "proxyAnchored": {
+        "mse": 6.927044783752194e-7,
+        "brier": 0.0014730326905144826,
+        "log": 0.03554428665581712
+      },
+      "additiveAnchored": {
+        "mse": 5.331227222359946e-7,
+        "brier": 0.001729799856750951,
+        "log": 0.03694700774451066
+      },
+      "mixedAnchored": {
+        "mse": 5.497359796079056e-7,
+        "brier": 0.0016081733043231514,
+        "log": 0.0364568736148633
+      }
+    },
+    "c4": {
+      "persistence": {
+        "mse": 0.0000018659926449284034,
+        "brier": 0.018754138681297845,
+        "log": 0.08251861008552418
+      },
+      "historical": {
+        "mse": 0.0000035631155558686467,
+        "brier": 0.018754138681297845,
+        "log": 0.08251861008552418
+      },
+      "common": {
+        "mse": 0.000001420364731289257,
+        "brier": 0.020941727367325656,
+        "log": 0.0947216632079923
+      },
+      "proxy": {
+        "mse": 0.0000016831043072977663,
+        "brier": 0.019629174155708973,
+        "log": 0.08832997165210786
+      },
+      "additive": {
+        "mse": 0.000001645173579036246,
+        "brier": 0.02037413678932925,
+        "log": 0.09126983987752503
+      },
+      "mixed": {
+        "mse": 0.0000019107588613000052,
+        "brier": 0.021249172263740377,
+        "log": 0.09708819660367932
+      },
+      "commonAnchored": {
+        "mse": 0.0000014254057974800982,
+        "brier": 0.020941727367325656,
+        "log": 0.0947216632079923
+      },
+      "proxyAnchored": {
+        "mse": 0.0000016857085614859668,
+        "brier": 0.019629174155708973,
+        "log": 0.08832997165210786
+      },
+      "additiveAnchored": {
+        "mse": 0.000001645344943641833,
+        "brier": 0.02037413678932925,
+        "log": 0.09126983987752503
+      },
+      "mixedAnchored": {
+        "mse": 0.0000019129355734806867,
+        "brier": 0.021249172263740377,
+        "log": 0.09708819660367932
+      }
+    },
+    "dclm_ft7percentile_fw2": {
+      "persistence": {
+        "mse": 0.0000011173231343586242,
+        "brier": 0.0017951992035994712,
+        "log": 0.03992717278735893
+      },
+      "historical": {
+        "mse": 9.0622932648738e-7,
+        "brier": 0.0021262937074307073,
+        "log": 0.041580247522398694
+      },
+      "common": {
+        "mse": 5.871379058972971e-7,
+        "brier": 0.0015143139248888467,
+        "log": 0.03687057689237084
+      },
+      "proxy": {
+        "mse": 6.376028963008665e-7,
+        "brier": 0.0011793971456401943,
+        "log": 0.03415758524856208
+      },
+      "additive": {
+        "mse": 6.701349542835337e-7,
+        "brier": 0.001008572613163371,
+        "log": 0.03226926056878555
+      },
+      "mixed": {
+        "mse": 6.260656915867127e-7,
+        "brier": 0.001130642925663371,
+        "log": 0.03339972872016808
+      },
+      "commonAnchored": {
+        "mse": 5.871379058972971e-7,
+        "brier": 0.0015143139248888467,
+        "log": 0.03687057689237084
+      },
+      "proxyAnchored": {
+        "mse": 6.376028963008665e-7,
+        "brier": 0.0011793971456401943,
+        "log": 0.03415758524856208
+      },
+      "additiveAnchored": {
+        "mse": 6.701349542835337e-7,
+        "brier": 0.001008572613163371,
+        "log": 0.03226926056878555
+      },
+      "mixedAnchored": {
+        "mse": 6.260656915867127e-7,
+        "brier": 0.001130642925663371,
+        "log": 0.03339972872016808
+      }
+    },
+    "dclm_ft7percentile_fw3": {
+      "persistence": {
+        "mse": 0.0000011511324821598624,
+        "brier": 0.0018823285628696634,
+        "log": 0.039281915481906245
+      },
+      "historical": {
+        "mse": 6.155641541112225e-7,
+        "brier": 0.0018823285628696634,
+        "log": 0.039281915481906245
+      },
+      "common": {
+        "mse": 2.361103039669911e-7,
+        "brier": 0.015300980670387524,
+        "log": 0.0682578541071836
+      },
+      "proxy": {
+        "mse": 4.3158818081692334e-7,
+        "brier": 0.0015685320576059407,
+        "log": 0.036545553323708756
+      },
+      "additive": {
+        "mse": 4.3186886245666015e-7,
+        "brier": 0.002931154866638735,
+        "log": 0.04121613755185433
+      },
+      "mixed": {
+        "mse": 3.2895194503820315e-7,
+        "brier": 0.012298381465915295,
+        "log": 0.0610350505842577
+      },
+      "commonAnchored": {
+        "mse": 2.361103039669911e-7,
+        "brier": 0.015300980670387524,
+        "log": 0.0682578541071836
+      },
+      "proxyAnchored": {
+        "mse": 4.3158818081692334e-7,
+        "brier": 0.0015685320576059407,
+        "log": 0.036545553323708756
+      },
+      "additiveAnchored": {
+        "mse": 4.3186886245666015e-7,
+        "brier": 0.002931154866638735,
+        "log": 0.04121613755185433
+      },
+      "mixedAnchored": {
+        "mse": 3.2895194503820315e-7,
+        "brier": 0.012298381465915295,
+        "log": 0.0610350505842577
+      }
+    },
+    "dclm_fw_top10": {
+      "persistence": {
+        "mse": 0.0000011223850375406316,
+        "brier": 0.0016161616161616185,
+        "log": 0.03830445596466542
+      },
+      "historical": {
+        "mse": 9.828997027853418e-7,
+        "brier": 0.0013865932047750222,
+        "log": 0.0368016607509929
+      },
+      "common": {
+        "mse": 5.230559892437775e-7,
+        "brier": 0.0016069788797061517,
+        "log": 0.03748069131319881
+      },
+      "proxy": {
+        "mse": 5.974018619982426e-7,
+        "brier": 0.0017447199265381076,
+        "log": 0.03784734384705501
+      },
+      "additive": {
+        "mse": 4.95268930566598e-7,
+        "brier": 0.0015426997245179058,
+        "log": 0.037168787776150486
+      },
+      "mixed": {
+        "mse": 5.895775767556455e-7,
+        "brier": 0.001597796143250688,
+        "log": 0.0377488095912128
+      },
+      "commonAnchored": {
+        "mse": 5.173791455028563e-7,
+        "brier": 0.0016069788797061517,
+        "log": 0.03748069131319881
+      },
+      "proxyAnchored": {
+        "mse": 5.969756102544981e-7,
+        "brier": 0.0017447199265381076,
+        "log": 0.03784734384705501
+      },
+      "additiveAnchored": {
+        "mse": 4.965111298148296e-7,
+        "brier": 0.0015426997245179058,
+        "log": 0.037168787776150486
+      },
+      "mixedAnchored": {
+        "mse": 5.674773729281657e-7,
+        "brier": 0.001597796143250688,
+        "log": 0.0377488095912128
+      }
+    },
+    "dclm_fw_top3": {
+      "persistence": {
+        "mse": 9.302329921126327e-7,
+        "brier": 0.0010405827263267433,
+        "log": 0.03278982282299082
+      },
+      "historical": {
+        "mse": 6.074545782673963e-7,
+        "brier": 0.0010405827263267433,
+        "log": 0.03278982282299082
+      },
+      "common": {
+        "mse": 3.7634710091387366e-7,
+        "brier": 0.001773720556238766,
+        "log": 0.03759661443798696
+      },
+      "proxy": {
+        "mse": 8.668058816962259e-7,
+        "brier": 0.0016436477154479234,
+        "log": 0.03715324338864092
+      },
+      "additive": {
+        "mse": 5.012480590910475e-7,
+        "brier": 0.0014899252672405658,
+        "log": 0.03597046848752476
+      },
+      "mixed": {
+        "mse": 3.644253337424905e-7,
+        "brier": 0.0015253996783653407,
+        "log": 0.03635363480569861
+      },
+      "commonAnchored": {
+        "mse": 3.47771626592902e-7,
+        "brier": 0.0014899252672405652,
+        "log": 0.035968389900293135
+      },
+      "proxyAnchored": {
+        "mse": 7.158581052334195e-7,
+        "brier": 0.0013480276227414644,
+        "log": 0.03515635621867785
+      },
+      "additiveAnchored": {
+        "mse": 4.716321231793853e-7,
+        "brier": 0.001312553211616689,
+        "log": 0.03477111131327238
+      },
+      "mixedAnchored": {
+        "mse": 3.5325751589118725e-7,
+        "brier": 0.00138350203386624,
+        "log": 0.03554160112408332
+      }
+    },
+    "dolma-v1-6-and-sources-baseline": {
+      "persistence": {
+        "mse": 9.239607545474211e-7,
+        "brier": 0.0018919685933213492,
+        "log": 0.03911991679269571
+      },
+      "historical": {
+        "mse": 1.988542894495403e-7,
+        "brier": 0.0018919685933213492,
+        "log": 0.03911991679269571
+      },
+      "common": {
+        "mse": 1.2624277188224052e-7,
+        "brier": 0.0017145965376974737,
+        "log": 0.037924716792906585
+      },
+      "proxy": {
+        "mse": 2.8046218348258076e-7,
+        "brier": 0.0014189764449910151,
+        "log": 0.03592684602948879
+      },
+      "additive": {
+        "mse": 1.7525977618121196e-7,
+        "brier": 0.00121795478195062,
+        "log": 0.03471604735001816
+      },
+      "mixed": {
+        "mse": 1.1981647584262684e-7,
+        "brier": 0.0014071516412827562,
+        "log": 0.036284067156539784
+      },
+      "commonAnchored": {
+        "mse": 1.2912620222090106e-7,
+        "brier": 0.0017145965376974737,
+        "log": 0.037924716792906585
+      },
+      "proxyAnchored": {
+        "mse": 2.7526502097623966e-7,
+        "brier": 0.0014189764449910151,
+        "log": 0.03592684602948879
+      },
+      "additiveAnchored": {
+        "mse": 1.678864620543019e-7,
+        "brier": 0.00121795478195062,
+        "log": 0.03471604735001816
+      },
+      "mixedAnchored": {
+        "mse": 1.1170258460877149e-7,
+        "brier": 0.0014071516412827562,
+        "log": 0.036284067156539784
+      }
+    },
+    "dolma17": {
+      "persistence": {
+        "mse": 8.972360701672292e-7,
+        "brier": 0.0017951992035994712,
+        "log": 0.03992717278735893
+      },
+      "historical": {
+        "mse": 2.6973168879443596e-7,
+        "brier": 0.0021262937074307073,
+        "log": 0.041580247522398694
+      },
+      "common": {
+        "mse": 1.912832672644607e-7,
+        "brier": 0.001768639585895375,
+        "log": 0.03918293313483659
+      },
+      "proxy": {
+        "mse": 2.450158694479893e-7,
+        "brier": 0.0013760537932492188,
+        "log": 0.03607206330320543
+      },
+      "additive": {
+        "mse": 1.7042577593343806e-7,
+        "brier": 0.0011661173367881464,
+        "log": 0.03378497362557355
+      },
+      "mixed": {
+        "mse": 1.802277118768651e-7,
+        "brier": 0.0012548957458790554,
+        "log": 0.03454283015396755
+      },
+      "commonAnchored": {
+        "mse": 1.912832672644607e-7,
+        "brier": 0.001768639585895375,
+        "log": 0.03918293313483659
+      },
+      "proxyAnchored": {
+        "mse": 2.450158694479893e-7,
+        "brier": 0.0013760537932492188,
+        "log": 0.03607206330320543
+      },
+      "additiveAnchored": {
+        "mse": 1.7042577593343806e-7,
+        "brier": 0.0011661173367881464,
+        "log": 0.03378497362557355
+      },
+      "mixedAnchored": {
+        "mse": 1.802277118768651e-7,
+        "brier": 0.0012548957458790554,
+        "log": 0.03454283015396755
+      }
+    },
+    "dolma17-25p-DCLM-baseline-75p": {
+      "persistence": {
+        "mse": 0.0000012204600518947372,
+        "brier": 0.001975320320793781,
+        "log": 0.039850271051184855
+      },
+      "historical": {
+        "mse": 4.688574214177568e-7,
+        "brier": 0.001975320320793781,
+        "log": 0.039850271051184855
+      },
+      "common": {
+        "mse": 4.0988925037290594e-7,
+        "brier": 0.002152087997561457,
+        "log": 0.03923670846665764
+      },
+      "proxy": {
+        "mse": 5.739532543724796e-7,
+        "brier": 0.001416756009628019,
+        "log": 0.03543104321444452
+      },
+      "additive": {
+        "mse": 6.638078667751447e-7,
+        "brier": 0.0016289980975204678,
+        "log": 0.03742353292432562
+      },
+      "mixed": {
+        "mse": 4.157697681726061e-7,
+        "brier": 0.0018869364824099439,
+        "log": 0.03942140368774341
+      },
+      "commonAnchored": {
+        "mse": 4.0988925037290594e-7,
+        "brier": 0.002152087997561457,
+        "log": 0.03923670846665764
+      },
+      "proxyAnchored": {
+        "mse": 5.739532543724796e-7,
+        "brier": 0.001416756009628019,
+        "log": 0.03543104321444452
+      },
+      "additiveAnchored": {
+        "mse": 6.638078667751447e-7,
+        "brier": 0.0016289980975204678,
+        "log": 0.03742353292432562
+      },
+      "mixedAnchored": {
+        "mse": 4.157697681726061e-7,
+        "brier": 0.0018869364824099439,
+        "log": 0.03942140368774341
+      }
+    },
+    "dolma17-50p-DCLM-baseline-50p": {
+      "persistence": {
+        "mse": 0.0000017045634018365243,
+        "brier": 0.013867243867243853,
+        "log": 0.08316774602841034
+      },
+      "historical": {
+        "mse": 6.394919230406651e-7,
+        "brier": 0.013578643578643565,
+        "log": 0.08127851775979347
+      },
+      "common": {
+        "mse": 3.786854515272425e-7,
+        "brier": 0.013593073593073579,
+        "log": 0.08085593761574073
+      },
+      "proxy": {
+        "mse": 5.374933103314901e-7,
+        "brier": 0.013405483405483391,
+        "log": 0.0794555920553119
+      },
+      "additive": {
+        "mse": 6.212583618082928e-7,
+        "brier": 0.013405483405483391,
+        "log": 0.0794555920553119
+      },
+      "mixed": {
+        "mse": 6.510625844315654e-7,
+        "brier": 0.01370851370851369,
+        "log": 0.08178522753047467
+      },
+      "commonAnchored": {
+        "mse": 4.452222048609423e-7,
+        "brier": 0.013477633477633462,
+        "log": 0.07992789912246612
+      },
+      "proxyAnchored": {
+        "mse": 6.026981589681961e-7,
+        "brier": 0.013405483405483391,
+        "log": 0.0794555920553119
+      },
+      "additiveAnchored": {
+        "mse": 6.787277126255609e-7,
+        "brier": 0.013405483405483391,
+        "log": 0.0794555920553119
+      },
+      "mixedAnchored": {
+        "mse": 6.943754049359662e-7,
+        "brier": 0.01363636363636362,
+        "log": 0.08131166904186113
+      }
+    },
+    "dolma17-75p-DCLM-baseline-25p": {
+      "persistence": {
+        "mse": 0.0000011466368120074993,
+        "brier": 0.0010405827263267433,
+        "log": 0.03278982282299082
+      },
+      "historical": {
+        "mse": 1.7804019719736378e-7,
+        "brier": 0.0010405827263267433,
+        "log": 0.03278982282299082
+      },
+      "common": {
+        "mse": 9.315281740873437e-8,
+        "brier": 0.0020693406489452216,
+        "log": 0.03886553926139816
+      },
+      "proxy": {
+        "mse": 3.191329742954198e-7,
+        "brier": 0.0017973701636552813,
+        "log": 0.03761013453043683
+      },
+      "additive": {
+        "mse": 2.9175007952463746e-7,
+        "brier": 0.00173824614511399,
+        "log": 0.037211369532581494
+      },
+      "mixed": {
+        "mse": 1.605604779587639e-7,
+        "brier": 0.001986567022987414,
+        "log": 0.03845349445671165
+      },
+      "commonAnchored": {
+        "mse": 1.8278784668669592e-7,
+        "brier": 0.0018801437896130895,
+        "log": 0.038023403214196776
+      },
+      "proxyAnchored": {
+        "mse": 3.929107303972541e-7,
+        "brier": 0.001466275659824049,
+        "log": 0.035954869807843265
+      },
+      "additiveAnchored": {
+        "mse": 3.3063817634265167e-7,
+        "brier": 0.00173824614511399,
+        "log": 0.037211369532581494
+      },
+      "mixedAnchored": {
+        "mse": 1.9909096049548048e-7,
+        "brier": 0.0017737205562387648,
+        "log": 0.03759453585075533
+      }
+    },
+    "falcon": {
+      "persistence": {
+        "mse": 0.0000022361505184744216,
+        "brier": 0.02459559171317755,
+        "log": 0.10904234251794423
+      },
+      "historical": {
+        "mse": 9.474302126195375e-7,
+        "brier": 0.02459559171317755,
+        "log": 0.10904234251794423
+      },
+      "common": {
+        "mse": 0.0000013214710888386623,
+        "brier": 0.024825330756652286,
+        "log": 0.11437957869017992
+      },
+      "proxy": {
+        "mse": 0.0000018056292669004172,
+        "brier": 0.024798302633890552,
+        "log": 0.1143630030491461
+      },
+      "additive": {
+        "mse": 0.000001536826137418776,
+        "brier": 0.02489290106355662,
+        "log": 0.11483531011630031
+      },
+      "mixed": {
+        "mse": 0.0000015435108228279042,
+        "brier": 0.025095611984269624,
+        "log": 0.11537907273090886
+      },
+      "commonAnchored": {
+        "mse": 0.0000013329134132985817,
+        "brier": 0.024825330756652286,
+        "log": 0.11437957869017992
+      },
+      "proxyAnchored": {
+        "mse": 0.0000018115680805267223,
+        "brier": 0.024798302633890552,
+        "log": 0.1143630030491461
+      },
+      "additiveAnchored": {
+        "mse": 0.0000015380825146731121,
+        "brier": 0.02489290106355662,
+        "log": 0.11483531011630031
+      },
+      "mixedAnchored": {
+        "mse": 0.0000015184791649670208,
+        "brier": 0.025095611984269624,
+        "log": 0.11537907273090886
+      }
+    },
+    "falcon_and_cc": {
+      "persistence": {
+        "mse": 0.0000037912938135391504,
+        "brier": 0.04001000858776368,
+        "log": 0.15223722784666138
+      },
+      "historical": {
+        "mse": 0.000002908047081750984,
+        "brier": 0.03887482743177087,
+        "log": 0.1465255362948226
+      },
+      "common": {
+        "mse": 0.000002777110986603431,
+        "brier": 0.04096092373518942,
+        "log": 0.16512744871411655
+      },
+      "proxy": {
+        "mse": 0.0000028930752707166112,
+        "brier": 0.043611862273555,
+        "log": 0.18799960970481144
+      },
+      "additive": {
+        "mse": 0.000003950111321904191,
+        "brier": 0.042878724443642977,
+        "log": 0.17973769229304307
+      },
+      "mixed": {
+        "mse": 0.0000035563215886812043,
+        "brier": 0.041504125655537544,
+        "log": 0.1639843472803171
+      },
+      "commonAnchored": {
+        "mse": 0.000002777110986603431,
+        "brier": 0.04096092373518942,
+        "log": 0.16512744871411655
+      },
+      "proxyAnchored": {
+        "mse": 0.0000028930752707166112,
+        "brier": 0.043611862273555,
+        "log": 0.18799960970481144
+      },
+      "additiveAnchored": {
+        "mse": 0.000003950111321904191,
+        "brier": 0.042878724443642977,
+        "log": 0.17973769229304307
+      },
+      "mixedAnchored": {
+        "mse": 0.0000035563215886812043,
+        "brier": 0.041504125655537544,
+        "log": 0.1639843472803171
+      }
+    },
+    "falcon_and_cc_eli5_oh_top10p": {
+      "persistence": {
+        "mse": 0.000002805767539872849,
+        "brier": 0.020929947610488667,
+        "log": 0.08790015384298679
+      },
+      "historical": {
+        "mse": 0.0000016793817550720914,
+        "brier": 0.020929947610488667,
+        "log": 0.08790015384298679
+      },
+      "common": {
+        "mse": 0.0000012137298430373366,
+        "brier": 0.009968632361972648,
+        "log": 0.05602652163095919
+      },
+      "proxy": {
+        "mse": 0.000001529969957181069,
+        "brier": 0.014603414853154662,
+        "log": 0.0667576867419649
+      },
+      "additive": {
+        "mse": 0.0000015690785961672617,
+        "brier": 0.014076606709280962,
+        "log": 0.06610747260522415
+      },
+      "mixed": {
+        "mse": 0.0000015249914883807824,
+        "brier": 0.008020129945208003,
+        "log": 0.05348134894556487
+      },
+      "commonAnchored": {
+        "mse": 0.0000012137298430373366,
+        "brier": 0.009968632361972648,
+        "log": 0.05602652163095919
+      },
+      "proxyAnchored": {
+        "mse": 0.000001529969957181069,
+        "brier": 0.014603414853154662,
+        "log": 0.0667576867419649
+      },
+      "additiveAnchored": {
+        "mse": 0.0000015690785961672617,
+        "brier": 0.014076606709280962,
+        "log": 0.06610747260522415
+      },
+      "mixedAnchored": {
+        "mse": 0.0000015249914883807824,
+        "brier": 0.008020129945208003,
+        "log": 0.05348134894556487
+      }
+    },
+    "falcon_and_cc_eli5_oh_top20p": {
+      "persistence": {
+        "mse": 0.0000018643802072886828,
+        "brier": 0.015808080808080792,
+        "log": 0.08976438018123768
+      },
+      "historical": {
+        "mse": 8.449790036899573e-7,
+        "brier": 0.015555555555555541,
+        "log": 0.08811130544619791
+      },
+      "common": {
+        "mse": 7.538927962518342e-7,
+        "brier": 0.009747474747474736,
+        "log": 0.05672665672185483
+      },
+      "proxy": {
+        "mse": 0.0000010522950887695752,
+        "brier": 0.013619528619528611,
+        "log": 0.07093397804499518
+      },
+      "additive": {
+        "mse": 8.815729702016568e-7,
+        "brier": 0.010993265993265982,
+        "log": 0.05990006137270404
+      },
+      "mixed": {
+        "mse": 8.29417732098631e-7,
+        "brier": 0.003838383838383838,
+        "log": 0.04574428976651614
+      },
+      "commonAnchored": {
+        "mse": 7.772402345253736e-7,
+        "brier": 0.009747474747474736,
+        "log": 0.05672665672185483
+      },
+      "proxyAnchored": {
+        "mse": 0.0000010658085831437958,
+        "brier": 0.013619528619528611,
+        "log": 0.07093397804499518
+      },
+      "additiveAnchored": {
+        "mse": 8.75392424946233e-7,
+        "brier": 0.010993265993265982,
+        "log": 0.05990006137270404
+      },
+      "mixedAnchored": {
+        "mse": 7.509757945508183e-7,
+        "brier": 0.00372053872053872,
+        "log": 0.045172466615260885
+      }
+    },
+    "falcon_and_cc_og_eli5_oh_top10p": {
+      "persistence": {
+        "mse": 0.000001292815255674696,
+        "brier": 0.0010405827263267433,
+        "log": 0.03278982282299082
+      },
+      "historical": {
+        "mse": 8.315803778129412e-7,
+        "brier": 0.0010405827263267433,
+        "log": 0.03278982282299082
+      },
+      "common": {
+        "mse": 5.672800530171265e-7,
+        "brier": 0.0021757638823195462,
+        "log": 0.0392944066248396
+      },
+      "proxy": {
+        "mse": 8.953026896880401e-7,
+        "brier": 0.001868318985904832,
+        "log": 0.038380624341247775
+      },
+      "additive": {
+        "mse": 7.6401144778588e-7,
+        "brier": 0.0018210197710717977,
+        "log": 0.037626957089191775
+      },
+      "mixed": {
+        "mse": 7.784058876494193e-7,
+        "brier": 0.00739050231766156,
+        "log": 0.05049203508756204
+      },
+      "commonAnchored": {
+        "mse": 6.657183100402279e-7,
+        "brier": 0.0018564941821965725,
+        "log": 0.03800780453451527
+      },
+      "proxyAnchored": {
+        "mse": 9.761607858342934e-7,
+        "brier": 0.0015135748746570824,
+        "log": 0.0367108559327496
+      },
+      "additiveAnchored": {
+        "mse": 7.947812422227318e-7,
+        "brier": 0.0016081733043231488,
+        "log": 0.03676799848323545
+      },
+      "mixedAnchored": {
+        "mse": 7.251708988264235e-7,
+        "brier": 0.0025778072084003336,
+        "log": 0.03960824557947334
+      }
+    },
+    "falcon_and_cc_tulu_qc_top10": {
+      "persistence": {
+        "mse": 0.0000017182837609069784,
+        "brier": 0.0019730529616065508,
+        "log": 0.039583936039333016
+      },
+      "historical": {
+        "mse": 0.0000015453934469933081,
+        "brier": 0.0019730529616065508,
+        "log": 0.039583936039333016
+      },
+      "common": {
+        "mse": 7.357472959436719e-7,
+        "brier": 0.001270321769801479,
+        "log": 0.035006673816679074
+      },
+      "proxy": {
+        "mse": 6.792388276787165e-7,
+        "brier": 0.001283835831182346,
+        "log": 0.035431502174342606
+      },
+      "additive": {
+        "mse": 7.63348742339898e-7,
+        "brier": 0.0012027514628971444,
+        "log": 0.03455094239055868
+      },
+      "mixed": {
+        "mse": 7.546131590947753e-7,
+        "brier": 0.001270321769801479,
+        "log": 0.035006673816679074
+      },
+      "commonAnchored": {
+        "mse": 7.270937556097959e-7,
+        "brier": 0.001270321769801479,
+        "log": 0.035006673816679074
+      },
+      "proxyAnchored": {
+        "mse": 6.716941587006178e-7,
+        "brier": 0.001283835831182346,
+        "log": 0.035431502174342606
+      },
+      "additiveAnchored": {
+        "mse": 7.561234482796286e-7,
+        "brier": 0.0012027514628971444,
+        "log": 0.03455094239055868
+      },
+      "mixedAnchored": {
+        "mse": 7.435918512520523e-7,
+        "brier": 0.001270321769801479,
+        "log": 0.035006673816679074
+      }
+    },
+    "fineweb_edu_dedup": {
+      "persistence": {
+        "mse": 0.0000016683096636554082,
+        "brier": 0.013199687888529266,
+        "log": 0.07541332570497972
+      },
+      "historical": {
+        "mse": 0.0000011713054236710832,
+        "brier": 0.013578081607193534,
+        "log": 0.07730255397359659
+      },
+      "common": {
+        "mse": 0.0000011133072369776812,
+        "brier": 0.013469771156263091,
+        "log": 0.07917530315888827
+      },
+      "proxy": {
+        "mse": 0.0000013769009476269169,
+        "brier": 0.013337124836986633,
+        "log": 0.07827715423689002
+      },
+      "additive": {
+        "mse": 0.00000110477702109963,
+        "brier": 0.01326706023555009,
+        "log": 0.07780698477372171
+      },
+      "mixed": {
+        "mse": 9.867369571198462e-7,
+        "brier": 0.013334630542454423,
+        "log": 0.0782627161998421
+      },
+      "commonAnchored": {
+        "mse": 0.0000011133072369776812,
+        "brier": 0.013469771156263091,
+        "log": 0.07917530315888827
+      },
+      "proxyAnchored": {
+        "mse": 0.0000013769009476269169,
+        "brier": 0.013337124836986633,
+        "log": 0.07827715423689002
+      },
+      "additiveAnchored": {
+        "mse": 0.00000110477702109963,
+        "brier": 0.01326706023555009,
+        "log": 0.07780698477372171
+      },
+      "mixedAnchored": {
+        "mse": 9.867369571198462e-7,
+        "brier": 0.013334630542454423,
+        "log": 0.0782627161998421
+      }
+    },
+    "no_code": {
+      "persistence": {
+        "mse": 0.0000017814762491074007,
+        "brier": 0.012581380926854345,
+        "log": 0.07811499639194047
+      },
+      "historical": {
+        "mse": 6.38922178254632e-7,
+        "brier": 0.012581380926854345,
+        "log": 0.07811499639194047
+      },
+      "common": {
+        "mse": 2.7469714158558167e-7,
+        "brier": 0.005793260387433128,
+        "log": 0.045944126164354386
+      },
+      "proxy": {
+        "mse": 4.2417205046902294e-7,
+        "brier": 0.006704755673278052,
+        "log": 0.047425961387258894
+      },
+      "additive": {
+        "mse": 6.483262973263983e-7,
+        "brier": 0.01064174523591798,
+        "log": 0.06233386788647866
+      },
+      "mixed": {
+        "mse": 4.947875168817306e-7,
+        "brier": 0.010035684629857376,
+        "log": 0.059478022110559234
+      },
+      "commonAnchored": {
+        "mse": 2.7469714158558167e-7,
+        "brier": 0.005793260387433128,
+        "log": 0.045944126164354386
+      },
+      "proxyAnchored": {
+        "mse": 4.2417205046902294e-7,
+        "brier": 0.006704755673278052,
+        "log": 0.047425961387258894
+      },
+      "additiveAnchored": {
+        "mse": 6.483262973263983e-7,
+        "brier": 0.01064174523591798,
+        "log": 0.06233386788647866
+      },
+      "mixedAnchored": {
+        "mse": 4.947875168817306e-7,
+        "brier": 0.010035684629857376,
+        "log": 0.059478022110559234
+      }
+    },
+    "no_flan": {
+      "persistence": {
+        "mse": 0.0000014224726640718372,
+        "brier": 0.012272727272727253,
+        "log": 0.07700947173431921
+      },
+      "historical": {
+        "mse": 4.473652217934769e-7,
+        "brier": 0.012020202020202002,
+        "log": 0.07535639699927944
+      },
+      "common": {
+        "mse": 2.5735846601046204e-7,
+        "brier": 0.006704545454545436,
+        "log": 0.04934730958550822
+      },
+      "proxy": {
+        "mse": 2.359540923129666e-7,
+        "brier": 0.006881313131313114,
+        "log": 0.049206144585524615
+      },
+      "additive": {
+        "mse": 2.512990974830452e-7,
+        "brier": 0.009141414141414126,
+        "log": 0.05547226982110694
+      },
+      "mixed": {
+        "mse": 2.9550413736225804e-7,
+        "brier": 0.008005050505050487,
+        "log": 0.052446251673394756
+      },
+      "commonAnchored": {
+        "mse": 2.90459911313351e-7,
+        "brier": 0.009545454545454527,
+        "log": 0.05722398209187123
+      },
+      "proxyAnchored": {
+        "mse": 2.681481606887897e-7,
+        "brier": 0.00920454545454544,
+        "log": 0.05588553850486688
+      },
+      "additiveAnchored": {
+        "mse": 2.8283776230691396e-7,
+        "brier": 0.010454545454545439,
+        "log": 0.061277106454811374
+      },
+      "mixedAnchored": {
+        "mse": 3.4051706968040546e-7,
+        "brier": 0.009924242424242407,
+        "log": 0.05921879067460267
+      }
+    },
+    "no_math_no_code": {
+      "persistence": {
+        "mse": 0.0000011136830475598206,
+        "brier": 0.0010405827263267429,
+        "log": 0.03278982282299082
+      },
+      "historical": {
+        "mse": 6.102569201213427e-7,
+        "brier": 0.0010405827263267429,
+        "log": 0.03278982282299082
+      },
+      "common": {
+        "mse": 4.990433975160227e-7,
+        "brier": 0.001770342040893551,
+        "log": 0.03738491210813791
+      },
+      "proxy": {
+        "mse": 6.627699949520151e-7,
+        "brier": 0.0015811451815614175,
+        "log": 0.036440297973829465
+      },
+      "additive": {
+        "mse": 5.256856237395481e-7,
+        "brier": 0.0020135951457491497,
+        "log": 0.03836518036743263
+      },
+      "mixed": {
+        "mse": 4.999593444138532e-7,
+        "brier": 0.0023109044961282152,
+        "log": 0.03938390018959578
+      },
+      "commonAnchored": {
+        "mse": 5.086605456075394e-7,
+        "brier": 0.001391948322229281,
+        "log": 0.03549443241806172
+      },
+      "proxyAnchored": {
+        "mse": 6.413380132588577e-7,
+        "brier": 0.0013243780153249468,
+        "log": 0.03503870099194132
+      },
+      "additiveAnchored": {
+        "mse": 4.87335574889238e-7,
+        "brier": 0.0016757436112274846,
+        "log": 0.03691260504098369
+      },
+      "mixedAnchored": {
+        "mse": 3.6063466815212824e-7,
+        "brier": 0.0018919685933213505,
+        "log": 0.03787504623778527
+      }
+    },
+    "no_reddit": {
+      "persistence": {
+        "mse": 9.308495874713243e-7,
+        "brier": 0.0018919685933213492,
+        "log": 0.03911991679269571
+      },
+      "historical": {
+        "mse": 2.1991486038044944e-7,
+        "brier": 0.0018919685933213492,
+        "log": 0.03911991679269571
+      },
+      "common": {
+        "mse": 1.0752148806556015e-7,
+        "brier": 0.0015372244820735985,
+        "log": 0.0367253596186542
+      },
+      "proxy": {
+        "mse": 2.905326405571791e-7,
+        "brier": 0.001253429193075396,
+        "log": 0.03510129225542363
+      },
+      "additive": {
+        "mse": 1.71892832935857e-7,
+        "brier": 0.0011824803708258447,
+        "log": 0.034330802444612694
+      },
+      "mixed": {
+        "mse": 9.114328283591645e-8,
+        "brier": 0.00130072840790843,
+        "log": 0.03512833244032338
+      },
+      "commonAnchored": {
+        "mse": 1.1363684262388137e-7,
+        "brier": 0.0015372244820735985,
+        "log": 0.0367253596186542
+      },
+      "proxyAnchored": {
+        "mse": 2.9006904980222855e-7,
+        "brier": 0.001253429193075396,
+        "log": 0.03510129225542363
+      },
+      "additiveAnchored": {
+        "mse": 1.7064693920493226e-7,
+        "brier": 0.0011824803708258447,
+        "log": 0.034330802444612694
+      },
+      "mixedAnchored": {
+        "mse": 8.960043392638553e-8,
+        "brier": 0.00130072840790843,
+        "log": 0.03512833244032338
+      }
+    },
+    "pos_eli5_oh_neg_dclm_refinedweb_steps_2000_lr3e4_top10p": {
+      "persistence": {
+        "mse": 0.0000011631567900983571,
+        "brier": 0.008423987082387348,
+        "log": 0.060442704613890924
+      },
+      "historical": {
+        "mse": 9.488301198414207e-7,
+        "brier": 0.008755081586218584,
+        "log": 0.06209577934893066
+      },
+      "common": {
+        "mse": 6.092840797032096e-7,
+        "brier": 0.008779100718750986,
+        "log": 0.06397555056105093
+      },
+      "proxy": {
+        "mse": 7.226291678643288e-7,
+        "brier": 0.008249832974647622,
+        "log": 0.05980845039328454
+      },
+      "additive": {
+        "mse": 5.898476961338386e-7,
+        "brier": 0.00824837796950383,
+        "log": 0.05980002820500658
+      },
+      "mixed": {
+        "mse": 4.953413601366603e-7,
+        "brier": 0.008370629195341817,
+        "log": 0.060827939159443116
+      },
+      "commonAnchored": {
+        "mse": 6.092840797032096e-7,
+        "brier": 0.008779100718750986,
+        "log": 0.06397555056105093
+      },
+      "proxyAnchored": {
+        "mse": 7.226291678643288e-7,
+        "brier": 0.008249832974647622,
+        "log": 0.05980845039328454
+      },
+      "additiveAnchored": {
+        "mse": 5.898476961338386e-7,
+        "brier": 0.00824837796950383,
+        "log": 0.05980002820500658
+      },
+      "mixedAnchored": {
+        "mse": 4.953413601366603e-7,
+        "brier": 0.008370629195341817,
+        "log": 0.060827939159443116
+      }
+    },
+    "pos_eli5_oh_neg_dclm_refinedweb_steps_2000_lr3e4_top20p": {
+      "persistence": {
+        "mse": 9.953421039338074e-7,
+        "brier": 0.0019753203207937826,
+        "log": 0.03985027105118497
+      },
+      "historical": {
+        "mse": 6.953116769326718e-7,
+        "brier": 0.0019753203207937826,
+        "log": 0.03985027105118497
+      },
+      "common": {
+        "mse": 3.947744827370384e-7,
+        "brier": 0.012082742093147879,
+        "log": 0.06244988277646955
+      },
+      "proxy": {
+        "mse": 4.0941738753351373e-7,
+        "brier": 0.004828452755091683,
+        "log": 0.04349074469398919
+      },
+      "additive": {
+        "mse": 4.419877137996432e-7,
+        "brier": 0.0063520217786607065,
+        "log": 0.04726094913319091
+      },
+      "mixed": {
+        "mse": 4.342936294920543e-7,
+        "brier": 0.008781475875648568,
+        "log": 0.05357674892298681
+      },
+      "commonAnchored": {
+        "mse": 3.947744827370384e-7,
+        "brier": 0.012082742093147879,
+        "log": 0.06244988277646955
+      },
+      "proxyAnchored": {
+        "mse": 4.0941738753351373e-7,
+        "brier": 0.004828452755091683,
+        "log": 0.04349074469398919
+      },
+      "additiveAnchored": {
+        "mse": 4.419877137996432e-7,
+        "brier": 0.0063520217786607065,
+        "log": 0.04726094913319091
+      },
+      "mixedAnchored": {
+        "mse": 4.342936294920543e-7,
+        "brier": 0.008781475875648568,
+        "log": 0.05357674892298681
+      }
+    },
+    "prox_fineweb_pro": {
+      "persistence": {
+        "mse": 0.0000017083781103954755,
+        "brier": 0.02060606060606057,
+        "log": 0.09370249533619425
+      },
+      "historical": {
+        "mse": 0.0000018899925589073714,
+        "brier": 0.021111111111111077,
+        "log": 0.09707024733159812
+      },
+      "common": {
+        "mse": 0.00000135481421645663,
+        "brier": 0.022095959595959558,
+        "log": 0.10623474580735891
+      },
+      "proxy": {
+        "mse": 0.000001313896591864058,
+        "brier": 0.023156565656565667,
+        "log": 0.10992274200913094
+      },
+      "additive": {
+        "mse": 0.000001104528509941338,
+        "brier": 0.022121212121212083,
+        "log": 0.1062492494932635
+      },
+      "mixed": {
+        "mse": 0.0000012324242495623094,
+        "brier": 0.021540404040404006,
+        "log": 0.0995833756663711
+      },
+      "commonAnchored": {
+        "mse": 0.0000013558451456056575,
+        "brier": 0.022095959595959558,
+        "log": 0.10623474580735891
+      },
+      "proxyAnchored": {
+        "mse": 0.0000013244145322702511,
+        "brier": 0.023156565656565667,
+        "log": 0.10992274200913094
+      },
+      "additiveAnchored": {
+        "mse": 0.000001107293087383039,
+        "brier": 0.022121212121212083,
+        "log": 0.1062492494932635
+      },
+      "mixedAnchored": {
+        "mse": 0.0000012317435002975953,
+        "brier": 0.022260101010100973,
+        "log": 0.10746004817273414
+      }
+    }
+  },
+  "byOrigin": {
+    "20000": {
+      "persistence": {
+        "mse": 0.0000015167434564785307,
+        "brier": 0.008618989058115032,
+        "log": 0.059524814983546705
+      },
+      "historical": {
+        "mse": 0.0000010918787774406452,
+        "brier": 0.008606964546610824,
+        "log": 0.05940342280843338
+      },
+      "common": {
+        "mse": 6.666742204412128e-7,
+        "brier": 0.009386462964714865,
+        "log": 0.06033299014513883
+      },
+      "proxy": {
+        "mse": 7.533532679347558e-7,
+        "brier": 0.00823704579615096,
+        "log": 0.057607395461517386
+      },
+      "additive": {
+        "mse": 8.629629068582572e-7,
+        "brier": 0.008669930312490217,
+        "log": 0.05844267565320488
+      },
+      "mixed": {
+        "mse": 7.686363674951364e-7,
+        "brier": 0.009402440639485447,
+        "log": 0.060063961753964334
+      },
+      "commonAnchored": {
+        "mse": 6.820590781121777e-7,
+        "brier": 0.00928808059786215,
+        "log": 0.059865790163740606
+      },
+      "proxyAnchored": {
+        "mse": 7.511926455938721e-7,
+        "brier": 0.008137717445001585,
+        "log": 0.05705271045626839
+      },
+      "additiveAnchored": {
+        "mse": 8.652445168263279e-7,
+        "brier": 0.008615063223283896,
+        "log": 0.05817633011793676
+      },
+      "mixedAnchored": {
+        "mse": 7.499942814857688e-7,
+        "brier": 0.008938330232607102,
+        "log": 0.059327864313071556
+      }
+    },
+    "23750": {
+      "persistence": {
+        "mse": 0.000001454290250361187,
+        "brier": 0.008502850825697798,
+        "log": 0.05891016558173414
+      },
+      "historical": {
+        "mse": 8.764312260591294e-7,
+        "brier": 0.008502850825697798,
+        "log": 0.05891016558173414
+      },
+      "common": {
+        "mse": 6.58790793959166e-7,
+        "brier": 0.008428275518921545,
+        "log": 0.0587361326864737
+      },
+      "proxy": {
+        "mse": 8.955673205794784e-7,
+        "brier": 0.008260245529788397,
+        "log": 0.05827030724164185
+      },
+      "additive": {
+        "mse": 7.383635838643208e-7,
+        "brier": 0.008287731730704273,
+        "log": 0.0580285568405794
+      },
+      "mixed": {
+        "mse": 7.487689096958665e-7,
+        "brier": 0.008105361378359464,
+        "log": 0.057397304187914354
+      },
+      "commonAnchored": {
+        "mse": 6.684474042245829e-7,
+        "brier": 0.008645297221091763,
+        "log": 0.05929570803892897
+      },
+      "proxyAnchored": {
+        "mse": 9.045044103880613e-7,
+        "brier": 0.00844426393162858,
+        "log": 0.058799368146144206
+      },
+      "additiveAnchored": {
+        "mse": 7.411514950660099e-7,
+        "brier": 0.008391742131744376,
+        "log": 0.05848834588087282
+      },
+      "mixedAnchored": {
+        "mse": 7.500426369099827e-7,
+        "brier": 0.00825237607982961,
+        "log": 0.057901008767514195
+      }
+    }
+  },
+  "bySize": {
+    "150": {
+      "persistence": {
+        "mse": 0.0000016206718087394384,
+        "brier": 0.009356617271012732,
+        "log": 0.0619260844273973
+      },
+      "historical": {
+        "mse": 8.145374277377862e-7,
+        "brier": 0.00932030198495759,
+        "log": 0.06166455527062296
+      },
+      "common": {
+        "mse": 5.550220000188793e-7,
+        "brier": 0.008609935007101409,
+        "log": 0.058972751438716955
+      },
+      "proxy": {
+        "mse": 5.853175182148437e-7,
+        "brier": 0.008543506926378732,
+        "log": 0.0582216363464336
+      },
+      "additive": {
+        "mse": 6.216796620814038e-7,
+        "brier": 0.008966250881112135,
+        "log": 0.05939853145985424
+      },
+      "mixed": {
+        "mse": 6.019171041759126e-7,
+        "brier": 0.008586389934234339,
+        "log": 0.05880245078170479
+      },
+      "commonAnchored": {
+        "mse": 5.686246019958541e-7,
+        "brier": 0.008794638441024405,
+        "log": 0.05943133829384941
+      },
+      "proxyAnchored": {
+        "mse": 6.013512409315702e-7,
+        "brier": 0.008680174328810963,
+        "log": 0.0585513794199036
+      },
+      "additiveAnchored": {
+        "mse": 6.285377446448134e-7,
+        "brier": 0.009056165637416055,
+        "log": 0.05979554750677449
+      },
+      "mixedAnchored": {
+        "mse": 5.988084843106207e-7,
+        "brier": 0.008636171832299276,
+        "log": 0.058955681091550076
+      }
+    },
+    "300": {
+      "persistence": {
+        "mse": 0.0000013513908916870201,
+        "brier": 0.007772525862432724,
+        "log": 0.05653267108287223
+      },
+      "historical": {
+        "mse": 0.0000011510266218045343,
+        "brier": 0.007796576134265318,
+        "log": 0.05667142056966546
+      },
+      "common": {
+        "mse": 7.693375468525653e-7,
+        "brier": 0.009197115080915023,
+        "log": 0.06008290368293113
+      },
+      "proxy": {
+        "mse": 0.0000010619393500051317,
+        "brier": 0.007956818668176619,
+        "log": 0.05766214794964573
+      },
+      "additive": {
+        "mse": 9.772578856235818e-7,
+        "brier": 0.007994345029098392,
+        "log": 0.05708216495280791
+      },
+      "mixed": {
+        "mse": 9.138374872396511e-7,
+        "brier": 0.008913332373657568,
+        "log": 0.05864632495252791
+      },
+      "commonAnchored": {
+        "mse": 7.807587667159918e-7,
+        "brier": 0.009133853812020183,
+        "log": 0.05972585840515799
+      },
+      "proxyAnchored": {
+        "mse": 0.0000010528622367863781,
+        "brier": 0.007907177908054822,
+        "log": 0.05731553748907977
+      },
+      "additiveAnchored": {
+        "mse": 9.755146358397862e-7,
+        "brier": 0.007955007068247122,
+        "log": 0.05688516034737027
+      },
+      "mixedAnchored": {
+        "mse": 8.997315450041868e-7,
+        "brier": 0.008551542812807619,
+        "log": 0.05826950700664448
+      }
+    }
+  },
+  "eventBase": {
+    "brier": 0.007720174952997053,
+    "log": 0.0346846010902847
+  },
+  "intervals": {
+    "persistence": {
+      "mse": {
+        "meanCorpus": 7.529225335099914e-7,
+        "bootstrap": [
+          6.313090212695058e-7,
+          8.675750551125785e-7
+        ],
+        "deleteRange": [
+          7.306822752301714e-7,
+          7.862502610959195e-7
+        ],
+        "positiveCorpora": 24
+      },
+      "brier": {
+        "meanCorpus": 0.00022934223562990442,
+        "bootstrap": [
+          -0.0013712427938407665,
+          0.00211408028618229
+        ],
+        "deleteRange": [
+          -0.0002990109072722106,
+          0.0006729003664080517
+        ],
+        "positiveCorpora": 13
+      },
+      "log": {
+        "meanCorpus": 0.0013337212852725794,
+        "bootstrap": [
+          -0.003971543429192358,
+          0.007386304325127506
+        ],
+        "deleteRange": [
+          -0.00046870339309009634,
+          0.002295673634756915
+        ],
+        "positiveCorpora": 12
+      }
+    },
+    "historical": {
+      "mse": {
+        "meanCorpus": 2.2241464246604967e-7,
+        "bootstrap": [
+          7.180537237117918e-8,
+          4.0280534473956113e-7
+        ],
+        "deleteRange": [
+          1.6292441996930345e-7,
+          2.5869335702422763e-7
+        ],
+        "positiveCorpora": 21
+      },
+      "brier": {
+        "meanCorpus": 0.00021807533059703608,
+        "bootstrap": [
+          -0.001433526674375067,
+          0.002024232189054349
+        ],
+        "deleteRange": [
+          -0.00031074726668144846,
+          0.0006611640069988139
+        ],
+        "positiveCorpora": 12
+      },
+      "log": {
+        "meanCorpus": 0.001245974883869871,
+        "bootstrap": [
+          -0.0039666785061975695,
+          0.007287857347035018
+        ],
+        "deleteRange": [
+          -0.0004912277805912607,
+          0.00220427113329576
+        ],
+        "positiveCorpora": 11
+      }
+    },
+    "commonAnchored": {
+      "mse": {
+        "meanCorpus": -7.825016441627227e-8,
+        "bootstrap": [
+          -1.6252302909474016e-7,
+          -7.73028552188423e-9
+        ],
+        "deleteRange": [
+          -8.767833282759242e-8,
+          -4.9043479513709695e-8
+        ],
+        "positiveCorpora": 9
+      },
+      "brier": {
+        "meanCorpus": 0.0003802259871780092,
+        "bootstrap": [
+          -0.0002885937265700843,
+          0.0010911568676927783
+        ],
+        "deleteRange": [
+          0.00014494640218809223,
+          0.0005728364134114366
+        ],
+        "positiveCorpora": 15
+      },
+      "log": {
+        "meanCorpus": 0.0008842196539303648,
+        "bootstrap": [
+          -0.0010231547025476764,
+          0.0026669668077818165
+        ],
+        "deleteRange": [
+          0.0004396375517360489,
+          0.0014849744706026654
+        ],
+        "positiveCorpora": 14
+      }
+    },
+    "proxyAnchored": {
+      "mse": {
+        "meanCorpus": 8.251482325113652e-8,
+        "bootstrap": [
+          -6.426825480631014e-9,
+          1.607610449802152e-7
+        ],
+        "deleteRange": [
+          6.969610794880595e-8,
+          1.1358820413512524e-7
+        ],
+        "positiveCorpora": 18
+      },
+      "brier": {
+        "meanCorpus": -0.00015194798416623057,
+        "bootstrap": [
+          -0.001471665945298184,
+          0.0011518402552863306
+        ],
+        "deleteRange": [
+          -0.000570737062631069,
+          0.00028879790850639965
+        ],
+        "positiveCorpora": 10
+      },
+      "log": {
+        "meanCorpus": -0.0002926333415437898,
+        "bootstrap": [
+          -0.003871426791388961,
+          0.0036817423026242017
+        ],
+        "deleteRange": [
+          -0.00137822270701371,
+          0.0007155693217480915
+        ],
+        "positiveCorpora": 9
+      }
+    },
+    "additiveAnchored": {
+      "mse": {
+        "meanCorpus": 5.535783754849868e-8,
+        "bootstrap": [
+          7.317103856184448e-9,
+          1.0310547112185416e-7
+        ],
+        "deleteRange": [
+          4.125650856206168e-8,
+          6.881402368963836e-8
+        ],
+        "positiveCorpora": 18
+      },
+      "brier": {
+        "meanCorpus": 0.000013463776868780018,
+        "bootstrap": [
+          -0.0010822184290015873,
+          0.001081428278209768
+        ],
+        "deleteRange": [
+          -0.00028900553545865675,
+          0.0004043258758748358
+        ],
+        "positiveCorpora": 6
+      },
+      "log": {
+        "meanCorpus": -0.000031193360102744205,
+        "bootstrap": [
+          -0.0026314749523682866,
+          0.0026045053130055763
+        ],
+        "deleteRange": [
+          -0.0006888824589706069,
+          0.0007932949595764483
+        ],
+        "positiveCorpora": 6
+      }
+    }
+  },
+  "nTargets": 2211,
+  "nEvents": 18,
+  "audit": {
+    "inputBlob": "e71f26c1f45c3d89e6b90582ace7ffa22599f770",
+    "sourceBlob": "d1dba91bc958d3c4ae89a39128ca4c5f8ab0129b",
+    "sourceCommit": "b45e9612c71b8a5d7efbf31a40340d76e5f00a76",
+    "eligibleTargets": 2266,
+    "scoredTargets": 2211,
+    "events": 18,
+    "methodForecasts": 22110,
+    "execution": "Second execution of committed study function in V8; previous displayed aggregate metrics match. Node filesystem wrapper not independently run. Raw mutation rerun not completed (execution timeout)."
+  }
+}
