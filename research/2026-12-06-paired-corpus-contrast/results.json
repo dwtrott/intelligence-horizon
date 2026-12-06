@@ -1,0 +1,4341 @@
+{
+  "rows": 42,
+  "targets": 54,
+  "events": 8,
+  "overall": {
+    "persistence": {
+      "n": 54,
+      "mse": 0.0002716127746900448,
+      "brier": 0.17824074074074073,
+      "log": 0.5405428059081294
+    },
+    "historical": {
+      "n": 54,
+      "mse": 0.00030834531911004743,
+      "brier": 0.1886574074074074,
+      "log": 0.5630686452474721
+    },
+    "common": {
+      "n": 54,
+      "mse": 0.0003078280596954123,
+      "brier": 0.2523148148148148,
+      "log": 0.7013699597427009
+    },
+    "additive": {
+      "n": 54,
+      "mse": 0.0006811362791979083,
+      "brier": 0.3055555555555556,
+      "log": 0.8190756571629954
+    },
+    "mixed": {
+      "n": 54,
+      "mse": 0.000634239162863461,
+      "brier": 0.3368055555555556,
+      "log": 0.8876182863132264
+    }
+  },
+  "bySize": {
+    "160m": {
+      "persistence": {
+        "n": 18,
+        "mse": 0.0005652400187360234,
+        "brier": 0.2604166666666667,
+        "log": 0.7214636866925115
+      },
+      "historical": {
+        "n": 18,
+        "mse": 0.0005887384848644703,
+        "brier": 0.20833333333333334,
+        "log": 0.6059391565991873
+      },
+      "common": {
+        "n": 18,
+        "mse": 0.00038507610378959935,
+        "brier": 0.2673611111111111,
+        "log": 0.734550690654332
+      },
+      "additive": {
+        "n": 18,
+        "mse": 0.0008802949361957353,
+        "brier": 0.2673611111111111,
+        "log": 0.7345506906543321
+      },
+      "mixed": {
+        "n": 18,
+        "mse": 0.0005028363605046662,
+        "brier": 0.25,
+        "log": 0.6960425139565573
+      }
+    },
+    "410m": {
+      "persistence": {
+        "n": 18,
+        "mse": 0.00020226951281907408,
+        "brier": 0.14930555555555555,
+        "log": 0.4773276225440427
+      },
+      "historical": {
+        "n": 18,
+        "mse": 0.00023596987390026817,
+        "brier": 0.14930555555555555,
+        "log": 0.4773276225440427
+      },
+      "common": {
+        "n": 18,
+        "mse": 0.0003756010505376974,
+        "brier": 0.2708333333333333,
+        "log": 0.7410941926352421
+      },
+      "additive": {
+        "n": 18,
+        "mse": 0.00017009727838264058,
+        "brier": 0.3263888888888889,
+        "log": 0.8660575581060885
+      },
+      "mixed": {
+        "n": 18,
+        "mse": 0.0001564773644110398,
+        "brier": 0.3368055555555556,
+        "log": 0.8885833974454309
+      }
+    },
+    "2.8b": {
+      "persistence": {
+        "n": 18,
+        "mse": 0.00004732879251503718,
+        "brier": 0.125,
+        "log": 0.4228371084878357
+      },
+      "historical": {
+        "n": 18,
+        "mse": 0.00010032759856540338,
+        "brier": 0.20833333333333334,
+        "log": 0.6059391565991873
+      },
+      "common": {
+        "n": 18,
+        "mse": 0.00016280702475894013,
+        "brier": 0.21875,
+        "log": 0.6284649959385298
+      },
+      "additive": {
+        "n": 18,
+        "mse": 0.0009930166230153496,
+        "brier": 0.3229166666666667,
+        "log": 0.8566187227285664
+      },
+      "mixed": {
+        "n": 18,
+        "mse": 0.0012434037636746764,
+        "brier": 0.4236111111111111,
+        "log": 1.0782289475376927
+      }
+    }
+  },
+  "sensitivity": {
+    "persistence": {
+      "mse": [
+        -0.0005751414113758025,
+        0.00005409790331969565
+      ],
+      "brier": [
+        -0.24305555555555552,
+        -0.08854166666666669
+      ],
+      "log": [
+        -0.5333238069756218,
+        -0.19291730108271732
+      ]
+    },
+    "historical": {
+      "mse": [
+        -0.0005317918278100223,
+        0.00008269731692451621
+      ],
+      "brier": [
+        -0.20138888888888887,
+        -0.11458333333333334
+      ],
+      "log": [
+        -0.44177278291994604,
+        -0.25067956612937914
+      ]
+    },
+    "common": {
+      "mse": [
+        -0.0005991784978154019,
+        0.00005068171470579526
+      ],
+      "brier": [
+        -0.13541666666666666,
+        -0.02430555555555558
+      ],
+      "log": [
+        -0.29862657820467553,
+        -0.05449051405620742
+      ]
+    },
+    "additive": {
+      "mse": [
+        -0.00011838361334386312,
+        0.00019553924483133484
+      ],
+      "brier": [
+        -0.055555555555555525,
+        0.00347222222222221
+      ],
+      "log": [
+        -0.12206803207423422,
+        0.00799116867921612
+      ]
+    }
+  },
+  "mutation": {
+    "predictions": 270,
+    "passed": true
+  },
+  "penalties": [
+    {
+      "size": "160m",
+      "task": "arc_easy",
+      "method": "persistence",
+      "alpha": null,
+      "validationResiduals": [
+        0.0075757575757575135,
+        0.00042087542087543284
+      ]
+    },
+    {
+      "size": "160m",
+      "task": "arc_easy",
+      "method": "historical",
+      "alpha": null,
+      "validationResiduals": [
+        0.00694444444444442,
+        0.017676767676767652
+      ]
+    },
+    {
+      "size": "160m",
+      "task": "arc_easy",
+      "method": "common",
+      "alpha": 100,
+      "validationResiduals": [
+        0.050186354996903076,
+        0.017676767676767666
+      ]
+    },
+    {
+      "size": "160m",
+      "task": "arc_easy",
+      "method": "additive",
+      "alpha": 100,
+      "validationResiduals": [
+        0.044764008110564184,
+        0.017676767676767683
+      ]
+    },
+    {
+      "size": "160m",
+      "task": "arc_easy",
+      "method": "mixed",
+      "alpha": 100,
+      "validationResiduals": [
+        0.018145208812378702,
+        0.017676767676767704
+      ]
+    },
+    {
+      "size": "160m",
+      "task": "arc_challenge",
+      "method": "persistence",
+      "alpha": null,
+      "validationResiduals": [
+        -0.011945392491467588,
+        -0.0068259385665528916
+      ]
+    },
+    {
+      "size": "160m",
+      "task": "arc_challenge",
+      "method": "historical",
+      "alpha": null,
+      "validationResiduals": [
+        -0.014505119453924936,
+        -0.00469283276450512
+      ]
+    },
+    {
+      "size": "160m",
+      "task": "arc_challenge",
+      "method": "common",
+      "alpha": 100,
+      "validationResiduals": [
+        -0.014505119453924955,
+        -0.011425150957049574
+      ]
+    },
+    {
+      "size": "160m",
+      "task": "arc_challenge",
+      "method": "additive",
+      "alpha": 100,
+      "validationResiduals": [
+        -0.014505119453924973,
+        -0.01999814634561504
+      ]
+    },
+    {
+      "size": "160m",
+      "task": "arc_challenge",
+      "method": "mixed",
+      "alpha": 100,
+      "validationResiduals": [
+        -0.014505119453925228,
+        -0.03099906497882281
+      ]
+    },
+    {
+      "size": "160m",
+      "task": "piqa",
+      "method": "persistence",
+      "alpha": null,
+      "validationResiduals": [
+        -0.027747551686615912,
+        -0.010337323177366575
+      ]
+    },
+    {
+      "size": "160m",
+      "task": "piqa",
+      "method": "historical",
+      "alpha": null,
+      "validationResiduals": [
+        -0.029379760609357986,
+        -0.015505984766049918
+      ]
+    },
+    {
+      "size": "160m",
+      "task": "piqa",
+      "method": "common",
+      "alpha": 100,
+      "validationResiduals": [
+        -0.029730657937483067,
+        -0.024337039755794168
+      ]
+    },
+    {
+      "size": "160m",
+      "task": "piqa",
+      "method": "additive",
+      "alpha": 100,
+      "validationResiduals": [
+        -0.029378557885288713,
+        -0.03205625946834469
+      ]
+    },
+    {
+      "size": "160m",
+      "task": "piqa",
+      "method": "mixed",
+      "alpha": 100,
+      "validationResiduals": [
+        -0.02408914557674119,
+        -0.042894055897402125
+      ]
+    },
+    {
+      "size": "160m",
+      "task": "sciq",
+      "method": "persistence",
+      "alpha": null,
+      "validationResiduals": [
+        0.015000000000000013,
+        -0.0020000000000000018
+      ]
+    },
+    {
+      "size": "160m",
+      "task": "sciq",
+      "method": "historical",
+      "alpha": null,
+      "validationResiduals": [
+        0.014500000000000013,
+        0.0030000000000000027
+      ]
+    },
+    {
+      "size": "160m",
+      "task": "sciq",
+      "method": "common",
+      "alpha": 100,
+      "validationResiduals": [
+        0.010380746523378864,
+        0.007920101200289383
+      ]
+    },
+    {
+      "size": "160m",
+      "task": "sciq",
+      "method": "additive",
+      "alpha": 100,
+      "validationResiduals": [
+        0.01152689336504634,
+        0.01190813062624733
+      ]
+    },
+    {
+      "size": "160m",
+      "task": "sciq",
+      "method": "mixed",
+      "alpha": 100,
+      "validationResiduals": [
+        0.017676688449896748,
+        0.016743272931038226
+      ]
+    },
+    {
+      "size": "160m",
+      "task": "winogrande",
+      "method": "persistence",
+      "alpha": null,
+      "validationResiduals": [
+        0.0015785319652722452,
+        0.0031570639305444903
+      ]
+    },
+    {
+      "size": "160m",
+      "task": "winogrande",
+      "method": "historical",
+      "alpha": null,
+      "validationResiduals": [
+        0.003551696921862635,
+        -0.0035516969218628014
+      ]
+    },
+    {
+      "size": "160m",
+      "task": "winogrande",
+      "method": "common",
+      "alpha": 100,
+      "validationResiduals": [
+        0.9952644041041832,
+        0.000005183531950046262
+      ]
+    },
+    {
+      "size": "160m",
+      "task": "winogrande",
+      "method": "additive",
+      "alpha": 100,
+      "validationResiduals": [
+        0.9952644041041832,
+        0.0051800244378369595
+      ]
+    },
+    {
+      "size": "160m",
+      "task": "winogrande",
+      "method": "mixed",
+      "alpha": 100,
+      "validationResiduals": [
+        0.9952644041041832,
+        0.011791484844033114
+      ]
+    },
+    {
+      "size": "160m",
+      "task": "lambada_openai",
+      "method": "persistence",
+      "alpha": null,
+      "validationResiduals": [
+        -0.01397244323694935,
+        -0.0007762468464972416
+      ]
+    },
+    {
+      "size": "160m",
+      "task": "lambada_openai",
+      "method": "historical",
+      "alpha": null,
+      "validationResiduals": [
+        -0.013002134678827881,
+        -0.02852707160877166
+      ]
+    },
+    {
+      "size": "160m",
+      "task": "lambada_openai",
+      "method": "common",
+      "alpha": 0.1,
+      "validationResiduals": [
+        -0.012015897683158642,
+        -0.024827945380972896
+      ]
+    },
+    {
+      "size": "160m",
+      "task": "lambada_openai",
+      "method": "additive",
+      "alpha": 0.1,
+      "validationResiduals": [
+        -0.009032728052359374,
+        -0.024473315590595422
+      ]
+    },
+    {
+      "size": "160m",
+      "task": "lambada_openai",
+      "method": "mixed",
+      "alpha": 10,
+      "validationResiduals": [
+        0.0035512663994401138,
+        -0.025758164315635892
+      ]
+    },
+    {
+      "size": "410m",
+      "task": "arc_easy",
+      "method": "persistence",
+      "alpha": null,
+      "validationResiduals": [
+        -0.013468013468013462,
+        0.00042087542087543284
+      ]
+    },
+    {
+      "size": "410m",
+      "task": "arc_easy",
+      "method": "historical",
+      "alpha": null,
+      "validationResiduals": [
+        -0.014099326599326556,
+        0.0018939393939393923
+      ]
+    },
+    {
+      "size": "410m",
+      "task": "arc_easy",
+      "method": "common",
+      "alpha": 100,
+      "validationResiduals": [
+        -0.010150026499014562,
+        -0.05581669925419204
+      ]
+    },
+    {
+      "size": "410m",
+      "task": "arc_easy",
+      "method": "additive",
+      "alpha": 100,
+      "validationResiduals": [
+        -0.009717075484930475,
+        -0.07746210308749192
+      ]
+    },
+    {
+      "size": "410m",
+      "task": "arc_easy",
+      "method": "mixed",
+      "alpha": 100,
+      "validationResiduals": [
+        -0.007949302611939116,
+        -0.08556217935616925
+      ]
+    },
+    {
+      "size": "410m",
+      "task": "arc_challenge",
+      "method": "persistence",
+      "alpha": null,
+      "validationResiduals": [
+        0.004266211604095543,
+        -0.0068259385665528916
+      ]
+    },
+    {
+      "size": "410m",
+      "task": "arc_challenge",
+      "method": "historical",
+      "alpha": null,
+      "validationResiduals": [
+        0.0017064846416381951,
+        0.01365187713310581
+      ]
+    },
+    {
+      "size": "410m",
+      "task": "arc_challenge",
+      "method": "common",
+      "alpha": 100,
+      "validationResiduals": [
+        0.0017064846416381865,
+        -0.007703558593450427
+      ]
+    },
+    {
+      "size": "410m",
+      "task": "arc_challenge",
+      "method": "additive",
+      "alpha": 100,
+      "validationResiduals": [
+        0.001706484641638216,
+        -0.01623577953983249
+      ]
+    },
+    {
+      "size": "410m",
+      "task": "arc_challenge",
+      "method": "mixed",
+      "alpha": 100,
+      "validationResiduals": [
+        0.0017064846416383044,
+        -0.01891006794998743
+      ]
+    },
+    {
+      "size": "410m",
+      "task": "piqa",
+      "method": "persistence",
+      "alpha": null,
+      "validationResiduals": [
+        -0.00707290533188254,
+        -0.010337323177366575
+      ]
+    },
+    {
+      "size": "410m",
+      "task": "piqa",
+      "method": "historical",
+      "alpha": null,
+      "validationResiduals": [
+        -0.008705114254624613,
+        -0.010609357997823643
+      ]
+    },
+    {
+      "size": "410m",
+      "task": "piqa",
+      "method": "common",
+      "alpha": 1,
+      "validationResiduals": [
+        -0.009262574220492575,
+        0.0015109398152388636
+      ]
+    },
+    {
+      "size": "410m",
+      "task": "piqa",
+      "method": "additive",
+      "alpha": 100,
+      "validationResiduals": [
+        -0.009401674112540698,
+        0.004236141790272761
+      ]
+    },
+    {
+      "size": "410m",
+      "task": "piqa",
+      "method": "mixed",
+      "alpha": 100,
+      "validationResiduals": [
+        -0.010995847632277175,
+        0.009103016557723352
+      ]
+    },
+    {
+      "size": "410m",
+      "task": "sciq",
+      "method": "persistence",
+      "alpha": null,
+      "validationResiduals": [
+        0.031000000000000028,
+        -0.0020000000000000018
+      ]
+    },
+    {
+      "size": "410m",
+      "task": "sciq",
+      "method": "historical",
+      "alpha": null,
+      "validationResiduals": [
+        0.030500000000000027,
+        -0.017500000000000016
+      ]
+    },
+    {
+      "size": "410m",
+      "task": "sciq",
+      "method": "common",
+      "alpha": 100,
+      "validationResiduals": [
+        0.024558098206654125,
+        -0.0022355650881569905
+      ]
+    },
+    {
+      "size": "410m",
+      "task": "sciq",
+      "method": "additive",
+      "alpha": 100,
+      "validationResiduals": [
+        0.02500267848741918,
+        0.09905736331939977
+      ]
+    },
+    {
+      "size": "410m",
+      "task": "sciq",
+      "method": "mixed",
+      "alpha": 100,
+      "validationResiduals": [
+        0.025642412324148905,
+        0.1372921403390504
+      ]
+    },
+    {
+      "size": "410m",
+      "task": "winogrande",
+      "method": "persistence",
+      "alpha": null,
+      "validationResiduals": [
+        -0.010260457774269982,
+        0.0031570639305444903
+      ]
+    },
+    {
+      "size": "410m",
+      "task": "winogrande",
+      "method": "historical",
+      "alpha": null,
+      "validationResiduals": [
+        -0.008287292817679592,
+        -0.010655090765588099
+      ]
+    },
+    {
+      "size": "410m",
+      "task": "winogrande",
+      "method": "common",
+      "alpha": 100,
+      "validationResiduals": [
+        0.9984214680347276,
+        -0.01763835532167064
+      ]
+    },
+    {
+      "size": "410m",
+      "task": "winogrande",
+      "method": "additive",
+      "alpha": 100,
+      "validationResiduals": [
+        0.9984214680347276,
+        -0.052360441761909945
+      ]
+    },
+    {
+      "size": "410m",
+      "task": "winogrande",
+      "method": "mixed",
+      "alpha": 100,
+      "validationResiduals": [
+        0.9984214680347276,
+        -0.0655499918484209
+      ]
+    },
+    {
+      "size": "410m",
+      "task": "lambada_openai",
+      "method": "persistence",
+      "alpha": null,
+      "validationResiduals": [
+        -0.01921210945080537,
+        -0.0007762468464972416
+      ]
+    },
+    {
+      "size": "410m",
+      "task": "lambada_openai",
+      "method": "historical",
+      "alpha": null,
+      "validationResiduals": [
+        -0.0182418008926839,
+        -0.020085387153114753
+      ]
+    },
+    {
+      "size": "410m",
+      "task": "lambada_openai",
+      "method": "common",
+      "alpha": 100,
+      "validationResiduals": [
+        -0.018271719402525918,
+        -0.008409232222051094
+      ]
+    },
+    {
+      "size": "410m",
+      "task": "lambada_openai",
+      "method": "additive",
+      "alpha": 100,
+      "validationResiduals": [
+        -0.019427035950758245,
+        0.06813613748515177
+      ]
+    },
+    {
+      "size": "410m",
+      "task": "lambada_openai",
+      "method": "mixed",
+      "alpha": 100,
+      "validationResiduals": [
+        -0.02236837414267528,
+        0.09695280875884005
+      ]
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_easy",
+      "method": "persistence",
+      "alpha": null,
+      "validationResiduals": [
+        -0.013468013468013462,
+        0.0075757575757575135
+      ]
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_easy",
+      "method": "historical",
+      "alpha": null,
+      "validationResiduals": [
+        0.0037878787878787568,
+        0.009048821548821473
+      ]
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_easy",
+      "method": "common",
+      "alpha": 100,
+      "validationResiduals": [
+        0.0037878787878787602,
+        -0.031964864382791405
+      ]
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_easy",
+      "method": "additive",
+      "alpha": 100,
+      "validationResiduals": [
+        0.003787878787878755,
+        -0.037857074214308846
+      ]
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_easy",
+      "method": "mixed",
+      "alpha": 100,
+      "validationResiduals": [
+        0.0037878787878787516,
+        -0.03651198249282557
+      ]
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_challenge",
+      "method": "persistence",
+      "alpha": null,
+      "validationResiduals": [
+        0.004266211604095543,
+        -0.011945392491467588
+      ]
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_challenge",
+      "method": "historical",
+      "alpha": null,
+      "validationResiduals": [
+        0.006399317406143315,
+        0.008532423208191114
+      ]
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_challenge",
+      "method": "common",
+      "alpha": 100,
+      "validationResiduals": [
+        0.0018188247384174003,
+        0.002441274156559047
+      ]
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_challenge",
+      "method": "additive",
+      "alpha": 100,
+      "validationResiduals": [
+        0.005924391629805086,
+        -0.00226079290484835
+      ]
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_challenge",
+      "method": "mixed",
+      "alpha": 100,
+      "validationResiduals": [
+        0.00789196952540392,
+        -0.004940974285366877
+      ]
+    },
+    {
+      "size": "2.8b",
+      "task": "piqa",
+      "method": "persistence",
+      "alpha": null,
+      "validationResiduals": [
+        -0.00707290533188254,
+        -0.027747551686615912
+      ]
+    },
+    {
+      "size": "2.8b",
+      "task": "piqa",
+      "method": "historical",
+      "alpha": null,
+      "validationResiduals": [
+        -0.012241566920565883,
+        -0.02801958650707298
+      ]
+    },
+    {
+      "size": "2.8b",
+      "task": "piqa",
+      "method": "common",
+      "alpha": 100,
+      "validationResiduals": [
+        -0.015365473801534722,
+        -0.02901604112305584
+      ]
+    },
+    {
+      "size": "2.8b",
+      "task": "piqa",
+      "method": "additive",
+      "alpha": 0.1,
+      "validationResiduals": [
+        -0.011588417287641258,
+        -0.01378281778681079
+      ]
+    },
+    {
+      "size": "2.8b",
+      "task": "piqa",
+      "method": "mixed",
+      "alpha": 0.1,
+      "validationResiduals": [
+        -0.009274283739872668,
+        -0.015971924201432838
+      ]
+    },
+    {
+      "size": "2.8b",
+      "task": "sciq",
+      "method": "persistence",
+      "alpha": null,
+      "validationResiduals": [
+        0.031000000000000028,
+        0.015000000000000013
+      ]
+    },
+    {
+      "size": "2.8b",
+      "task": "sciq",
+      "method": "historical",
+      "alpha": null,
+      "validationResiduals": [
+        0.03600000000000003,
+        -0.0005000000000000004
+      ]
+    },
+    {
+      "size": "2.8b",
+      "task": "sciq",
+      "method": "common",
+      "alpha": 100,
+      "validationResiduals": [
+        -0.006184176488784568,
+        0.007851366254313916
+      ]
+    },
+    {
+      "size": "2.8b",
+      "task": "sciq",
+      "method": "additive",
+      "alpha": 100,
+      "validationResiduals": [
+        0.00014953289385682966,
+        0.04776609680871387
+      ]
+    },
+    {
+      "size": "2.8b",
+      "task": "sciq",
+      "method": "mixed",
+      "alpha": 100,
+      "validationResiduals": [
+        0.016813570005712097,
+        0.0679989325079123
+      ]
+    },
+    {
+      "size": "2.8b",
+      "task": "winogrande",
+      "method": "persistence",
+      "alpha": null,
+      "validationResiduals": [
+        -0.010260457774269982,
+        0.0015785319652722452
+      ]
+    },
+    {
+      "size": "2.8b",
+      "task": "winogrande",
+      "method": "historical",
+      "alpha": null,
+      "validationResiduals": [
+        -0.016969218626677274,
+        -0.012233622730860344
+      ]
+    },
+    {
+      "size": "2.8b",
+      "task": "winogrande",
+      "method": "common",
+      "alpha": 100,
+      "validationResiduals": [
+        -0.012740132295209379,
+        -0.015866873757089728
+      ]
+    },
+    {
+      "size": "2.8b",
+      "task": "winogrande",
+      "method": "additive",
+      "alpha": 100,
+      "validationResiduals": [
+        -0.015385896746129134,
+        -0.029724002297294237
+      ]
+    },
+    {
+      "size": "2.8b",
+      "task": "winogrande",
+      "method": "mixed",
+      "alpha": 100,
+      "validationResiduals": [
+        -0.017181501824632926,
+        -0.03662968966949902
+      ]
+    },
+    {
+      "size": "2.8b",
+      "task": "lambada_openai",
+      "method": "persistence",
+      "alpha": null,
+      "validationResiduals": [
+        -0.01921210945080537,
+        -0.01397244323694935
+      ]
+    },
+    {
+      "size": "2.8b",
+      "task": "lambada_openai",
+      "method": "historical",
+      "alpha": null,
+      "validationResiduals": [
+        -0.04696293421307979,
+        -0.03328158354356686
+      ]
+    },
+    {
+      "size": "2.8b",
+      "task": "lambada_openai",
+      "method": "common",
+      "alpha": 10,
+      "validationResiduals": [
+        -0.0461840981884108,
+        0.014703053941052036
+      ]
+    },
+    {
+      "size": "2.8b",
+      "task": "lambada_openai",
+      "method": "additive",
+      "alpha": 100,
+      "validationResiduals": [
+        -0.046988670004761195,
+        0.006880532861719413
+      ]
+    },
+    {
+      "size": "2.8b",
+      "task": "lambada_openai",
+      "method": "mixed",
+      "alpha": 100,
+      "validationResiduals": [
+        -0.04709569355103261,
+        0.020363448666912705
+      ]
+    }
+  ],
+  "forecasts": [
+    {
+      "size": "160m",
+      "task": "arc_easy",
+      "step": 73000,
+      "end": 93000,
+      "method": "persistence",
+      "origin": -0.01010101010101011,
+      "y": -0.007154882154882136,
+      "pred": -0.01010101010101011,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "arc_easy",
+      "step": 93000,
+      "end": 113000,
+      "method": "persistence",
+      "origin": -0.007154882154882136,
+      "y": 0.023989898989899006,
+      "pred": -0.007154882154882136,
+      "prob": 0.25,
+      "event": true
+    },
+    {
+      "size": "160m",
+      "task": "arc_easy",
+      "step": 113000,
+      "end": 133000,
+      "method": "persistence",
+      "origin": 0.023989898989899006,
+      "y": 0.018518518518518545,
+      "pred": 0.023989898989899006,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "arc_easy",
+      "step": 73000,
+      "end": 93000,
+      "method": "historical",
+      "origin": -0.01010101010101011,
+      "y": -0.007154882154882136,
+      "pred": -0.014309764309764328,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "arc_easy",
+      "step": 93000,
+      "end": 113000,
+      "method": "historical",
+      "origin": -0.007154882154882136,
+      "y": 0.023989898989899006,
+      "pred": -0.011363636363636354,
+      "prob": 0.25,
+      "event": true
+    },
+    {
+      "size": "160m",
+      "task": "arc_easy",
+      "step": 113000,
+      "end": 133000,
+      "method": "historical",
+      "origin": 0.023989898989899006,
+      "y": 0.018518518518518545,
+      "pred": 0.019781144781144788,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "arc_easy",
+      "step": 73000,
+      "end": 93000,
+      "method": "common",
+      "origin": -0.01010101010101011,
+      "y": -0.007154882154882136,
+      "pred": -0.012520965560114351,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "arc_easy",
+      "step": 93000,
+      "end": 113000,
+      "method": "common",
+      "origin": -0.007154882154882136,
+      "y": 0.023989898989899006,
+      "pred": -0.00850692700765117,
+      "prob": 0.5,
+      "event": true
+    },
+    {
+      "size": "160m",
+      "task": "arc_easy",
+      "step": 113000,
+      "end": 133000,
+      "method": "common",
+      "origin": 0.023989898989899006,
+      "y": 0.018518518518518545,
+      "pred": 0.018660103714263184,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "arc_easy",
+      "step": 73000,
+      "end": 93000,
+      "method": "additive",
+      "origin": -0.01010101010101011,
+      "y": -0.007154882154882136,
+      "pred": -0.015173050884616686,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "arc_easy",
+      "step": 93000,
+      "end": 113000,
+      "method": "additive",
+      "origin": -0.007154882154882136,
+      "y": 0.023989898989899006,
+      "pred": -0.00998204898068188,
+      "prob": 0.5,
+      "event": true
+    },
+    {
+      "size": "160m",
+      "task": "arc_easy",
+      "step": 113000,
+      "end": 133000,
+      "method": "additive",
+      "origin": 0.023989898989899006,
+      "y": 0.018518518518518545,
+      "pred": 0.014847276011862313,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "arc_easy",
+      "step": 73000,
+      "end": 93000,
+      "method": "mixed",
+      "origin": -0.01010101010101011,
+      "y": -0.007154882154882136,
+      "pred": -0.021131281616488272,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "arc_easy",
+      "step": 93000,
+      "end": 113000,
+      "method": "mixed",
+      "origin": -0.007154882154882136,
+      "y": 0.023989898989899006,
+      "pred": -0.012878896996859983,
+      "prob": 0.25,
+      "event": true
+    },
+    {
+      "size": "160m",
+      "task": "arc_easy",
+      "step": 113000,
+      "end": 133000,
+      "method": "mixed",
+      "origin": 0.023989898989899006,
+      "y": 0.018518518518518545,
+      "pred": 0.0089254134173604,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "arc_challenge",
+      "step": 73000,
+      "end": 93000,
+      "method": "persistence",
+      "origin": -0.008532423208191142,
+      "y": 0.007679180887372017,
+      "pred": -0.008532423208191142,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "arc_challenge",
+      "step": 93000,
+      "end": 113000,
+      "method": "persistence",
+      "origin": 0.007679180887372017,
+      "y": -0.0008532423208191253,
+      "pred": 0.007679180887372017,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "arc_challenge",
+      "step": 113000,
+      "end": 133000,
+      "method": "persistence",
+      "origin": -0.0008532423208191253,
+      "y": 0.0034129692832764458,
+      "pred": -0.0008532423208191253,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "arc_challenge",
+      "step": 73000,
+      "end": 93000,
+      "method": "historical",
+      "origin": -0.008532423208191142,
+      "y": 0.007679180887372017,
+      "pred": -0.01151877133105803,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "arc_challenge",
+      "step": 93000,
+      "end": 113000,
+      "method": "historical",
+      "origin": 0.007679180887372017,
+      "y": -0.0008532423208191253,
+      "pred": 0.0046928327645051286,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "arc_challenge",
+      "step": 113000,
+      "end": 133000,
+      "method": "historical",
+      "origin": -0.0008532423208191253,
+      "y": 0.0034129692832764458,
+      "pred": -0.003839590443686013,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "arc_challenge",
+      "step": 73000,
+      "end": 93000,
+      "method": "common",
+      "origin": -0.008532423208191142,
+      "y": 0.007679180887372017,
+      "pred": -0.00877737832019895,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "arc_challenge",
+      "step": 93000,
+      "end": 113000,
+      "method": "common",
+      "origin": 0.007679180887372017,
+      "y": -0.0008532423208191253,
+      "pred": 0.0012828412359750258,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "arc_challenge",
+      "step": 113000,
+      "end": 133000,
+      "method": "common",
+      "origin": -0.0008532423208191253,
+      "y": 0.0034129692832764458,
+      "pred": -0.004071834608826645,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "arc_challenge",
+      "step": 73000,
+      "end": 93000,
+      "method": "additive",
+      "origin": -0.008532423208191142,
+      "y": 0.007679180887372017,
+      "pred": -0.007643273189771405,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "arc_challenge",
+      "step": 93000,
+      "end": 113000,
+      "method": "additive",
+      "origin": 0.007679180887372017,
+      "y": -0.0008532423208191253,
+      "pred": 0.0024185931723086024,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "arc_challenge",
+      "step": 113000,
+      "end": 133000,
+      "method": "additive",
+      "origin": -0.0008532423208191253,
+      "y": 0.0034129692832764458,
+      "pred": -0.00212390702533653,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "arc_challenge",
+      "step": 73000,
+      "end": 93000,
+      "method": "mixed",
+      "origin": -0.008532423208191142,
+      "y": 0.007679180887372017,
+      "pred": -0.00014493073042764343,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "arc_challenge",
+      "step": 93000,
+      "end": 113000,
+      "method": "mixed",
+      "origin": 0.007679180887372017,
+      "y": -0.0008532423208191253,
+      "pred": 0.00787243030743932,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "arc_challenge",
+      "step": 113000,
+      "end": 133000,
+      "method": "mixed",
+      "origin": -0.0008532423208191253,
+      "y": 0.0034129692832764458,
+      "pred": 0.004047251531572798,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "piqa",
+      "step": 73000,
+      "end": 93000,
+      "method": "persistence",
+      "origin": -0.009249183895538637,
+      "y": 0.003808487486398282,
+      "pred": -0.009249183895538637,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "piqa",
+      "step": 93000,
+      "end": 113000,
+      "method": "persistence",
+      "origin": 0.003808487486398282,
+      "y": -0.0010881392818281599,
+      "pred": 0.003808487486398282,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "piqa",
+      "step": 113000,
+      "end": 133000,
+      "method": "persistence",
+      "origin": -0.0010881392818281599,
+      "y": 0.014689880304678993,
+      "pred": -0.0010881392818281599,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "piqa",
+      "step": 73000,
+      "end": 93000,
+      "method": "historical",
+      "origin": -0.009249183895538637,
+      "y": 0.003808487486398282,
+      "pred": -0.013329706202393914,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "piqa",
+      "step": 93000,
+      "end": 113000,
+      "method": "historical",
+      "origin": 0.003808487486398282,
+      "y": -0.0010881392818281599,
+      "pred": -0.000272034820456994,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "piqa",
+      "step": 113000,
+      "end": 133000,
+      "method": "historical",
+      "origin": -0.0010881392818281599,
+      "y": 0.014689880304678993,
+      "pred": -0.005168661588683436,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "piqa",
+      "step": 73000,
+      "end": 93000,
+      "method": "common",
+      "origin": -0.009249183895538637,
+      "y": 0.003808487486398282,
+      "pred": -0.012467940176385077,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "piqa",
+      "step": 93000,
+      "end": 113000,
+      "method": "common",
+      "origin": 0.003808487486398282,
+      "y": -0.0010881392818281599,
+      "pred": -0.0042329973628466916,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "piqa",
+      "step": 113000,
+      "end": 133000,
+      "method": "common",
+      "origin": -0.0010881392818281599,
+      "y": 0.014689880304678993,
+      "pred": -0.009591915127826495,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "piqa",
+      "step": 73000,
+      "end": 93000,
+      "method": "additive",
+      "origin": -0.009249183895538637,
+      "y": 0.003808487486398282,
+      "pred": -0.009255915758958337,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "piqa",
+      "step": 93000,
+      "end": 113000,
+      "method": "additive",
+      "origin": 0.003808487486398282,
+      "y": -0.0010881392818281599,
+      "pred": -0.0028534878740754423,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "piqa",
+      "step": 113000,
+      "end": 133000,
+      "method": "additive",
+      "origin": -0.0010881392818281599,
+      "y": 0.014689880304678993,
+      "pred": -0.003191825581807592,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "piqa",
+      "step": 73000,
+      "end": 93000,
+      "method": "mixed",
+      "origin": -0.009249183895538637,
+      "y": 0.003808487486398282,
+      "pred": 0.003986219425934204,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "piqa",
+      "step": 93000,
+      "end": 113000,
+      "method": "mixed",
+      "origin": 0.003808487486398282,
+      "y": -0.0010881392818281599,
+      "pred": 0.0048624004273286284,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "piqa",
+      "step": 113000,
+      "end": 133000,
+      "method": "mixed",
+      "origin": -0.0010881392818281599,
+      "y": 0.014689880304678993,
+      "pred": 0.010636178086777113,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "sciq",
+      "step": 73000,
+      "end": 93000,
+      "method": "persistence",
+      "origin": 0.015000000000000013,
+      "y": 0.010000000000000009,
+      "pred": 0.015000000000000013,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "sciq",
+      "step": 93000,
+      "end": 113000,
+      "method": "persistence",
+      "origin": 0.010000000000000009,
+      "y": 0.039000000000000035,
+      "pred": 0.010000000000000009,
+      "prob": 0.25,
+      "event": true
+    },
+    {
+      "size": "160m",
+      "task": "sciq",
+      "step": 113000,
+      "end": 133000,
+      "method": "persistence",
+      "origin": 0.039000000000000035,
+      "y": 0.028000000000000025,
+      "pred": 0.039000000000000035,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "sciq",
+      "step": 73000,
+      "end": 93000,
+      "method": "historical",
+      "origin": 0.015000000000000013,
+      "y": 0.010000000000000009,
+      "pred": 0.01566666666666668,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "sciq",
+      "step": 93000,
+      "end": 113000,
+      "method": "historical",
+      "origin": 0.010000000000000009,
+      "y": 0.039000000000000035,
+      "pred": 0.010666666666666677,
+      "prob": 0.25,
+      "event": true
+    },
+    {
+      "size": "160m",
+      "task": "sciq",
+      "step": 113000,
+      "end": 133000,
+      "method": "historical",
+      "origin": 0.039000000000000035,
+      "y": 0.028000000000000025,
+      "pred": 0.039666666666666704,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "sciq",
+      "step": 73000,
+      "end": 93000,
+      "method": "common",
+      "origin": 0.015000000000000013,
+      "y": 0.010000000000000009,
+      "pred": 0.013658176453653019,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "sciq",
+      "step": 93000,
+      "end": 113000,
+      "method": "common",
+      "origin": 0.010000000000000009,
+      "y": 0.039000000000000035,
+      "pred": 0.009430966317799588,
+      "prob": 0.25,
+      "event": true
+    },
+    {
+      "size": "160m",
+      "task": "sciq",
+      "step": 113000,
+      "end": 133000,
+      "method": "common",
+      "origin": 0.039000000000000035,
+      "y": 0.028000000000000025,
+      "pred": 0.03824504581794465,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "sciq",
+      "step": 73000,
+      "end": 93000,
+      "method": "additive",
+      "origin": 0.015000000000000013,
+      "y": 0.010000000000000009,
+      "pred": 0.012909776333471328,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "sciq",
+      "step": 93000,
+      "end": 113000,
+      "method": "additive",
+      "origin": 0.010000000000000009,
+      "y": 0.039000000000000035,
+      "pred": 0.009984956949979156,
+      "prob": 0.25,
+      "event": true
+    },
+    {
+      "size": "160m",
+      "task": "sciq",
+      "step": 113000,
+      "end": 133000,
+      "method": "additive",
+      "origin": 0.039000000000000035,
+      "y": 0.028000000000000025,
+      "pred": 0.03724921164060935,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "sciq",
+      "step": 73000,
+      "end": 93000,
+      "method": "mixed",
+      "origin": 0.015000000000000013,
+      "y": 0.010000000000000009,
+      "pred": 0.007011794622340747,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "sciq",
+      "step": 93000,
+      "end": 113000,
+      "method": "mixed",
+      "origin": 0.010000000000000009,
+      "y": 0.039000000000000035,
+      "pred": 0.0076095265712617915,
+      "prob": 0.25,
+      "event": true
+    },
+    {
+      "size": "160m",
+      "task": "sciq",
+      "step": 113000,
+      "end": 133000,
+      "method": "mixed",
+      "origin": 0.039000000000000035,
+      "y": 0.028000000000000025,
+      "pred": 0.03049178516806393,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "winogrande",
+      "step": 73000,
+      "end": 93000,
+      "method": "persistence",
+      "origin": -0.0015785319652723562,
+      "y": 0.007103393843725381,
+      "pred": -0.0015785319652723562,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "winogrande",
+      "step": 93000,
+      "end": 113000,
+      "method": "persistence",
+      "origin": 0.007103393843725381,
+      "y": 0.007892659826361559,
+      "pred": 0.007103393843725381,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "winogrande",
+      "step": 113000,
+      "end": 133000,
+      "method": "persistence",
+      "origin": 0.007892659826361559,
+      "y": -0.019731649565903675,
+      "pred": 0.007892659826361559,
+      "prob": 0.25,
+      "event": true
+    },
+    {
+      "size": "160m",
+      "task": "winogrande",
+      "step": 73000,
+      "end": 93000,
+      "method": "historical",
+      "origin": -0.0015785319652723562,
+      "y": 0.007103393843725381,
+      "pred": 0.0007892659826360671,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "winogrande",
+      "step": 93000,
+      "end": 113000,
+      "method": "historical",
+      "origin": 0.007103393843725381,
+      "y": 0.007892659826361559,
+      "pred": 0.009471191791633804,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "winogrande",
+      "step": 113000,
+      "end": 133000,
+      "method": "historical",
+      "origin": 0.007892659826361559,
+      "y": -0.019731649565903675,
+      "pred": 0.010260457774269982,
+      "prob": 0.25,
+      "event": true
+    },
+    {
+      "size": "160m",
+      "task": "winogrande",
+      "step": 73000,
+      "end": 93000,
+      "method": "common",
+      "origin": -0.0015785319652723562,
+      "y": 0.007103393843725381,
+      "pred": -0.00018998868214657912,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "winogrande",
+      "step": 93000,
+      "end": 113000,
+      "method": "common",
+      "origin": 0.007103393843725381,
+      "y": 0.007892659826361559,
+      "pred": 0.0061684993481704534,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "winogrande",
+      "step": 113000,
+      "end": 133000,
+      "method": "common",
+      "origin": 0.007892659826361559,
+      "y": -0.019731649565903675,
+      "pred": 0.005968880106090016,
+      "prob": 0.5,
+      "event": true
+    },
+    {
+      "size": "160m",
+      "task": "winogrande",
+      "step": 73000,
+      "end": 93000,
+      "method": "additive",
+      "origin": -0.0015785319652723562,
+      "y": 0.007103393843725381,
+      "pred": -0.00015102667826191567,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "winogrande",
+      "step": 93000,
+      "end": 113000,
+      "method": "additive",
+      "origin": 0.007103393843725381,
+      "y": 0.007892659826361559,
+      "pred": 0.007141864921087768,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "winogrande",
+      "step": 113000,
+      "end": 133000,
+      "method": "additive",
+      "origin": 0.007892659826361559,
+      "y": -0.019731649565903675,
+      "pred": 0.007892791026922336,
+      "prob": 0.5,
+      "event": true
+    },
+    {
+      "size": "160m",
+      "task": "winogrande",
+      "step": 73000,
+      "end": 93000,
+      "method": "mixed",
+      "origin": -0.0015785319652723562,
+      "y": 0.007103393843725381,
+      "pred": -0.001997556850158954,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "winogrande",
+      "step": 93000,
+      "end": 113000,
+      "method": "mixed",
+      "origin": 0.007103393843725381,
+      "y": 0.007892659826361559,
+      "pred": 0.00615581973956415,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "160m",
+      "task": "winogrande",
+      "step": 113000,
+      "end": 133000,
+      "method": "mixed",
+      "origin": 0.007892659826361559,
+      "y": -0.019731649565903675,
+      "pred": 0.008119313382091868,
+      "prob": 0.5,
+      "event": true
+    },
+    {
+      "size": "160m",
+      "task": "lambada_openai",
+      "step": 73000,
+      "end": 93000,
+      "method": "persistence",
+      "origin": 0.00523966621385602,
+      "y": 0.03027362701339026,
+      "pred": 0.00523966621385602,
+      "prob": 0.25,
+      "event": true
+    },
+    {
+      "size": "160m",
+      "task": "lambada_openai",
+      "step": 93000,
+      "end": 113000,
+      "method": "persistence",
+      "origin": 0.03027362701339026,
+      "y": -0.0199883562973025,
+      "pred": 0.03027362701339026,
+      "prob": 0.25,
+      "event": true
+    },
+    {
+      "size": "160m",
+      "task": "lambada_openai",
+      "step": 113000,
+      "end": 133000,
+      "method": "persistence",
+      "origin": -0.0199883562973025,
+      "y": 0.0382301571899864,
+      "pred": -0.0199883562973025,
+      "prob": 0.25,
+      "event": true
+    },
+    {
+      "size": "160m",
+      "task": "lambada_openai",
+      "step": 73000,
+      "end": 93000,
+      "method": "historical",
+      "origin": 0.00523966621385602,
+      "y": 0.03027362701339026,
+      "pred": 0.011708389934665903,
+      "prob": 0.5,
+      "event": true
+    },
+    {
+      "size": "160m",
+      "task": "lambada_openai",
+      "step": 93000,
+      "end": 113000,
+      "method": "historical",
+      "origin": 0.03027362701339026,
+      "y": -0.0199883562973025,
+      "pred": 0.036742350734200145,
+      "prob": 0.5,
+      "event": true
+    },
+    {
+      "size": "160m",
+      "task": "lambada_openai",
+      "step": 113000,
+      "end": 133000,
+      "method": "historical",
+      "origin": -0.0199883562973025,
+      "y": 0.0382301571899864,
+      "pred": -0.013519632576492618,
+      "prob": 0.5,
+      "event": true
+    },
+    {
+      "size": "160m",
+      "task": "lambada_openai",
+      "step": 73000,
+      "end": 93000,
+      "method": "common",
+      "origin": 0.00523966621385602,
+      "y": 0.03027362701339026,
+      "pred": 0.048244425344140585,
+      "prob": 0.5,
+      "event": true
+    },
+    {
+      "size": "160m",
+      "task": "lambada_openai",
+      "step": 93000,
+      "end": 113000,
+      "method": "common",
+      "origin": 0.03027362701339026,
+      "y": -0.0199883562973025,
+      "pred": 0.031125222881439138,
+      "prob": 0.5,
+      "event": true
+    },
+    {
+      "size": "160m",
+      "task": "lambada_openai",
+      "step": 113000,
+      "end": 133000,
+      "method": "common",
+      "origin": -0.0199883562973025,
+      "y": 0.0382301571899864,
+      "pred": 0.040635992624135225,
+      "prob": 0.75,
+      "event": true
+    },
+    {
+      "size": "160m",
+      "task": "lambada_openai",
+      "step": 73000,
+      "end": 93000,
+      "method": "additive",
+      "origin": 0.00523966621385602,
+      "y": 0.03027362701339026,
+      "pred": 0.06883544345045557,
+      "prob": 0.75,
+      "event": true
+    },
+    {
+      "size": "160m",
+      "task": "lambada_openai",
+      "step": 93000,
+      "end": 113000,
+      "method": "additive",
+      "origin": 0.03027362701339026,
+      "y": -0.0199883562973025,
+      "pred": 0.06498685456890167,
+      "prob": 0.5,
+      "event": true
+    },
+    {
+      "size": "160m",
+      "task": "lambada_openai",
+      "step": 113000,
+      "end": 133000,
+      "method": "additive",
+      "origin": -0.0199883562973025,
+      "y": 0.0382301571899864,
+      "pred": 0.0964003294266463,
+      "prob": 0.75,
+      "event": true
+    },
+    {
+      "size": "160m",
+      "task": "lambada_openai",
+      "step": 73000,
+      "end": 93000,
+      "method": "mixed",
+      "origin": 0.00523966621385602,
+      "y": 0.03027362701339026,
+      "pred": 0.04307412923991473,
+      "prob": 0.5,
+      "event": true
+    },
+    {
+      "size": "160m",
+      "task": "lambada_openai",
+      "step": 93000,
+      "end": 113000,
+      "method": "mixed",
+      "origin": 0.03027362701339026,
+      "y": -0.0199883562973025,
+      "pred": 0.051748914274037945,
+      "prob": 0.5,
+      "event": true
+    },
+    {
+      "size": "160m",
+      "task": "lambada_openai",
+      "step": 113000,
+      "end": 133000,
+      "method": "mixed",
+      "origin": -0.0199883562973025,
+      "y": 0.0382301571899864,
+      "pred": 0.03170019054150598,
+      "prob": 0.75,
+      "event": true
+    },
+    {
+      "size": "410m",
+      "task": "arc_easy",
+      "step": 73000,
+      "end": 93000,
+      "method": "persistence",
+      "origin": -0.008417508417508435,
+      "y": 0.013468013468013407,
+      "pred": -0.008417508417508435,
+      "prob": 0.25,
+      "event": true
+    },
+    {
+      "size": "410m",
+      "task": "arc_easy",
+      "step": 93000,
+      "end": 113000,
+      "method": "persistence",
+      "origin": 0.013468013468013407,
+      "y": 0.007154882154882247,
+      "pred": 0.013468013468013407,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "arc_easy",
+      "step": 113000,
+      "end": 133000,
+      "method": "persistence",
+      "origin": 0.007154882154882247,
+      "y": 0.0037878787878787845,
+      "pred": 0.007154882154882247,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "arc_easy",
+      "step": 73000,
+      "end": 93000,
+      "method": "historical",
+      "origin": -0.008417508417508435,
+      "y": 0.013468013468013407,
+      "pred": -0.010872615039281728,
+      "prob": 0.25,
+      "event": true
+    },
+    {
+      "size": "410m",
+      "task": "arc_easy",
+      "step": 93000,
+      "end": 113000,
+      "method": "historical",
+      "origin": 0.013468013468013407,
+      "y": 0.007154882154882247,
+      "pred": 0.011012906846240114,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "arc_easy",
+      "step": 113000,
+      "end": 133000,
+      "method": "historical",
+      "origin": 0.007154882154882247,
+      "y": 0.0037878787878787845,
+      "pred": 0.004699775533108954,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "arc_easy",
+      "step": 73000,
+      "end": 93000,
+      "method": "common",
+      "origin": -0.008417508417508435,
+      "y": 0.013468013468013407,
+      "pred": -0.007089108164448582,
+      "prob": 0.5,
+      "event": true
+    },
+    {
+      "size": "410m",
+      "task": "arc_easy",
+      "step": 93000,
+      "end": 113000,
+      "method": "common",
+      "origin": 0.013468013468013407,
+      "y": 0.007154882154882247,
+      "pred": 0.004695977743188931,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "arc_easy",
+      "step": 113000,
+      "end": 133000,
+      "method": "common",
+      "origin": 0.007154882154882247,
+      "y": 0.0037878787878787845,
+      "pred": 0.000800507059327181,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "arc_easy",
+      "step": 73000,
+      "end": 93000,
+      "method": "additive",
+      "origin": -0.008417508417508435,
+      "y": 0.013468013468013407,
+      "pred": -0.008619352714814257,
+      "prob": 0.5,
+      "event": true
+    },
+    {
+      "size": "410m",
+      "task": "arc_easy",
+      "step": 93000,
+      "end": 113000,
+      "method": "additive",
+      "origin": 0.013468013468013407,
+      "y": 0.007154882154882247,
+      "pred": 0.0063517501169776,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "arc_easy",
+      "step": 113000,
+      "end": 133000,
+      "method": "additive",
+      "origin": 0.007154882154882247,
+      "y": 0.0037878787878787845,
+      "pred": 0.001587687818389384,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "arc_easy",
+      "step": 73000,
+      "end": 93000,
+      "method": "mixed",
+      "origin": -0.008417508417508435,
+      "y": 0.013468013468013407,
+      "pred": -0.008389001571037495,
+      "prob": 0.5,
+      "event": true
+    },
+    {
+      "size": "410m",
+      "task": "arc_easy",
+      "step": 93000,
+      "end": 113000,
+      "method": "mixed",
+      "origin": 0.013468013468013407,
+      "y": 0.007154882154882247,
+      "pred": 0.006632104492216635,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "arc_easy",
+      "step": 113000,
+      "end": 133000,
+      "method": "mixed",
+      "origin": 0.007154882154882247,
+      "y": 0.0037878787878787845,
+      "pred": 0.0033018927524909474,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "arc_challenge",
+      "step": 73000,
+      "end": 93000,
+      "method": "persistence",
+      "origin": -0.004266211604095571,
+      "y": -0.00938566552901024,
+      "pred": -0.004266211604095571,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "arc_challenge",
+      "step": 93000,
+      "end": 113000,
+      "method": "persistence",
+      "origin": -0.00938566552901024,
+      "y": -0.0008532423208191253,
+      "pred": -0.00938566552901024,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "arc_challenge",
+      "step": 113000,
+      "end": 133000,
+      "method": "persistence",
+      "origin": -0.0008532423208191253,
+      "y": -0.004266211604095571,
+      "pred": -0.0008532423208191253,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "arc_challenge",
+      "step": 73000,
+      "end": 93000,
+      "method": "historical",
+      "origin": -0.004266211604095571,
+      "y": -0.00938566552901024,
+      "pred": -0.010665529010238914,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "arc_challenge",
+      "step": 93000,
+      "end": 113000,
+      "method": "historical",
+      "origin": -0.00938566552901024,
+      "y": -0.0008532423208191253,
+      "pred": -0.015784982935153583,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "arc_challenge",
+      "step": 113000,
+      "end": 133000,
+      "method": "historical",
+      "origin": -0.0008532423208191253,
+      "y": -0.004266211604095571,
+      "pred": -0.007252559726962468,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "arc_challenge",
+      "step": 73000,
+      "end": 93000,
+      "method": "common",
+      "origin": -0.004266211604095571,
+      "y": -0.00938566552901024,
+      "pred": -0.008809818933824962,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "arc_challenge",
+      "step": 93000,
+      "end": 113000,
+      "method": "common",
+      "origin": -0.00938566552901024,
+      "y": -0.0008532423208191253,
+      "pred": -0.011868226646311519,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "arc_challenge",
+      "step": 113000,
+      "end": 133000,
+      "method": "common",
+      "origin": -0.0008532423208191253,
+      "y": -0.004266211604095571,
+      "pred": -0.003778835140951736,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "arc_challenge",
+      "step": 73000,
+      "end": 93000,
+      "method": "additive",
+      "origin": -0.004266211604095571,
+      "y": -0.00938566552901024,
+      "pred": -0.008220197248260855,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "arc_challenge",
+      "step": 93000,
+      "end": 113000,
+      "method": "additive",
+      "origin": -0.00938566552901024,
+      "y": -0.0008532423208191253,
+      "pred": -0.011018485112746185,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "arc_challenge",
+      "step": 113000,
+      "end": 133000,
+      "method": "additive",
+      "origin": -0.0008532423208191253,
+      "y": -0.004266211604095571,
+      "pred": -0.004372120503165483,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "arc_challenge",
+      "step": 73000,
+      "end": 93000,
+      "method": "mixed",
+      "origin": -0.004266211604095571,
+      "y": -0.00938566552901024,
+      "pred": -0.002907326223073832,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "arc_challenge",
+      "step": 93000,
+      "end": 113000,
+      "method": "mixed",
+      "origin": -0.00938566552901024,
+      "y": -0.0008532423208191253,
+      "pred": -0.007569541301118218,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "arc_challenge",
+      "step": 113000,
+      "end": 133000,
+      "method": "mixed",
+      "origin": -0.0008532423208191253,
+      "y": -0.004266211604095571,
+      "pred": -0.006357194756757051,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "piqa",
+      "step": 73000,
+      "end": 93000,
+      "method": "persistence",
+      "origin": -0.008705114254624613,
+      "y": 0.0032644178454841466,
+      "pred": -0.008705114254624613,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "piqa",
+      "step": 93000,
+      "end": 113000,
+      "method": "persistence",
+      "origin": 0.0032644178454841466,
+      "y": 0.0016322089227420733,
+      "pred": 0.0032644178454841466,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "piqa",
+      "step": 113000,
+      "end": 133000,
+      "method": "persistence",
+      "origin": 0.0016322089227420733,
+      "y": 0.0005440696409141355,
+      "pred": 0.0016322089227420733,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "piqa",
+      "step": 73000,
+      "end": 93000,
+      "method": "historical",
+      "origin": -0.008705114254624613,
+      "y": 0.0032644178454841466,
+      "pred": -0.010972071091766419,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "piqa",
+      "step": 93000,
+      "end": 113000,
+      "method": "historical",
+      "origin": 0.0032644178454841466,
+      "y": 0.0016322089227420733,
+      "pred": 0.000997461008342341,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "piqa",
+      "step": 113000,
+      "end": 133000,
+      "method": "historical",
+      "origin": 0.0016322089227420733,
+      "y": 0.0005440696409141355,
+      "pred": -0.0006347479143997323,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "piqa",
+      "step": 73000,
+      "end": 93000,
+      "method": "common",
+      "origin": -0.008705114254624613,
+      "y": 0.0032644178454841466,
+      "pred": -0.03675946385871811,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "piqa",
+      "step": 93000,
+      "end": 113000,
+      "method": "common",
+      "origin": 0.0032644178454841466,
+      "y": 0.0016322089227420733,
+      "pred": -0.02917945127657706,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "piqa",
+      "step": 113000,
+      "end": 133000,
+      "method": "common",
+      "origin": 0.0016322089227420733,
+      "y": 0.0005440696409141355,
+      "pred": -0.03660221949503412,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "piqa",
+      "step": 73000,
+      "end": 93000,
+      "method": "additive",
+      "origin": -0.008705114254624613,
+      "y": 0.0032644178454841466,
+      "pred": -0.010108817199326709,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "piqa",
+      "step": 93000,
+      "end": 113000,
+      "method": "additive",
+      "origin": 0.0032644178454841466,
+      "y": 0.0016322089227420733,
+      "pred": -0.0031208618900893394,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "piqa",
+      "step": 113000,
+      "end": 133000,
+      "method": "additive",
+      "origin": 0.0016322089227420733,
+      "y": 0.0005440696409141355,
+      "pred": -0.005518269477849939,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "piqa",
+      "step": 73000,
+      "end": 93000,
+      "method": "mixed",
+      "origin": -0.008705114254624613,
+      "y": 0.0032644178454841466,
+      "pred": -0.008989530012641566,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "piqa",
+      "step": 93000,
+      "end": 113000,
+      "method": "mixed",
+      "origin": 0.0032644178454841466,
+      "y": 0.0016322089227420733,
+      "pred": -0.005887071134987456,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "piqa",
+      "step": 113000,
+      "end": 133000,
+      "method": "mixed",
+      "origin": 0.0016322089227420733,
+      "y": 0.0005440696409141355,
+      "pred": -0.005852090421159884,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "sciq",
+      "step": 73000,
+      "end": 93000,
+      "method": "persistence",
+      "origin": 0.0020000000000000018,
+      "y": 0.015999999999999903,
+      "pred": 0.0020000000000000018,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "sciq",
+      "step": 93000,
+      "end": 113000,
+      "method": "persistence",
+      "origin": 0.015999999999999903,
+      "y": 0.014999999999999902,
+      "pred": 0.015999999999999903,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "sciq",
+      "step": 113000,
+      "end": 133000,
+      "method": "persistence",
+      "origin": 0.014999999999999902,
+      "y": 0.0030000000000000027,
+      "pred": 0.014999999999999902,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "sciq",
+      "step": 73000,
+      "end": 93000,
+      "method": "historical",
+      "origin": 0.0020000000000000018,
+      "y": 0.015999999999999903,
+      "pred": 0.012166666666666678,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "sciq",
+      "step": 93000,
+      "end": 113000,
+      "method": "historical",
+      "origin": 0.015999999999999903,
+      "y": 0.014999999999999902,
+      "pred": 0.02616666666666658,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "sciq",
+      "step": 113000,
+      "end": 133000,
+      "method": "historical",
+      "origin": 0.014999999999999902,
+      "y": 0.0030000000000000027,
+      "pred": 0.02516666666666658,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "sciq",
+      "step": 73000,
+      "end": 93000,
+      "method": "common",
+      "origin": 0.0020000000000000018,
+      "y": 0.015999999999999903,
+      "pred": 0.009419090920366774,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "sciq",
+      "step": 93000,
+      "end": 113000,
+      "method": "common",
+      "origin": 0.015999999999999903,
+      "y": 0.014999999999999902,
+      "pred": 0.01916203111737173,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "sciq",
+      "step": 113000,
+      "end": 133000,
+      "method": "common",
+      "origin": 0.014999999999999902,
+      "y": 0.0030000000000000027,
+      "pred": 0.01761535219299946,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "sciq",
+      "step": 73000,
+      "end": 93000,
+      "method": "additive",
+      "origin": 0.0020000000000000018,
+      "y": 0.015999999999999903,
+      "pred": 0.011433160705282693,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "sciq",
+      "step": 93000,
+      "end": 113000,
+      "method": "additive",
+      "origin": 0.015999999999999903,
+      "y": 0.014999999999999902,
+      "pred": 0.020574593575862193,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "sciq",
+      "step": 113000,
+      "end": 133000,
+      "method": "additive",
+      "origin": 0.014999999999999902,
+      "y": 0.0030000000000000027,
+      "pred": 0.01935023561386221,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "sciq",
+      "step": 73000,
+      "end": 93000,
+      "method": "mixed",
+      "origin": 0.0020000000000000018,
+      "y": 0.015999999999999903,
+      "pred": 0.00862802588953991,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "sciq",
+      "step": 93000,
+      "end": 113000,
+      "method": "mixed",
+      "origin": 0.015999999999999903,
+      "y": 0.014999999999999902,
+      "pred": 0.02364544814176272,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "sciq",
+      "step": 113000,
+      "end": 133000,
+      "method": "mixed",
+      "origin": 0.014999999999999902,
+      "y": 0.0030000000000000027,
+      "pred": 0.019668803700946275,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "winogrande",
+      "step": 73000,
+      "end": 93000,
+      "method": "persistence",
+      "origin": -0.0047355958958168465,
+      "y": 0.0055248618784530246,
+      "pred": -0.0047355958958168465,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "winogrande",
+      "step": 93000,
+      "end": 113000,
+      "method": "persistence",
+      "origin": 0.0055248618784530246,
+      "y": -0.014206787687450761,
+      "pred": 0.0055248618784530246,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "winogrande",
+      "step": 113000,
+      "end": 133000,
+      "method": "persistence",
+      "origin": -0.014206787687450761,
+      "y": 0.0031570639305446013,
+      "pred": -0.014206787687450761,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "winogrande",
+      "step": 73000,
+      "end": 93000,
+      "method": "historical",
+      "origin": -0.0047355958958168465,
+      "y": 0.0055248618784530246,
+      "pred": -0.001973164956590362,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "winogrande",
+      "step": 93000,
+      "end": 113000,
+      "method": "historical",
+      "origin": 0.0055248618784530246,
+      "y": -0.014206787687450761,
+      "pred": 0.008287292817679509,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "winogrande",
+      "step": 113000,
+      "end": 133000,
+      "method": "historical",
+      "origin": -0.014206787687450761,
+      "y": 0.0031570639305446013,
+      "pred": -0.011444356748224277,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "winogrande",
+      "step": 73000,
+      "end": 93000,
+      "method": "common",
+      "origin": -0.0047355958958168465,
+      "y": 0.0055248618784530246,
+      "pred": -0.0027514862967332084,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "winogrande",
+      "step": 93000,
+      "end": 113000,
+      "method": "common",
+      "origin": 0.0055248618784530246,
+      "y": -0.014206787687450761,
+      "pred": 0.004460556895311664,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "winogrande",
+      "step": 113000,
+      "end": 133000,
+      "method": "common",
+      "origin": -0.014206787687450761,
+      "y": 0.0031570639305446013,
+      "pred": -0.010866225814466095,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "winogrande",
+      "step": 73000,
+      "end": 93000,
+      "method": "additive",
+      "origin": -0.0047355958958168465,
+      "y": 0.0055248618784530246,
+      "pred": -0.0029555468678588897,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "winogrande",
+      "step": 93000,
+      "end": 113000,
+      "method": "additive",
+      "origin": 0.0055248618784530246,
+      "y": -0.014206787687450761,
+      "pred": 0.0039387017289967755,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "winogrande",
+      "step": 113000,
+      "end": 133000,
+      "method": "additive",
+      "origin": -0.014206787687450761,
+      "y": 0.0031570639305446013,
+      "pred": -0.011337775965148077,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "winogrande",
+      "step": 73000,
+      "end": 93000,
+      "method": "mixed",
+      "origin": -0.0047355958958168465,
+      "y": 0.0055248618784530246,
+      "pred": -0.0023948929907784957,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "winogrande",
+      "step": 93000,
+      "end": 113000,
+      "method": "mixed",
+      "origin": 0.0055248618784530246,
+      "y": -0.014206787687450761,
+      "pred": -0.0003124295300230926,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "winogrande",
+      "step": 113000,
+      "end": 133000,
+      "method": "mixed",
+      "origin": -0.014206787687450761,
+      "y": 0.0031570639305446013,
+      "pred": -0.011357045770980227,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "lambada_openai",
+      "step": 73000,
+      "end": 93000,
+      "method": "persistence",
+      "origin": 0.01921210945080537,
+      "y": 0.028138948185522983,
+      "pred": 0.01921210945080537,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "lambada_openai",
+      "step": 93000,
+      "end": 113000,
+      "method": "persistence",
+      "origin": 0.028138948185522983,
+      "y": -0.008344653599844709,
+      "pred": 0.028138948185522983,
+      "prob": 0.25,
+      "event": true
+    },
+    {
+      "size": "410m",
+      "task": "lambada_openai",
+      "step": 113000,
+      "end": 133000,
+      "method": "persistence",
+      "origin": -0.008344653599844709,
+      "y": 0.00912090044634195,
+      "pred": -0.008344653599844709,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "lambada_openai",
+      "step": 73000,
+      "end": 93000,
+      "method": "historical",
+      "origin": 0.01921210945080537,
+      "y": 0.028138948185522983,
+      "pred": 0.021993660650753616,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "lambada_openai",
+      "step": 93000,
+      "end": 113000,
+      "method": "historical",
+      "origin": 0.028138948185522983,
+      "y": -0.008344653599844709,
+      "pred": 0.03092049938547123,
+      "prob": 0.25,
+      "event": true
+    },
+    {
+      "size": "410m",
+      "task": "lambada_openai",
+      "step": 113000,
+      "end": 133000,
+      "method": "historical",
+      "origin": -0.008344653599844709,
+      "y": 0.00912090044634195,
+      "pred": -0.0055631023998964635,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "lambada_openai",
+      "step": 73000,
+      "end": 93000,
+      "method": "common",
+      "origin": 0.01921210945080537,
+      "y": 0.028138948185522983,
+      "pred": 0.01503536822202391,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "lambada_openai",
+      "step": 93000,
+      "end": 113000,
+      "method": "common",
+      "origin": 0.028138948185522983,
+      "y": -0.008344653599844709,
+      "pred": 0.018456355496735154,
+      "prob": 0.5,
+      "event": true
+    },
+    {
+      "size": "410m",
+      "task": "lambada_openai",
+      "step": 113000,
+      "end": 133000,
+      "method": "common",
+      "origin": -0.008344653599844709,
+      "y": 0.00912090044634195,
+      "pred": -0.013068739143974528,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "lambada_openai",
+      "step": 73000,
+      "end": 93000,
+      "method": "additive",
+      "origin": 0.01921210945080537,
+      "y": 0.028138948185522983,
+      "pred": 0.015156119516691987,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "lambada_openai",
+      "step": 93000,
+      "end": 113000,
+      "method": "additive",
+      "origin": 0.028138948185522983,
+      "y": -0.008344653599844709,
+      "pred": 0.01751329448093989,
+      "prob": 0.75,
+      "event": true
+    },
+    {
+      "size": "410m",
+      "task": "lambada_openai",
+      "step": 113000,
+      "end": 133000,
+      "method": "additive",
+      "origin": -0.008344653599844709,
+      "y": 0.00912090044634195,
+      "pred": -0.012275326242422105,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "lambada_openai",
+      "step": 73000,
+      "end": 93000,
+      "method": "mixed",
+      "origin": 0.01921210945080537,
+      "y": 0.028138948185522983,
+      "pred": 0.00975495659871138,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "410m",
+      "task": "lambada_openai",
+      "step": 93000,
+      "end": 113000,
+      "method": "mixed",
+      "origin": 0.028138948185522983,
+      "y": -0.008344653599844709,
+      "pred": 0.012449595189601027,
+      "prob": 0.75,
+      "event": true
+    },
+    {
+      "size": "410m",
+      "task": "lambada_openai",
+      "step": 113000,
+      "end": 133000,
+      "method": "mixed",
+      "origin": -0.008344653599844709,
+      "y": 0.00912090044634195,
+      "pred": -0.009735099364098278,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_easy",
+      "step": 73000,
+      "end": 93000,
+      "method": "persistence",
+      "origin": 0.002104377104377053,
+      "y": -0.00042087542087543284,
+      "pred": 0.002104377104377053,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_easy",
+      "step": 93000,
+      "end": 113000,
+      "method": "persistence",
+      "origin": -0.00042087542087543284,
+      "y": -0.0033670033670033517,
+      "pred": -0.00042087542087543284,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_easy",
+      "step": 113000,
+      "end": 133000,
+      "method": "persistence",
+      "origin": -0.0033670033670033517,
+      "y": 0.0016835016835017313,
+      "pred": -0.0033670033670033517,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_easy",
+      "step": 73000,
+      "end": 93000,
+      "method": "historical",
+      "origin": 0.002104377104377053,
+      "y": -0.00042087542087543284,
+      "pred": -0.005120650953984331,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_easy",
+      "step": 93000,
+      "end": 113000,
+      "method": "historical",
+      "origin": -0.00042087542087543284,
+      "y": -0.0033670033670033517,
+      "pred": -0.007645903479236817,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_easy",
+      "step": 113000,
+      "end": 133000,
+      "method": "historical",
+      "origin": -0.0033670033670033517,
+      "y": 0.0016835016835017313,
+      "pred": -0.010592031425364735,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_easy",
+      "step": 73000,
+      "end": 93000,
+      "method": "common",
+      "origin": 0.002104377104377053,
+      "y": -0.00042087542087543284,
+      "pred": -0.004129760266542031,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_easy",
+      "step": 93000,
+      "end": 113000,
+      "method": "common",
+      "origin": -0.00042087542087543284,
+      "y": -0.0033670033670033517,
+      "pred": -0.005002128279451469,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_easy",
+      "step": 113000,
+      "end": 133000,
+      "method": "common",
+      "origin": -0.0033670033670033517,
+      "y": 0.0016835016835017313,
+      "pred": -0.005899754999844211,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_easy",
+      "step": 73000,
+      "end": 93000,
+      "method": "additive",
+      "origin": 0.002104377104377053,
+      "y": -0.00042087542087543284,
+      "pred": -0.0040363892815629175,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_easy",
+      "step": 93000,
+      "end": 113000,
+      "method": "additive",
+      "origin": -0.00042087542087543284,
+      "y": -0.0033670033670033517,
+      "pred": -0.004567566454850173,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_easy",
+      "step": 113000,
+      "end": 133000,
+      "method": "additive",
+      "origin": -0.0033670033670033517,
+      "y": 0.0016835016835017313,
+      "pred": -0.005628276355917313,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_easy",
+      "step": 73000,
+      "end": 93000,
+      "method": "mixed",
+      "origin": 0.002104377104377053,
+      "y": -0.00042087542087543284,
+      "pred": -0.015023847932563766,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_easy",
+      "step": 93000,
+      "end": 113000,
+      "method": "mixed",
+      "origin": -0.00042087542087543284,
+      "y": -0.0033670033670033517,
+      "pred": -0.014331410218464524,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_easy",
+      "step": 113000,
+      "end": 133000,
+      "method": "mixed",
+      "origin": -0.0033670033670033517,
+      "y": 0.0016835016835017313,
+      "pred": -0.017246447586602535,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_challenge",
+      "step": 73000,
+      "end": 93000,
+      "method": "persistence",
+      "origin": -0.0017064846416381951,
+      "y": 0.007679180887372017,
+      "pred": -0.0017064846416381951,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_challenge",
+      "step": 93000,
+      "end": 113000,
+      "method": "persistence",
+      "origin": 0.007679180887372017,
+      "y": 0.004266211604095571,
+      "pred": 0.007679180887372017,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_challenge",
+      "step": 113000,
+      "end": 133000,
+      "method": "persistence",
+      "origin": 0.004266211604095571,
+      "y": -0.005119453924914696,
+      "pred": 0.004266211604095571,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_challenge",
+      "step": 73000,
+      "end": 93000,
+      "method": "historical",
+      "origin": -0.0017064846416381951,
+      "y": 0.007679180887372017,
+      "pred": -0.010523321956769027,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_challenge",
+      "step": 93000,
+      "end": 113000,
+      "method": "historical",
+      "origin": 0.007679180887372017,
+      "y": 0.004266211604095571,
+      "pred": -0.0011376564277588153,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_challenge",
+      "step": 113000,
+      "end": 133000,
+      "method": "historical",
+      "origin": 0.004266211604095571,
+      "y": -0.005119453924914696,
+      "pred": -0.004550625711035261,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_challenge",
+      "step": 73000,
+      "end": 93000,
+      "method": "common",
+      "origin": -0.0017064846416381951,
+      "y": 0.007679180887372017,
+      "pred": 0.0015057591113470693,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_challenge",
+      "step": 93000,
+      "end": 113000,
+      "method": "common",
+      "origin": 0.007679180887372017,
+      "y": 0.004266211604095571,
+      "pred": 0.01108599800092584,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_challenge",
+      "step": 113000,
+      "end": 133000,
+      "method": "common",
+      "origin": 0.004266211604095571,
+      "y": -0.005119453924914696,
+      "pred": 0.010574860080138034,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_challenge",
+      "step": 73000,
+      "end": 93000,
+      "method": "additive",
+      "origin": -0.0017064846416381951,
+      "y": 0.007679180887372017,
+      "pred": 0.008509509975577898,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_challenge",
+      "step": 93000,
+      "end": 113000,
+      "method": "additive",
+      "origin": 0.007679180887372017,
+      "y": 0.004266211604095571,
+      "pred": 0.018030153531153267,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_challenge",
+      "step": 113000,
+      "end": 133000,
+      "method": "additive",
+      "origin": 0.004266211604095571,
+      "y": -0.005119453924914696,
+      "pred": 0.017895039706943488,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_challenge",
+      "step": 73000,
+      "end": 93000,
+      "method": "mixed",
+      "origin": -0.0017064846416381951,
+      "y": 0.007679180887372017,
+      "pred": 0.022232061181775745,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_challenge",
+      "step": 93000,
+      "end": 113000,
+      "method": "mixed",
+      "origin": 0.007679180887372017,
+      "y": 0.004266211604095571,
+      "pred": 0.02887915312507726,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "arc_challenge",
+      "step": 113000,
+      "end": 133000,
+      "method": "mixed",
+      "origin": 0.004266211604095571,
+      "y": -0.005119453924914696,
+      "pred": 0.029814442021354158,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "piqa",
+      "step": 73000,
+      "end": 93000,
+      "method": "persistence",
+      "origin": -0.009249183895538526,
+      "y": 0.0016322089227420733,
+      "pred": -0.009249183895538526,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "piqa",
+      "step": 93000,
+      "end": 113000,
+      "method": "persistence",
+      "origin": 0.0016322089227420733,
+      "y": 0.0005440696409140244,
+      "pred": 0.0016322089227420733,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "piqa",
+      "step": 113000,
+      "end": 133000,
+      "method": "persistence",
+      "origin": 0.0005440696409140244,
+      "y": 0.0021762785636560977,
+      "pred": 0.0005440696409140244,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "piqa",
+      "step": 73000,
+      "end": 93000,
+      "method": "historical",
+      "origin": -0.009249183895538526,
+      "y": 0.0016322089227420733,
+      "pred": -0.013239027928908131,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "piqa",
+      "step": 93000,
+      "end": 113000,
+      "method": "historical",
+      "origin": 0.0016322089227420733,
+      "y": 0.0005440696409140244,
+      "pred": -0.0023576351106275317,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "piqa",
+      "step": 113000,
+      "end": 133000,
+      "method": "historical",
+      "origin": 0.0005440696409140244,
+      "y": 0.0021762785636560977,
+      "pred": -0.0034457743924555806,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "piqa",
+      "step": 73000,
+      "end": 93000,
+      "method": "common",
+      "origin": -0.009249183895538526,
+      "y": 0.0016322089227420733,
+      "pred": -0.014408806288760604,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "piqa",
+      "step": 93000,
+      "end": 113000,
+      "method": "common",
+      "origin": 0.0016322089227420733,
+      "y": 0.0005440696409140244,
+      "pred": -0.007541284759963234,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "piqa",
+      "step": 113000,
+      "end": 133000,
+      "method": "common",
+      "origin": 0.0005440696409140244,
+      "y": 0.0021762785636560977,
+      "pred": -0.010498250414468007,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "piqa",
+      "step": 73000,
+      "end": 93000,
+      "method": "additive",
+      "origin": -0.009249183895538526,
+      "y": 0.0016322089227420733,
+      "pred": 0.08557370619850498,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "piqa",
+      "step": 93000,
+      "end": 113000,
+      "method": "additive",
+      "origin": 0.0016322089227420733,
+      "y": 0.0005440696409140244,
+      "pred": 0.07117960711587527,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "piqa",
+      "step": 113000,
+      "end": 133000,
+      "method": "additive",
+      "origin": 0.0005440696409140244,
+      "y": 0.0021762785636560977,
+      "pred": 0.06546261335957466,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "piqa",
+      "step": 73000,
+      "end": 93000,
+      "method": "mixed",
+      "origin": -0.009249183895538526,
+      "y": 0.0016322089227420733,
+      "pred": 0.08196899127655925,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "piqa",
+      "step": 93000,
+      "end": 113000,
+      "method": "mixed",
+      "origin": 0.0016322089227420733,
+      "y": 0.0005440696409140244,
+      "pred": 0.07765573569626139,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "piqa",
+      "step": 113000,
+      "end": 133000,
+      "method": "mixed",
+      "origin": 0.0005440696409140244,
+      "y": 0.0021762785636560977,
+      "pred": 0.07704530820031956,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "sciq",
+      "step": 73000,
+      "end": 93000,
+      "method": "persistence",
+      "origin": -0.0020000000000000018,
+      "y": 0.007000000000000006,
+      "pred": -0.0020000000000000018,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "sciq",
+      "step": 93000,
+      "end": 113000,
+      "method": "persistence",
+      "origin": 0.007000000000000006,
+      "y": -0.006000000000000005,
+      "pred": 0.007000000000000006,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "sciq",
+      "step": 113000,
+      "end": 133000,
+      "method": "persistence",
+      "origin": -0.006000000000000005,
+      "y": 0.0030000000000000027,
+      "pred": -0.006000000000000005,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "sciq",
+      "step": 73000,
+      "end": 93000,
+      "method": "historical",
+      "origin": -0.0020000000000000018,
+      "y": 0.007000000000000006,
+      "pred": 0.009166666666666675,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "sciq",
+      "step": 93000,
+      "end": 113000,
+      "method": "historical",
+      "origin": 0.007000000000000006,
+      "y": -0.006000000000000005,
+      "pred": 0.018166666666666685,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "sciq",
+      "step": 113000,
+      "end": 133000,
+      "method": "historical",
+      "origin": -0.006000000000000005,
+      "y": 0.0030000000000000027,
+      "pred": 0.005166666666666672,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "sciq",
+      "step": 73000,
+      "end": 93000,
+      "method": "common",
+      "origin": -0.0020000000000000018,
+      "y": 0.007000000000000006,
+      "pred": 0.0009431698678486946,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "sciq",
+      "step": 93000,
+      "end": 113000,
+      "method": "common",
+      "origin": 0.007000000000000006,
+      "y": -0.006000000000000005,
+      "pred": 0.00785569318302995,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "sciq",
+      "step": 113000,
+      "end": 133000,
+      "method": "common",
+      "origin": -0.006000000000000005,
+      "y": 0.0030000000000000027,
+      "pred": 0.00024231322994460423,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "sciq",
+      "step": 73000,
+      "end": 93000,
+      "method": "additive",
+      "origin": -0.0020000000000000018,
+      "y": 0.007000000000000006,
+      "pred": -0.0065005609942253625,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "sciq",
+      "step": 93000,
+      "end": 113000,
+      "method": "additive",
+      "origin": 0.007000000000000006,
+      "y": -0.006000000000000005,
+      "pred": 0.0001277672077695663,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "sciq",
+      "step": 113000,
+      "end": 133000,
+      "method": "additive",
+      "origin": -0.006000000000000005,
+      "y": 0.0030000000000000027,
+      "pred": -0.008163417101775863,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "sciq",
+      "step": 73000,
+      "end": 93000,
+      "method": "mixed",
+      "origin": -0.0020000000000000018,
+      "y": 0.007000000000000006,
+      "pred": -0.015118705971480998,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "sciq",
+      "step": 93000,
+      "end": 113000,
+      "method": "mixed",
+      "origin": 0.007000000000000006,
+      "y": -0.006000000000000005,
+      "pred": -0.010339650189189146,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "sciq",
+      "step": 113000,
+      "end": 133000,
+      "method": "mixed",
+      "origin": -0.006000000000000005,
+      "y": 0.0030000000000000027,
+      "pred": -0.01543830571630443,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "winogrande",
+      "step": 73000,
+      "end": 93000,
+      "method": "persistence",
+      "origin": -0.0023677979479085343,
+      "y": -0.008681925808997626,
+      "pred": -0.0023677979479085343,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "winogrande",
+      "step": 93000,
+      "end": 113000,
+      "method": "persistence",
+      "origin": -0.008681925808997626,
+      "y": -0.0007892659826361781,
+      "pred": -0.008681925808997626,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "winogrande",
+      "step": 113000,
+      "end": 133000,
+      "method": "persistence",
+      "origin": -0.0007892659826361781,
+      "y": -0.0047355958958169575,
+      "pred": -0.0007892659826361781,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "winogrande",
+      "step": 73000,
+      "end": 93000,
+      "method": "historical",
+      "origin": -0.0023677979479085343,
+      "y": -0.008681925808997626,
+      "pred": 0.0030255196001051365,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "winogrande",
+      "step": 93000,
+      "end": 113000,
+      "method": "historical",
+      "origin": -0.008681925808997626,
+      "y": -0.0007892659826361781,
+      "pred": -0.003288608260983955,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "winogrande",
+      "step": 113000,
+      "end": 133000,
+      "method": "historical",
+      "origin": -0.0007892659826361781,
+      "y": -0.0047355958958169575,
+      "pred": 0.004604051565377493,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "winogrande",
+      "step": 73000,
+      "end": 93000,
+      "method": "common",
+      "origin": -0.0023677979479085343,
+      "y": -0.008681925808997626,
+      "pred": -0.0040144524753580385,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "winogrande",
+      "step": 93000,
+      "end": 113000,
+      "method": "common",
+      "origin": -0.008681925808997626,
+      "y": -0.0007892659826361781,
+      "pred": -0.010589482452919376,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "winogrande",
+      "step": 113000,
+      "end": 133000,
+      "method": "common",
+      "origin": -0.0007892659826361781,
+      "y": -0.0047355958958169575,
+      "pred": -0.006466083648838803,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "winogrande",
+      "step": 73000,
+      "end": 93000,
+      "method": "additive",
+      "origin": -0.0023677979479085343,
+      "y": -0.008681925808997626,
+      "pred": -0.007206171943469732,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "winogrande",
+      "step": 93000,
+      "end": 113000,
+      "method": "additive",
+      "origin": -0.008681925808997626,
+      "y": -0.0007892659826361781,
+      "pred": -0.01369065301920853,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "winogrande",
+      "step": 113000,
+      "end": 133000,
+      "method": "additive",
+      "origin": -0.0007892659826361781,
+      "y": -0.0047355958958169575,
+      "pred": -0.009802133253009052,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "winogrande",
+      "step": 73000,
+      "end": 93000,
+      "method": "mixed",
+      "origin": -0.0023677979479085343,
+      "y": -0.008681925808997626,
+      "pred": -0.01600212476771926,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "winogrande",
+      "step": 93000,
+      "end": 113000,
+      "method": "mixed",
+      "origin": -0.008681925808997626,
+      "y": -0.0007892659826361781,
+      "pred": -0.020022945765881275,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "winogrande",
+      "step": 113000,
+      "end": 133000,
+      "method": "mixed",
+      "origin": -0.0007892659826361781,
+      "y": -0.0047355958958169575,
+      "pred": -0.018812885110495017,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "lambada_openai",
+      "step": 73000,
+      "end": 93000,
+      "method": "persistence",
+      "origin": -0.002716863962740179,
+      "y": -0.00019406171162428265,
+      "pred": -0.002716863962740179,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "lambada_openai",
+      "step": 93000,
+      "end": 113000,
+      "method": "persistence",
+      "origin": -0.00019406171162428265,
+      "y": 0,
+      "pred": -0.00019406171162428265,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "lambada_openai",
+      "step": 113000,
+      "end": 133000,
+      "method": "persistence",
+      "origin": 0,
+      "y": 0.006792159906850337,
+      "pred": 0,
+      "prob": 0.25,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "lambada_openai",
+      "step": 73000,
+      "end": 93000,
+      "method": "historical",
+      "origin": -0.002716863962740179,
+      "y": -0.00019406171162428265,
+      "pred": 0.007439032278931343,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "lambada_openai",
+      "step": 93000,
+      "end": 113000,
+      "method": "historical",
+      "origin": -0.00019406171162428265,
+      "y": 0,
+      "pred": 0.00996183453004724,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "lambada_openai",
+      "step": 113000,
+      "end": 133000,
+      "method": "historical",
+      "origin": 0,
+      "y": 0.006792159906850337,
+      "pred": 0.010155896241671522,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "lambada_openai",
+      "step": 73000,
+      "end": 93000,
+      "method": "common",
+      "origin": -0.002716863962740179,
+      "y": -0.00019406171162428265,
+      "pred": 0.000054409751299579895,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "lambada_openai",
+      "step": 93000,
+      "end": 113000,
+      "method": "common",
+      "origin": -0.00019406171162428265,
+      "y": 0,
+      "pred": -0.014133927254088388,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "lambada_openai",
+      "step": 113000,
+      "end": 133000,
+      "method": "common",
+      "origin": 0,
+      "y": 0.006792159906850337,
+      "pred": -0.03174878250419039,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "lambada_openai",
+      "step": 73000,
+      "end": 93000,
+      "method": "additive",
+      "origin": -0.002716863962740179,
+      "y": -0.00019406171162428265,
+      "pred": -0.004640324066774547,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "lambada_openai",
+      "step": 93000,
+      "end": 113000,
+      "method": "additive",
+      "origin": -0.00019406171162428265,
+      "y": 0,
+      "pred": -0.007518604314161093,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "lambada_openai",
+      "step": 113000,
+      "end": 133000,
+      "method": "additive",
+      "origin": 0,
+      "y": 0.006792159906850337,
+      "pred": -0.013963042209918659,
+      "prob": 0.5,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "lambada_openai",
+      "step": 73000,
+      "end": 93000,
+      "method": "mixed",
+      "origin": -0.002716863962740179,
+      "y": -0.00019406171162428265,
+      "pred": 0.008485425274844553,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "lambada_openai",
+      "step": 93000,
+      "end": 113000,
+      "method": "mixed",
+      "origin": -0.00019406171162428265,
+      "y": 0,
+      "pred": 0.009170494937458364,
+      "prob": 0.75,
+      "event": false
+    },
+    {
+      "size": "2.8b",
+      "task": "lambada_openai",
+      "step": 113000,
+      "end": 133000,
+      "method": "mixed",
+      "origin": 0,
+      "y": 0.006792159906850337,
+      "pred": 0.0026984973884873597,
+      "prob": 0.75,
+      "event": false
+    }
+  ]
+}
