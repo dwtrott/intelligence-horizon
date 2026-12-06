@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="350" viewBox="0 0 1050 350"><rect width="1050" height="350" fill="white"/><g font-family="Arial,sans-serif" fill="#222" font-size="13">
+<text x="20" y="26" font-size="19" font-weight="bold">Pythia paired corpus contrast: held-out size and late checkpoints</text>
+<text x="20" y="60" font-size="15" font-weight="bold">Point MSE × 1,000</text>
+<text x="20" y="96">persistence</text><rect x="110" y="80" width="73.7713800486882" height="23" fill="#929ba3"/><text x="302" y="96">0.272</text>
+<text x="20" y="139">historical</text><rect x="110" y="123" width="83.74812174522908" height="23" fill="#929ba3"/><text x="302" y="139">0.308</text>
+<text x="20" y="182">common</text><rect x="110" y="166" width="83.60763151643054" height="23" fill="#929ba3"/><text x="302" y="182">0.308</text>
+<text x="20" y="225">additive</text><rect x="110" y="209" width="185" height="23" fill="#929ba3"/><text x="302" y="225">0.681</text>
+<text x="20" y="268">mixed</text><rect x="110" y="252" width="172.2625100338373" height="23" fill="#0072b2"/><text x="302" y="268">0.634</text>
+<text x="370" y="60" font-size="15" font-weight="bold">Event Brier score</text>
+<text x="370" y="96">persistence</text><rect x="460" y="80" width="97.90378006872851" height="23" fill="#929ba3"/><text x="652" y="96">0.178</text>
+<text x="370" y="139">historical</text><rect x="460" y="123" width="103.62542955326461" height="23" fill="#929ba3"/><text x="652" y="139">0.189</text>
+<text x="370" y="182">common</text><rect x="460" y="166" width="138.59106529209623" height="23" fill="#929ba3"/><text x="652" y="182">0.252</text>
+<text x="370" y="225">additive</text><rect x="460" y="209" width="167.83505154639175" height="23" fill="#929ba3"/><text x="652" y="225">0.306</text>
+<text x="370" y="268">mixed</text><rect x="460" y="252" width="185" height="23" fill="#0072b2"/><text x="652" y="268">0.337</text>
+<text x="720" y="60" font-size="15" font-weight="bold">Event log loss</text>
+<text x="720" y="96">persistence</text><rect x="810" y="80" width="112.66151298928443" height="23" fill="#929ba3"/><text x="1002" y="96">0.541</text>
+<text x="720" y="139">historical</text><rect x="810" y="123" width="117.3564143247306" height="23" fill="#929ba3"/><text x="1002" y="139">0.563</text>
+<text x="720" y="182">common</text><rect x="810" y="166" width="146.18157889844525" height="23" fill="#929ba3"/><text x="1002" y="182">0.701</text>
+<text x="720" y="225">additive</text><rect x="810" y="209" width="170.71414470801244" height="23" fill="#929ba3"/><text x="1002" y="225">0.819</text>
+<text x="720" y="268">mixed</text><rect x="810" y="252" width="185" height="23" fill="#0072b2"/><text x="1002" y="268">0.888</text>
+<text x="20" y="330">54 paired contrast targets, three size clusters; lower is better. Event: absolute contrast change ≥ 0.02.</text></g></svg>
