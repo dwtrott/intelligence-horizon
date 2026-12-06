@@ -1,0 +1,109 @@
+{
+  "seed_order": [
+    75,
+    76,
+    77,
+    80,
+    81
+  ],
+  "selected": [
+    {
+      "eta": 0.00001,
+      "rank_counts": {
+        "4": 50,
+        "8": 10
+      },
+      "rank_lower_bound_counts": {
+        "2": 12,
+        "3": 48
+      },
+      "wrong_by_repeat": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "wrong_after_exclusion": [
+        3,
+        3,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "eta": 0.0001,
+      "rank_counts": {
+        "2": 2,
+        "4": 50,
+        "8": 8
+      },
+      "rank_lower_bound_counts": {
+        "2": 24,
+        "3": 36
+      },
+      "wrong_by_repeat": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        3,
+        0,
+        1,
+        0
+      ],
+      "wrong_after_exclusion": [
+        5,
+        7,
+        1,
+        5,
+        3
+      ]
+    },
+    {
+      "eta": 0.001,
+      "rank_counts": {
+        "4": 60
+      },
+      "rank_lower_bound_counts": {
+        "1": 48,
+        "2": 12
+      },
+      "wrong_by_repeat": [
+        1,
+        4,
+        1,
+        4,
+        3,
+        5,
+        4,
+        2,
+        1,
+        1,
+        4,
+        3
+      ],
+      "wrong_after_exclusion": [
+        10,
+        33,
+        14,
+        30,
+        12
+      ]
+    }
+  ],
+  "results_sha256": "65702bd91fc2ae51cb2a53a83ba61aaf2ab82e3442a427bba27c88cd712ee6fd",
+  "note": "Repeats condition on five fixed networks and input sequences. Each repeat has 810 gain decisions; each exclusion has 5832 decisions per noise. Not independent population confidence intervals."
+}
