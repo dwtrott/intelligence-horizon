@@ -1,0 +1,7 @@
+{
+  "maxResidual": 1.1102230246251565e-16,
+  "stableSupercritical": true,
+  "unstableSubcritical": true,
+  "complexPairs": 16,
+  "reproduced": true
+}
