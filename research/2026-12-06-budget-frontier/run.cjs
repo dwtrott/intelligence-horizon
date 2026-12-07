@@ -20,18 +20,22 @@ function analyze(scores,metadata){
     const q=pairs.filter(p=>p[proxy]>=floor&&p[proxy]<=cap);
     budgets.push({proxy,cap,floor,...summarize(q),byCorpus:Object.fromEntries(corpora.map(c=>[c,summarize(q.filter(p=>p.corpus===c))]))});
   }
-  function select(pairs,t,corpus){
-    const eligible=pairs.filter(p=>p.corpus===corpus&&p.computeRatio>=.8&&p.computeRatio<=1.05);
+  function select(pairs,t,corpus,proxy='computeRatio'){
+    const eligible=pairs.filter(p=>p.corpus===corpus&&p[proxy]>=.8&&p[proxy]<=1.05);
     const devIdx=tasks.map((x,i)=>family(x)!==t?i:-1).filter(i=>i>=0);
     if(!eligible.length)return {corpus,held:t,candidates:0};
     const scored=eligible.map(p=>({p,dev:mean(devIdx.map(i=>p.diff[i]))})).sort((a,b)=>b.dev-a.dev||a.p.small.localeCompare(b.p.small)||a.p.large.localeCompare(b.p.large));
     const {p,dev}=scored[0];return {corpus,held:t,candidates:eligible.length,small:p.small,large:p.large,computeRatio:p.computeRatio,paramRatio:p.paramRatio,devGain:dev,testGain:p.byFamily[t]};
   }
   const held=corpora.flatMap(c=>families.map(t=>select(pairs,t,c)));
+  // Post-hoc sensitivity after the predeclared total-parameter near-match set was empty.
+  const heldNonembed=corpora.flatMap(c=>families.map(t=>select(pairs,t,c,'nonembedComputeRatio')));
+  const audit=heldNonembed.map(h=>{const mutated=pairs.map(p=>({...p,diff:p.diff.map((v,i)=>family(tasks[i])===h.held?42:v),byFamily:{...p.byFamily,[h.held]:42}}));const q=select(mutated,h.held,h.corpus,'nonembedComputeRatio');return {corpus:h.corpus,held:h.held,candidates:h.candidates,unchanged:q.small===h.small&&q.large===h.large&&q.devGain===h.devGain};});
+  if(audit.some(a=>!a.unchanged))throw Error('held-family mutation failure');
   const strict=pairs.filter(p=>p.computeRatio<=1),near=pairs.filter(p=>p.computeRatio>=.8&&p.computeRatio<=1.05);
   const sensitivity=Object.fromEntries(corpora.map(c=>[c,{strict:summarize(strict.filter(p=>p.corpus!==c)),near:summarize(near.filter(p=>p.corpus!==c))}]));
   const rowSummary=rows.map(({c,a,m,params,nonembed,tokens,mean,sha,evalSha,seed})=>({c,a,m,params,nonembed,tokens,mean,sha,evalSha,seed}));
-  return {tasks,families:Object.fromEntries(families.map(f=>[f,tasks.filter(t=>family(t)===f).length])),rows:rowSummary,pairs,budgets,held,sensitivity};
+  return {tasks,families:Object.fromEntries(families.map(f=>[f,tasks.filter(t=>family(t)===f).length])),rows:rowSummary,pairs,budgets,held,heldNonembed,audit,sensitivity};
 }
 function render(r){
  const esc=x=>String(x).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
@@ -41,21 +45,22 @@ function render(r){
  const line=(x,y,x2,y2,stroke="#b4b4b4",dash="")=>parts.push(`<line x1="${x}" y1="${y}" x2="${x2}" y2="${y2}" stroke="${stroke}" ${dash?`stroke-dasharray="${dash}"`:""}/>`);
  const txt=(x,y,s,extra="")=>parts.push(`<text x="${x}" y="${y}" ${extra}>${esc(s)}</text>`);
  const p1={x:80,y:95,w:440,h:375},p2={x:650,y:95,w:405,h:375};
- const vals=r.pairs.filter(p=>p.computeRatio<=1.15&&p.computeRatio>=.01);
+ const vals=r.pairs.filter(p=>p.computeRatio<=1.15);
  const ylo=Math.min(-.02,...vals.map(p=>p.gain)),yhi=Math.max(.02,...vals.map(p=>p.gain));
- const X=v=>p1.x+(Math.log10(v)+2)/(Math.log10(1.15)+2)*p1.w,Y=v=>p1.y+(yhi-v)/(yhi-ylo)*p1.h;
+ const minLog=Math.floor(Math.log10(Math.min(...vals.map(p=>p.computeRatio))));
+ const X=v=>p1.x+(Math.log10(v)-minLog)/(Math.log10(1.15)-minLog)*p1.w,Y=v=>p1.y+(yhi-v)/(yhi-ylo)*p1.h;
  txt(p1.x,75,"A  All eligible smaller–larger pairs","font-weight='bold' font-size='16'");
- for(const v of [.01,.03,.1,.3,1]){line(X(v),p1.y,X(v),p1.y+p1.h);txt(X(v),p1.y+p1.h+20,v,"text-anchor='middle'");}
+ for(const v of Array.from({length:1-minLog},(_,i)=>10**(minLog+i))){line(X(v),p1.y,X(v),p1.y+p1.h);txt(X(v),p1.y+p1.h+20,v,"text-anchor='middle'");}
  for(let i=0;i<=5;i++){const v=ylo+(yhi-ylo)*i/5;line(p1.x,Y(v),p1.x+p1.w,Y(v));txt(p1.x-9,Y(v)+4,(100*v).toFixed(1),"text-anchor='end'");}
  line(p1.x,Y(0),p1.x+p1.w,Y(0),"#222","5 4");line(X(1),p1.y,X(1),p1.y+p1.h,"#222","5 4");
  for(const p of vals)parts.push(`<circle cx="${X(p.computeRatio)}" cy="${Y(p.gain)}" r="3.4" fill="${col(p.corpus)}" opacity=".65"/>`);
  txt(p1.x+p1.w/2,520,"Smaller / larger estimated training compute (log scale)","text-anchor='middle'");txt(20,282,"Mean task gain (percentage points)","transform='rotate(-90 20 282)' text-anchor='middle'");
- txt(p2.x,75,"B  Leave-task-family-out selection","font-weight='bold' font-size='16'");
- const chosen=r.held.filter(v=>v.candidates>0),max=Math.max(.001,...chosen.flatMap(v=>[Math.abs(v.devGain),Math.abs(v.testGain)]))*1.1;
+ txt(p2.x,75,"B  Exploratory nonembedding-proxy selection","font-weight='bold' font-size='16'");
+ const chosen=r.heldNonembed.filter(v=>v.candidates>0),max=Math.max(.001,...chosen.flatMap(v=>[Math.abs(v.devGain),Math.abs(v.testGain)]))*1.1;
  const YY=v=>p2.y+p2.h/2-v/max*p2.h/2;line(p2.x,YY(0),p2.x+p2.w,YY(0),"#222");
  for(const v of [-max,-max/2,0,max/2,max]){line(p2.x,YY(v),p2.x+p2.w,YY(v));txt(p2.x-8,YY(v)+4,(v*100).toFixed(2),"text-anchor='end'");}
  chosen.forEach((p,i)=>{const x=p2.x+(i+.5)*p2.w/chosen.length;for(const [j,v] of [p.devGain,p.testGain].entries())parts.push(`<rect x="${x-13+j*14}" y="${Math.min(YY(0),YY(v))}" width="12" height="${Math.abs(YY(v)-YY(0))}" fill="${j?"#0072B2":"#999"}"/>`);txt(x,490,`${corp.indexOf(p.corpus)+1}:${p.held==="agi_eval"?"A":p.held==="bigbench"?"B":"O"}`,"text-anchor='middle' font-size='11'");});
- txt(p2.x,518,"Grey: development  •  Blue: held-out");txt(p2.x,540,"A: AGI Eval, B: BIG-bench, O: other");
+ txt(p2.x,518,"Grey: development  •  Blue: held-out");txt(p2.x,540,"Primary total-parameter near-match set: empty");
  corp.forEach((c,i)=>{parts.push(`<circle cx="${80+i*156}" cy="547" r="5" fill="${col(c)}"/>`);txt(90+i*156,551,`${i+1}: ${c}`,"font-size='11'");});
  parts.push("</svg>");return parts.join("\n")+"\n";
 }
