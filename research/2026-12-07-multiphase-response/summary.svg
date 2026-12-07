@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620"><rect width="960" height="620" fill="white"/><g font-family="Arial,sans-serif" fill="#222"><text x="30" y="32" font-size="21" font-weight="bold">Nonlinear multi-phase response compactification</text><text x="30" y="52" font-size="13">30 stratified splits per dataset; held-out balanced accuracy and signed Jacobian error</text>
+<text x="25" y="85" font-size="16" font-weight="bold">iris</text>
+<text x="25" y="110" font-size="12">Final balanced accuracy</text>
+<text x="25" y="136" font-size="12">dense</text><rect x="125" y="124" width="253.19999999999996" height="17" fill="#737373"/><text x="384.19999999999993" y="137" font-size="11">93.78%</text>
+<text x="25" y="163" font-size="12">scratch</text><rect x="125" y="151" width="251.99999999999994" height="17" fill="#999999"/><text x="382.99999999999994" y="164" font-size="11">93.33%</text>
+<text x="25" y="190" font-size="12">random</text><rect x="125" y="178" width="256.4999999999999" height="17" fill="#999999"/><text x="387.4999999999999" y="191" font-size="11">95.00%</text>
+<text x="25" y="217" font-size="12">magnitude</text><rect x="125" y="205" width="258.2999999999999" height="17" fill="#999999"/><text x="389.2999999999999" y="218" font-size="11">95.67%</text>
+<text x="25" y="244" font-size="12">logit</text><rect x="125" y="232" width="257.69999999999993" height="17" fill="#D55E00"/><text x="388.69999999999993" y="245" font-size="11">95.44%</text>
+<text x="25" y="271" font-size="12">jacobian</text><rect x="125" y="259" width="257.0999999999999" height="17" fill="#009E73"/><text x="388.0999999999999" y="272" font-size="11">95.22%</text>
+<text x="25" y="298" font-size="12">multiphase</text><rect x="125" y="286" width="257.3999999999999" height="17" fill="#0072B2"/><text x="388.3999999999999" y="299" font-size="11">95.33%</text>
+<text x="25" y="350" font-size="12">Post-sleep Jacobian RMSE</text>
+<text x="25" y="376" font-size="12">dense</text><rect x="125" y="364" width="0" height="17" fill="#737373"/><text x="131" y="377" font-size="11">0.0000</text>
+<text x="25" y="403" font-size="12">scratch</text><rect x="125" y="391" width="270" height="17" fill="#999999"/><text x="401" y="404" font-size="11">0.2943</text>
+<text x="25" y="430" font-size="12">random</text><rect x="125" y="418" width="176.09065049278905" height="17" fill="#999999"/><text x="307.09065049278905" y="431" font-size="11">0.1920</text>
+<text x="25" y="457" font-size="12">magnitude</text><rect x="125" y="445" width="150.28794095898428" height="17" fill="#999999"/><text x="281.2879409589843" y="458" font-size="11">0.1638</text>
+<text x="25" y="484" font-size="12">logit</text><rect x="125" y="472" width="102.38296161987796" height="17" fill="#D55E00"/><text x="233.38296161987796" y="485" font-size="11">0.1116</text>
+<text x="25" y="511" font-size="12">jacobian</text><rect x="125" y="499" width="82.01049417403254" height="17" fill="#009E73"/><text x="213.01049417403254" y="512" font-size="11">0.0894</text>
+<text x="25" y="538" font-size="12">multiphase</text><rect x="125" y="526" width="82.03437832156902" height="17" fill="#0072B2"/><text x="213.03437832156902" y="539" font-size="11">0.0894</text>
+<text x="500" y="85" font-size="16" font-weight="bold">wine</text>
+<text x="500" y="110" font-size="12">Final balanced accuracy</text>
+<text x="500" y="136" font-size="12">dense</text><rect x="600" y="124" width="264.65584415584414" height="17" fill="#737373"/><text x="870.6558441558441" y="137" font-size="11">98.02%</text>
+<text x="500" y="163" font-size="12">scratch</text><rect x="600" y="151" width="265.025974025974" height="17" fill="#999999"/><text x="871.0259740259739" y="164" font-size="11">98.16%</text>
+<text x="500" y="190" font-size="12">random</text><rect x="600" y="178" width="264.4199134199133" height="17" fill="#999999"/><text x="870.4199134199133" y="191" font-size="11">97.93%</text>
+<text x="500" y="217" font-size="12">magnitude</text><rect x="600" y="205" width="264.9285714285714" height="17" fill="#999999"/><text x="870.9285714285713" y="218" font-size="11">98.12%</text>
+<text x="500" y="244" font-size="12">logit</text><rect x="600" y="232" width="265.14285714285717" height="17" fill="#D55E00"/><text x="871.1428571428571" y="245" font-size="11">98.20%</text>
+<text x="500" y="271" font-size="12">jacobian</text><rect x="600" y="259" width="264.87012987012986" height="17" fill="#009E73"/><text x="870.8701298701299" y="272" font-size="11">98.10%</text>
+<text x="500" y="298" font-size="12">multiphase</text><rect x="600" y="286" width="265.29870129870125" height="17" fill="#0072B2"/><text x="871.2987012987012" y="299" font-size="11">98.26%</text>
+<text x="500" y="350" font-size="12">Post-sleep Jacobian RMSE</text>
+<text x="500" y="376" font-size="12">dense</text><rect x="600" y="364" width="0" height="17" fill="#737373"/><text x="606" y="377" font-size="11">0.0000</text>
+<text x="500" y="403" font-size="12">scratch</text><rect x="600" y="391" width="237.19790527490602" height="17" fill="#999999"/><text x="843.197905274906" y="404" font-size="11">0.1718</text>
+<text x="500" y="430" font-size="12">random</text><rect x="600" y="418" width="270" height="17" fill="#999999"/><text x="876" y="431" font-size="11">0.1956</text>
+<text x="500" y="457" font-size="12">magnitude</text><rect x="600" y="445" width="175.29736058773727" height="17" fill="#999999"/><text x="781.2973605877373" y="458" font-size="11">0.1270</text>
+<text x="500" y="484" font-size="12">logit</text><rect x="600" y="472" width="153.67757529253683" height="17" fill="#D55E00"/><text x="759.6775752925369" y="485" font-size="11">0.1113</text>
+<text x="500" y="511" font-size="12">jacobian</text><rect x="600" y="499" width="146.86772067071738" height="17" fill="#009E73"/><text x="752.8677206707174" y="512" font-size="11">0.1064</text>
+<text x="500" y="538" font-size="12">multiphase</text><rect x="600" y="526" width="150.03038427543024" height="17" fill="#0072B2"/><text x="756.0303842754303" y="539" font-size="11">0.1087</text>
+<text x="30" y="600" font-size="12">Repeated splits share observations; no independent population inference or measured hardware savings.</text></g></svg>
