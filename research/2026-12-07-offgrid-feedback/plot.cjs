@@ -1,0 +1,12 @@
+function plot(a){
+ const methods=["common","one","two","fir2","fir6","fir32","fir64"], names=["No memory","One state","Two states","FIR2","FIR6","FIR32","FIR64"], regimes=["iid","block","critical"], colors=["#2369a3","#cb6b32","#38845d"];
+ let p=['<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="570" viewBox="0 0 1100 570" font-family="Arial,sans-serif" fill="#20252c"><rect width="1100" height="570" fill="white"/><text x="30" y="35" font-size="24" font-weight="bold">Off-grid nonlinear feedback: held-out simulation and real forecasts</text><text x="30" y="72" font-size="17" font-weight="bold">A. Autonomous synthetic trajectory RMSE (log scale)</text><text x="620" y="72" font-size="17" font-weight="bold">B. Real Pythia event log loss</text>'];
+ const xx=i=>95+i*72, yy=v=>400-(Math.log10(v)+4)*76;
+ for(let i=-4;i<=0;i++){let y=yy(10**i);p.push('<line x1="68" y1="'+y+'" x2="570" y2="'+y+'" stroke="#d8dce2"/><text x="60" y="'+(y+4)+'" font-size="12" text-anchor="end">'+(10**i).toFixed(-i)+'</text>')}
+ methods.forEach((k,i)=>{regimes.forEach((r,j)=>{let y=yy(a.syn.summary[r].models[k].rmse);p.push('<circle cx="'+(xx(i)+(j-1)*10)+'" cy="'+y+'" r="4.5" fill="'+colors[j]+'"/>')});p.push('<text x="'+xx(i)+'" y="421" font-size="11" text-anchor="middle">'+names[i]+'</text>')});
+ regimes.forEach((r,j)=>p.push('<circle cx="'+(95+j*140)+'" cy="452" r="5" fill="'+colors[j]+'"/><text x="'+(105+j*140)+'" y="456" font-size="12">'+r+'</text>'));
+ const keys=["persistence","historicalMean","common","ownRec","crossRec","crossDevRec"], labels=["Persistence","Historical mean","Common driver","Own recurrence","Aggregate cross","Task deviations"];
+ keys.forEach((k,i)=>{let y=103+i*51,v=a.real.pooled[k].log; p.push('<text x="620" y="'+(y+15)+'" font-size="13">'+labels[i]+'</text><rect x="760" y="'+y+'" width="'+(v/.65*260)+'" height="23" fill="'+(k==="crossDevRec"?"#cb6b32":k==="persistence"?"#2369a3":"#8a99a8")+'"/><text x="'+(766+v/.65*260)+'" y="'+(y+16)+'" font-size="12">'+v.toFixed(4)+'</text>')});
+ p.push('<text x="620" y="425" font-size="12">168 held-out targets; 19 events; lower is better.</text><text x="30" y="504" font-size="13">Synthetic: 16 trajectories per regime, 160 steps; known future driver, no teacher forcing on test.</text><text x="30" y="528" font-size="13">Real: reused Pythia panel, held-out model sizes and chronological training; descriptive comparison.</text><text x="30" y="552" font-size="12">No empirical LLM bifurcation or hardware speedup is inferred.</text></svg>');return p.join("\n");
+}
+module.exports={plot};
