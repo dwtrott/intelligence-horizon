@@ -1,0 +1,92 @@
+{
+  "sourceBlob": "0163346eb9b2e382dafdfcf2bfed89aabde41609",
+  "inputBlob": "977f2a8374f75eb4237a32779307732c2896b98b",
+  "repeatIdentical": true,
+  "mutation": [
+    {
+      "s": "70m",
+      "t": 93000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "160m",
+      "t": 93000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "410m",
+      "t": 93000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "1.4b",
+      "t": 93000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "2.8b",
+      "t": 93000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "6.9b",
+      "t": 93000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "12b",
+      "t": 93000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "70m",
+      "t": 113000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "160m",
+      "t": 113000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "410m",
+      "t": 113000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "1.4b",
+      "t": 113000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "2.8b",
+      "t": 113000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "6.9b",
+      "t": 113000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "12b",
+      "t": 113000,
+      "changed": 12,
+      "same": true
+    }
+  ],
+  "execution": "Two executions of fetched source core in JS isolate; Node CLI and SVG visual rendering not separately checked"
+}
