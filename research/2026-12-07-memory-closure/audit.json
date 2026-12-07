@@ -1,0 +1,93 @@
+{
+  "sourceBlob": "c978ca107e02f39992b856c1ffd53f05dcdd5296",
+  "inputBlob": "977f2a8374f75eb4237a32779307732c2896b98b",
+  "repeatIdentical": true,
+  "rawTargetMutation": [
+    {
+      "s": "70m",
+      "t": 93000,
+      "unchanged": true,
+      "changed": 12
+    },
+    {
+      "s": "160m",
+      "t": 93000,
+      "unchanged": true,
+      "changed": 12
+    },
+    {
+      "s": "410m",
+      "t": 93000,
+      "unchanged": true,
+      "changed": 12
+    },
+    {
+      "s": "1.4b",
+      "t": 93000,
+      "unchanged": true,
+      "changed": 12
+    },
+    {
+      "s": "2.8b",
+      "t": 93000,
+      "unchanged": true,
+      "changed": 12
+    },
+    {
+      "s": "6.9b",
+      "t": 93000,
+      "unchanged": true,
+      "changed": 12
+    },
+    {
+      "s": "12b",
+      "t": 93000,
+      "unchanged": true,
+      "changed": 12
+    },
+    {
+      "s": "70m",
+      "t": 113000,
+      "unchanged": true,
+      "changed": 12
+    },
+    {
+      "s": "160m",
+      "t": 113000,
+      "unchanged": true,
+      "changed": 12
+    },
+    {
+      "s": "410m",
+      "t": 113000,
+      "unchanged": true,
+      "changed": 12
+    },
+    {
+      "s": "1.4b",
+      "t": 113000,
+      "unchanged": true,
+      "changed": 12
+    },
+    {
+      "s": "2.8b",
+      "t": 113000,
+      "unchanged": true,
+      "changed": 12
+    },
+    {
+      "s": "6.9b",
+      "t": 113000,
+      "unchanged": true,
+      "changed": 12
+    },
+    {
+      "s": "12b",
+      "t": 113000,
+      "unchanged": true,
+      "changed": 12
+    }
+  ],
+  "simulationMaxBoundViolation": 5.551115123125783e-17,
+  "execution": "fetched JavaScript core in isolate; standalone Node CLI not separately executed"
+}
