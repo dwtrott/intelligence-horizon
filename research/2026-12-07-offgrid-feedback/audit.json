@@ -1,0 +1,102 @@
+{
+  "inputBlob": "977f2a8374f75eb4237a32779307732c2896b98b",
+  "sourceBlobs": [
+    "a09a656717d437818de96ad2a3bcd2aaa0f630ee",
+    "8a8b1ac625318c5ce9e3cce16ab479117d6bcbb0",
+    "47848fa2ff4b7239ff04043264397428feb11b7d",
+    "7e15a691693628d4377a5bdf37270538bd5a9423"
+  ],
+  "archiveBlob": "e8437870cbf2d827ac90e92e6b18a9fc7943ecf4",
+  "figureBlob": "44122474fccc2da158988164926d9122bb1a2dd9",
+  "stabilityBlob": "167ba78bb48ea4789dddff3d39ea4f7e8cee4e85",
+  "resultsIdentical": true,
+  "svgIdentical": true,
+  "stabilityIdentical": true,
+  "realTargetMutations": [
+    {
+      "s": "70m",
+      "t": 93000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "160m",
+      "t": 93000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "410m",
+      "t": 93000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "1.4b",
+      "t": 93000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "2.8b",
+      "t": 93000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "6.9b",
+      "t": 93000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "12b",
+      "t": 93000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "70m",
+      "t": 113000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "160m",
+      "t": 113000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "410m",
+      "t": 113000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "1.4b",
+      "t": 113000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "2.8b",
+      "t": 113000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "6.9b",
+      "t": 113000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "12b",
+      "t": 113000,
+      "changed": 12,
+      "same": true
+    }
+  ],
+  "execution": "Refetched JS cores executed in isolated JS runtime. No standalone Node wrapper or visual SVG render checked. Synthetic test rollouts use only initial x and known driver; source inspection, no separate mutation audit."
+}
