@@ -1,0 +1,3 @@
+function circleChecks(o){const circles={};for(const [name,m] of Object.entries(o.models)){circles[name]=m.families.filter(r=>r.offset>0).map(r=>{const {lam,g}=r.n,L=lam[0]**2+lam[1]**2,d=lam[0]*g[0]+lam[1]*g[1],A=g[0]**2+g[1]**2,s=(L-1)/(-d+Math.sqrt(d*d-A*(L-1)));return {offset:r.offset,radius:Math.sqrt(s),radialSquaredMultiplier:1+2*s*(d+A*s),angle:Math.atan2(lam[1]+g[1]*s,lam[0]+g[0]*s)}})}return circles;}
+if(require.main===module){const fs=require('fs'),p=require('path'),o=JSON.parse(fs.readFileSync(p.join(__dirname,'results.json'),'utf8'));fs.writeFileSync(p.join(__dirname,'circle-check.json'),JSON.stringify(circleChecks(o),null,2)+'\n');}
+module.exports={circleChecks};
