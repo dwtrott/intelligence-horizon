@@ -1,0 +1,14 @@
+{
+  "sourceCommit": "9df382750e692954b4585679e29e30f7116809f7",
+  "refetchedSourceExecuted": true,
+  "resultsExact": true,
+  "figureExact": true,
+  "standaloneNodeCLI": false,
+  "visualRendering": false,
+  "intervalArithmetic": false,
+  "stressCount": 1600,
+  "stressViolations": 0,
+  "trajectoryCount": 2304,
+  "validChecks": 182784,
+  "violations": 0
+}
