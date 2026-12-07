@@ -1,0 +1,26 @@
+{
+  "sourceCommit": "fdcd78b0177beac248343c5d010d48f262850878",
+  "resultsExact": true,
+  "svgExact": true,
+  "checks": {
+    "teacher": {
+      "directions": 256,
+      "basisResidual": 2.769977119593491e-15,
+      "normalFormResidual": 1.1968204205459188e-13,
+      "thirdOrderGraphDefect": true,
+      "secondOrderZeroDefect": true,
+      "thirdOrderMapCorrection": true
+    },
+    "learned": {
+      "directions": 256,
+      "basisResidual": 2.8170120326241407e-15,
+      "normalFormResidual": 1.4471757125988916e-13,
+      "thirdOrderGraphDefect": true,
+      "secondOrderZeroDefect": true,
+      "thirdOrderMapCorrection": true
+    }
+  },
+  "execution": "Refetched immutable CommonJS exported functions evaluated in JS isolate; CLI not separately run",
+  "plotVisualRendering": false,
+  "paidCompute": 0
+}
