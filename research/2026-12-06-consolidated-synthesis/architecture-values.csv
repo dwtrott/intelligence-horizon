@@ -1,0 +1,5 @@
+model,accuracy_percent,pulse_mse,trainable_parameters,estimated_macs
+Projected paired,93.4259,0.185923,690,4496
+Projected odd,94.2593,0.233128,690,4496
+Width12 paired,86.2037,0.651261,394,1896
+Width12 odd,88.2407,0.734636,394,1896
