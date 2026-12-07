@@ -1,0 +1,29 @@
+{
+  "ref": "3b047ab05bd334c9d6b7057bb7bdc3daddd308ae",
+  "exactJSON": true,
+  "exactSVG": true,
+  "checks": {
+    "teacher": {
+      "leftPositive": true,
+      "rightNegative": true,
+      "strictDerivative": true,
+      "stableThird": true,
+      "nonresonant": true,
+      "positiveMuSlope": true,
+      "negativeLyapunov": true,
+      "stableScalar": true
+    },
+    "learned": {
+      "leftPositive": true,
+      "rightNegative": true,
+      "strictDerivative": true,
+      "stableThird": true,
+      "nonresonant": true,
+      "positiveMuSlope": true,
+      "negativeLyapunov": true,
+      "stableScalar": true
+    }
+  },
+  "execution": "Refetched numerical and plot functions executed in JavaScript; standalone Node wrapper not exercised. Plot text generated and byte-checked, not visually rendered.",
+  "paidCompute": 0
+}
