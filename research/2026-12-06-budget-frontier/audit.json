@@ -1,0 +1,72 @@
+{
+  "verifiedParent": "075de01b87707f686f08b66b497698eb9d31abd9",
+  "scoreRows": 48,
+  "metadataRows": 48,
+  "uniqueMetadataBlobs": 48,
+  "pairs": 288,
+  "resultsIdentical": true,
+  "svgIdentical": true,
+  "resultsBlob": "8919a2bdb08d71c48bebe0d5e23663e9c35d924c",
+  "svgBlob": "b6f9e246cff088f388b09ee9d8f27637b3c3f87d",
+  "primaryHeldOutCandidates": 0,
+  "exploratoryMutation": [
+    {
+      "corpus": "c4_original",
+      "held": "agi_eval",
+      "candidates": 3,
+      "unchanged": true
+    },
+    {
+      "corpus": "c4_original",
+      "held": "bigbench",
+      "candidates": 3,
+      "unchanged": true
+    },
+    {
+      "corpus": "c4_original",
+      "held": "other",
+      "candidates": 3,
+      "unchanged": true
+    },
+    {
+      "corpus": "rpj",
+      "held": "agi_eval",
+      "candidates": 3,
+      "unchanged": true
+    },
+    {
+      "corpus": "rpj",
+      "held": "bigbench",
+      "candidates": 3,
+      "unchanged": true
+    },
+    {
+      "corpus": "rpj",
+      "held": "other",
+      "candidates": 3,
+      "unchanged": true
+    },
+    {
+      "corpus": "rw_original",
+      "held": "agi_eval",
+      "candidates": 3,
+      "unchanged": true
+    },
+    {
+      "corpus": "rw_original",
+      "held": "bigbench",
+      "candidates": 3,
+      "unchanged": true
+    },
+    {
+      "corpus": "rw_original",
+      "held": "other",
+      "candidates": 3,
+      "unchanged": true
+    }
+  ],
+  "standaloneNodeWrapperExecuted": false,
+  "svgRenderedVisually": false,
+  "protocolBlob": "74d6f0a63a9d7cac20e221bd217758923e58ae75",
+  "mathNoteBlob": "b5f1ba8db33c38b8b019aa5bf1f26e8f13692145"
+}
