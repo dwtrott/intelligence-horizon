@@ -1,0 +1,8500 @@
+{
+  "source": "03a79b2bd83849893d46d9cd6d6e0385c2b3c2bc",
+  "margin": 0.01,
+  "steps": 200,
+  "trajectoryCount": 512,
+  "checks": {
+    "uniform": 40016,
+    "local": 84323,
+    "signed": 95537
+  },
+  "violations": {
+    "uniform": 0,
+    "local": 0,
+    "signed": 0
+  },
+  "groups": [
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.005,
+      "uniformRadius": 0.01,
+      "median": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "stats": [
+        {
+          "h": 1,
+          "actual": 1.743859771975052e-8,
+          "uniform": 4.6975674710154067e-7,
+          "local": 1.743859771975052e-8,
+          "signed": 1.743859771975052e-8,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 10,
+          "actual": 2.0420733242855292e-7,
+          "uniform": 0.0000050713020840253225,
+          "local": 2.0566631972430685e-7,
+          "signed": 2.042074037641496e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 25,
+          "actual": 3.8638018801662105e-7,
+          "uniform": 0.000014464206470018453,
+          "local": 4.2332603857328973e-7,
+          "signed": 3.8638101159981305e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 50,
+          "actual": 5.912653467654668e-7,
+          "uniform": 0.000036453130803274406,
+          "local": 8.068591239163179e-7,
+          "signed": 5.912709179713944e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 100,
+          "actual": 6.488743233273953e-7,
+          "uniform": 0.00012069996276057595,
+          "local": 0.000001549179865051852,
+          "signed": 6.488820941961458e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 200,
+          "actual": 4.803011227131757e-7,
+          "uniform": 0.0007653805980863534,
+          "local": 0.000003121009993805326,
+          "signed": 4.803324807650315e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        }
+      ]
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.01,
+      "uniformRadius": 0.01,
+      "median": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "stats": [
+        {
+          "h": 1,
+          "actual": 2.90792273613038e-7,
+          "uniform": 4.6975674710154067e-7,
+          "local": 2.90792273613038e-7,
+          "signed": 2.90792273613038e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 10,
+          "actual": 0.000003376246550927117,
+          "uniform": 0.0000050713020840253225,
+          "local": 0.0000034264464001178207,
+          "signed": 0.0000033762684686276994,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 25,
+          "actual": 0.000006564741376475205,
+          "uniform": 0.000014464206470018453,
+          "local": 0.000007023677162525026,
+          "signed": 0.000006564997721823424,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 50,
+          "actual": 0.000010134236097031179,
+          "uniform": 0.000036453130803274406,
+          "local": 0.000013717306135327125,
+          "signed": 0.000010136053301781672,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 100,
+          "actual": 0.000010897028391995344,
+          "uniform": 0.00012069996276057595,
+          "local": 0.00002691394863125912,
+          "signed": 0.000010899479438292301,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 200,
+          "actual": 0.000008111016898381429,
+          "uniform": 0.0007653805980863534,
+          "local": 0.000056361705992718514,
+          "signed": 0.000008119746924160173,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        }
+      ]
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.025,
+      "uniformRadius": 0.025,
+      "median": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "stats": [
+        {
+          "h": 1,
+          "actual": 0.000013080148012719042,
+          "uniform": 0.000021248318505027878,
+          "local": 0.000013080148012719042,
+          "signed": 0.000013080148012719042,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 10,
+          "actual": 0.00014285360091045485,
+          "uniform": 0.0002563517325137152,
+          "local": 0.00014889120776773613,
+          "signed": 0.00014290880525316942,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 25,
+          "actual": 0.00031108752484683216,
+          "uniform": 0.0008974897029917566,
+          "local": 0.0003175943358188399,
+          "signed": 0.0003117771985346552,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 50,
+          "actual": 0.000494894366464835,
+          "uniform": 0.003351004499503621,
+          "local": 0.0006509101358050673,
+          "signed": 0.0005006021249468758,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 100,
+          "actual": 0.00046659703732912267,
+          "uniform": 0,
+          "local": 0.001380936619078148,
+          "signed": 0.0004729307869055387,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 200,
+          "actual": 0.0003399594971366176,
+          "uniform": 0,
+          "local": 0.003816253036279564,
+          "signed": 0.0003545337006120674,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        }
+      ]
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.05,
+      "uniformRadius": 0.05,
+      "median": {
+        "uniform": 11,
+        "local": 62.5,
+        "signed": 162.5
+      },
+      "stats": [
+        {
+          "h": 1,
+          "actual": 0.00026798967990978494,
+          "uniform": 0.0004460199571967087,
+          "local": 0.00026798967990978494,
+          "signed": 0.00026798967990978494,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 10,
+          "actual": 0.0024789370008280196,
+          "uniform": 0.008093319870329468,
+          "local": 0.002739521933298894,
+          "signed": 0.0025030534024230553,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 25,
+          "actual": 0.007591346575456924,
+          "uniform": 0,
+          "local": 0.008219114782580108,
+          "signed": 0.008100913849207888,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 50,
+          "actual": 0.013293095458411421,
+          "uniform": 0,
+          "local": 0.007644303999321881,
+          "signed": 0.007981860299237479,
+          "uniformCount": 0,
+          "localCount": 11,
+          "signedCount": 15
+        },
+        {
+          "h": 100,
+          "actual": 0.007295229205822889,
+          "uniform": 0,
+          "local": 0,
+          "signed": 0.006707486429152381,
+          "uniformCount": 0,
+          "localCount": 0,
+          "signedCount": 13
+        },
+        {
+          "h": 200,
+          "actual": 0.007074970192494012,
+          "uniform": 0,
+          "local": 0,
+          "signed": 0.007314899893865086,
+          "uniformCount": 0,
+          "localCount": 0,
+          "signedCount": 3
+        }
+      ]
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.005,
+      "uniformRadius": 0.01,
+      "median": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "stats": [
+        {
+          "h": 1,
+          "actual": 1.7272606824118375e-8,
+          "uniform": 4.6711267247998865e-7,
+          "local": 1.7272606824118375e-8,
+          "signed": 1.7272606824118375e-8,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 10,
+          "actual": 2.0392505250943338e-7,
+          "uniform": 0.000005043087798183111,
+          "local": 2.053839343817753e-7,
+          "signed": 2.0392512348622287e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 25,
+          "actual": 3.864121509883541e-7,
+          "uniform": 0.000014385405311535301,
+          "local": 4.211786485520423e-7,
+          "signed": 3.864129741789217e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 50,
+          "actual": 5.883529583682275e-7,
+          "uniform": 0.000036262250116172625,
+          "local": 8.054754339463113e-7,
+          "signed": 5.883584931095316e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 100,
+          "actual": 6.501911566820136e-7,
+          "uniform": 0.00012012708870576385,
+          "local": 0.0000015568074792138788,
+          "signed": 6.501989286303088e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 200,
+          "actual": 4.790082969765307e-7,
+          "uniform": 0.0007626539446306996,
+          "local": 0.000003157890598195493,
+          "signed": 4.790397685430428e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        }
+      ]
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.01,
+      "uniformRadius": 0.01,
+      "median": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "stats": [
+        {
+          "h": 1,
+          "actual": 2.900718633715714e-7,
+          "uniform": 4.6711267247998865e-7,
+          "local": 2.900718633715714e-7,
+          "signed": 2.900718633715714e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 10,
+          "actual": 0.0000033712737731897814,
+          "uniform": 0.000005043087798183111,
+          "local": 0.0000034214778917245835,
+          "signed": 0.0000033712955772135524,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 25,
+          "actual": 0.000006565097613219551,
+          "uniform": 0.000014385405311535301,
+          "local": 0.000006988756322678945,
+          "signed": 0.000006565353734263431,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 50,
+          "actual": 0.000010087694744175748,
+          "uniform": 0.000036262250116172625,
+          "local": 0.000013694365908150814,
+          "signed": 0.000010089501022670144,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 100,
+          "actual": 0.000010924583261459812,
+          "uniform": 0.00012012708870576385,
+          "local": 0.000027054292564913626,
+          "signed": 0.00001092703741261469,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 200,
+          "actual": 0.000008092049978644632,
+          "uniform": 0.0007626539446306996,
+          "local": 0.000057087894221255065,
+          "signed": 0.000008100814667141237,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        }
+      ]
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.025,
+      "uniformRadius": 0.025,
+      "median": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "stats": [
+        {
+          "h": 1,
+          "actual": 0.000013063541888782808,
+          "uniform": 0.000021128941233406033,
+          "local": 0.000013063541888782808,
+          "signed": 0.000013063541888782808,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 10,
+          "actual": 0.00014262034656394804,
+          "uniform": 0.0002548720275157482,
+          "local": 0.00014866026068725144,
+          "signed": 0.0001426752469408043,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 25,
+          "actual": 0.0003111422933886545,
+          "uniform": 0.0008920454035261739,
+          "local": 0.00031761237910159565,
+          "signed": 0.0003118309525379516,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 50,
+          "actual": 0.0004931991022834141,
+          "uniform": 0.003328723385663796,
+          "local": 0.0006500047173895955,
+          "signed": 0.0004988829708511802,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 100,
+          "actual": 0.00046871945127034833,
+          "uniform": 0,
+          "local": 0.0013903622556485696,
+          "signed": 0.0004750856902560635,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 200,
+          "actual": 0.0003401145252167401,
+          "uniform": 0,
+          "local": 0.0038829660897360743,
+          "signed": 0.00035477947591793164,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        }
+      ]
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.05,
+      "uniformRadius": 0.05,
+      "median": {
+        "uniform": 11,
+        "local": 62.5,
+        "signed": 163
+      },
+      "stats": [
+        {
+          "h": 1,
+          "actual": 0.0002675926141149785,
+          "uniform": 0.0004434638871420203,
+          "local": 0.0002675926141149785,
+          "signed": 0.0002675926141149785,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 10,
+          "actual": 0.0024762354717226924,
+          "uniform": 0.008036115871850498,
+          "local": 0.0027358223741958845,
+          "signed": 0.0025002309589642687,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 25,
+          "actual": 0.007598463129679447,
+          "uniform": 0,
+          "local": 0.008223836146239326,
+          "signed": 0.008107764648141065,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 50,
+          "actual": 0.01328423546645763,
+          "uniform": 0,
+          "local": 0.0076873711079745045,
+          "signed": 0.008037863675914953,
+          "uniformCount": 0,
+          "localCount": 11,
+          "signedCount": 15
+        },
+        {
+          "h": 100,
+          "actual": 0.007373406386674434,
+          "uniform": 0,
+          "local": 0,
+          "signed": 0.006583862523435329,
+          "uniformCount": 0,
+          "localCount": 0,
+          "signedCount": 13
+        },
+        {
+          "h": 200,
+          "actual": 0.00697866987193113,
+          "uniform": 0,
+          "local": 0,
+          "signed": 0.0073711035020833406,
+          "uniformCount": 0,
+          "localCount": 0,
+          "signedCount": 3
+        }
+      ]
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.005,
+      "uniformRadius": 0.025,
+      "median": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "stats": [
+        {
+          "h": 1,
+          "actual": 1.7138811716642854e-8,
+          "uniform": 0.00002078373342335947,
+          "local": 1.7138811716642854e-8,
+          "signed": 1.7138811716642854e-8,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 10,
+          "actual": 2.030782471481261e-7,
+          "uniform": 0.0002505946954401287,
+          "local": 2.0453670335453118e-7,
+          "signed": 2.0307831706333572e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 25,
+          "actual": 3.865973011398923e-7,
+          "uniform": 0.0008763188820987265,
+          "local": 4.148915706673865e-7,
+          "signed": 3.865981233169103e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 50,
+          "actual": 5.798001053994726e-7,
+          "uniform": 0.0032644505113064264,
+          "local": 8.014715851231968e-7,
+          "signed": 5.798055357693598e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 100,
+          "actual": 6.542061166775684e-7,
+          "uniform": 0,
+          "local": 0.000001580025218428272,
+          "signed": 6.542138971414909e-7,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 200,
+          "actual": 4.745873431599963e-7,
+          "uniform": 0,
+          "local": 0.0000032722238329872197,
+          "signed": 4.7461915951556144e-7,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        }
+      ]
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.01,
+      "uniformRadius": 0.025,
+      "median": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "stats": [
+        {
+          "h": 1,
+          "actual": 2.8792457915973335e-7,
+          "uniform": 0.00002078373342335947,
+          "local": 2.8792457915973335e-7,
+          "signed": 2.8792457915973335e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 10,
+          "actual": 0.0000033563735440925285,
+          "uniform": 0.0002505946954401287,
+          "local": 0.0000034065842724677454,
+          "signed": 0.0000033563950114797412,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 25,
+          "actual": 0.000006567639050998571,
+          "uniform": 0.0008763188820987265,
+          "local": 0.000006886512296845484,
+          "signed": 0.000006567894567746355,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 50,
+          "actual": 0.00000995099736157324,
+          "uniform": 0.0032644505113064264,
+          "local": 0.000013628004579276439,
+          "signed": 0.000009952772329124461,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 100,
+          "actual": 0.000011008490318551337,
+          "uniform": 0,
+          "local": 0.000027480959077919782,
+          "signed": 0.00001101095535080831,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 200,
+          "actual": 0.000008025142753403408,
+          "uniform": 0,
+          "local": 0.000059344292223448266,
+          "signed": 0.00000803401376656647,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        }
+      ]
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.025,
+      "uniformRadius": 0.025,
+      "median": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "stats": [
+        {
+          "h": 1,
+          "actual": 0.000013016576340566672,
+          "uniform": 0.00002078373342335947,
+          "local": 0.000013016576340566672,
+          "signed": 0.000013016576340566672,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 10,
+          "actual": 0.00014192252640671986,
+          "uniform": 0.0002505946954401287,
+          "local": 0.00014796830075273376,
+          "signed": 0.00014197652699116098,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 25,
+          "actual": 0.00031136765251113193,
+          "uniform": 0.0008763188820987265,
+          "local": 0.00031772343502350795,
+          "signed": 0.0003120535163500738,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 50,
+          "actual": 0.0004882283837276944,
+          "uniform": 0.0032644505113064264,
+          "local": 0.000647394644944448,
+          "signed": 0.0004938439202841607,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 100,
+          "actual": 0.0004752014606106243,
+          "uniform": 0,
+          "local": 0.0014190985615744791,
+          "signed": 0.0004816697594430368,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 200,
+          "actual": 0.00034022603257774026,
+          "uniform": 0,
+          "local": 0.004092717875043396,
+          "signed": 0.0003551810891689098,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        }
+      ]
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.05,
+      "uniformRadius": 0.05,
+      "median": {
+        "uniform": 11,
+        "local": 63,
+        "signed": 166
+      },
+      "stats": [
+        {
+          "h": 1,
+          "actual": 0.00026644880616307805,
+          "uniform": 0.0004360534762878717,
+          "local": 0.00026644880616307805,
+          "signed": 0.00026644880616307805,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 10,
+          "actual": 0.0024687920106254355,
+          "uniform": 0.007870520176279521,
+          "local": 0.0027246844604177233,
+          "signed": 0.0024924419740962097,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 25,
+          "actual": 0.007620951700199026,
+          "uniform": 0,
+          "local": 0.008239646732456338,
+          "signed": 0.008129668361797276,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 50,
+          "actual": 0.013260086685867076,
+          "uniform": 0,
+          "local": 0.007818583861282879,
+          "signed": 0.008210261568648585,
+          "uniformCount": 0,
+          "localCount": 11,
+          "signedCount": 15
+        },
+        {
+          "h": 100,
+          "actual": 0.00761661068841954,
+          "uniform": 0,
+          "local": 0,
+          "signed": 0.0067143432679546864,
+          "uniformCount": 0,
+          "localCount": 0,
+          "signedCount": 13
+        },
+        {
+          "h": 200,
+          "actual": 0.006702611037817415,
+          "uniform": 0,
+          "local": 0,
+          "signed": 0.007569751568813827,
+          "uniformCount": 0,
+          "localCount": 0,
+          "signedCount": 3
+        }
+      ]
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.005,
+      "uniformRadius": 0.05,
+      "median": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "stats": [
+        {
+          "h": 1,
+          "actual": 1.6908940233003292e-8,
+          "uniform": 0.0004100516640267819,
+          "local": 1.6908940233003292e-8,
+          "signed": 1.6908940233003292e-8,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 10,
+          "actual": 1.9969332305847968e-7,
+          "uniform": 0.007291469090613129,
+          "local": 2.0114843921869636e-7,
+          "signed": 1.9969338892759628e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 25,
+          "actual": 3.884932629855022e-7,
+          "uniform": 0,
+          "local": 4.0733296965879634e-7,
+          "signed": 3.8849408331750103e-7,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 50,
+          "actual": 5.482170660095233e-7,
+          "uniform": 0,
+          "local": 7.875656148459195e-7,
+          "signed": 5.482221461235707e-7,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 100,
+          "actual": 6.712318455468242e-7,
+          "uniform": 0,
+          "local": 0.0000016777481060115295,
+          "signed": 6.71239745082055e-7,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 200,
+          "actual": 5.324111356797769e-7,
+          "uniform": 0,
+          "local": 0.000003853968529470513,
+          "signed": 5.324294999314792e-7,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        }
+      ]
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.01,
+      "uniformRadius": 0.05,
+      "median": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "stats": [
+        {
+          "h": 1,
+          "actual": 2.8426716607738623e-7,
+          "uniform": 0.0004100516640267819,
+          "local": 2.8426716607738623e-7,
+          "signed": 2.8426716607738623e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 10,
+          "actual": 0.0000032970543042369397,
+          "uniform": 0.007291469090613129,
+          "local": 0.0000033472030045525986,
+          "signed": 0.0000032970744882547875,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 25,
+          "actual": 0.000006597047295672451,
+          "uniform": 0,
+          "local": 0.000006881057505332332,
+          "signed": 0.000006597301255614705,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 50,
+          "actual": 0.000009445960545766773,
+          "uniform": 0,
+          "local": 0.000013397912406139088,
+          "signed": 0.000009447629974920242,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 100,
+          "actual": 0.000011363079153522688,
+          "uniform": 0,
+          "local": 0.000029274872670554907,
+          "signed": 0.000011365613563718787,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 200,
+          "actual": 0.000008669295639934118,
+          "uniform": 0,
+          "local": 0.00006969463252198073,
+          "signed": 0.000008674436980564503,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        }
+      ]
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.025,
+      "uniformRadius": 0.05,
+      "median": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "stats": [
+        {
+          "h": 1,
+          "actual": 0.00001286526137896931,
+          "uniform": 0.0004100516640267819,
+          "local": 0.00001286526137896931,
+          "signed": 0.00001286526137896931,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 10,
+          "actual": 0.0001391593225183971,
+          "uniform": 0.007291469090613129,
+          "local": 0.0001452135718283377,
+          "signed": 0.00013920989660724643,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 25,
+          "actual": 0.0003130851037685465,
+          "uniform": 0,
+          "local": 0.0003189345262592047,
+          "signed": 0.0003137630649023003,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 50,
+          "actual": 0.00046998538640490625,
+          "uniform": 0,
+          "local": 0.0006384804830883927,
+          "signed": 0.0004753728857988777,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 100,
+          "actual": 0.0005029619453565819,
+          "uniform": 0,
+          "local": 0.001541959044126736,
+          "signed": 0.0005099180172189247,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 200,
+          "actual": 0.0003337688652089826,
+          "uniform": 0,
+          "local": 0.005112537395075354,
+          "signed": 0.0003502496007636163,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        }
+      ]
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.05,
+      "uniformRadius": 0.05,
+      "median": {
+        "uniform": 11,
+        "local": 63,
+        "signed": 165
+      },
+      "stats": [
+        {
+          "h": 1,
+          "actual": 0.00026249903451596595,
+          "uniform": 0.0004100516640267819,
+          "local": 0.00026249903451596595,
+          "signed": 0.00026249903451596595,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 10,
+          "actual": 0.002447937263394499,
+          "uniform": 0.007291469090613129,
+          "local": 0.0026795677291311577,
+          "signed": 0.0024704353514955,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 25,
+          "actual": 0.007726695187581533,
+          "uniform": 0,
+          "local": 0.00832577536441582,
+          "signed": 0.008235983045304698,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 50,
+          "actual": 0.013198425150397233,
+          "uniform": 0,
+          "local": 0.008387790418007884,
+          "signed": 0.008965837768310265,
+          "uniformCount": 0,
+          "localCount": 11,
+          "signedCount": 15
+        },
+        {
+          "h": 100,
+          "actual": 0.0087384241651247,
+          "uniform": 0,
+          "local": 0,
+          "signed": 0.008647174912367054,
+          "uniformCount": 0,
+          "localCount": 0,
+          "signedCount": 13
+        },
+        {
+          "h": 200,
+          "actual": 0.006022217574053354,
+          "uniform": 0,
+          "local": 0,
+          "signed": 0.009014284151992355,
+          "uniformCount": 0,
+          "localCount": 0,
+          "signedCount": 4
+        }
+      ]
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.005,
+      "uniformRadius": 0.01,
+      "median": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "stats": [
+        {
+          "h": 1,
+          "actual": 1.7517234304849896e-8,
+          "uniform": 4.723688650210176e-7,
+          "local": 1.7517234304849896e-8,
+          "signed": 1.7517234304849896e-8,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 10,
+          "actual": 2.0532126547238797e-7,
+          "uniform": 0.000005099810089788592,
+          "local": 2.0678601552130535e-7,
+          "signed": 2.0532133764065866e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 25,
+          "actual": 3.8890570910804636e-7,
+          "uniform": 0.00001454707840204778,
+          "local": 4.2540060602324323e-7,
+          "signed": 3.8890654236538196e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 50,
+          "actual": 5.960028122389045e-7,
+          "uniform": 0.000036669202655128156,
+          "local": 8.126096750079648e-7,
+          "signed": 5.960084429089035e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 100,
+          "actual": 6.497386667662018e-7,
+          "uniform": 0.00012147070811739527,
+          "local": 0.0000015580766098309399,
+          "signed": 6.497464822975821e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 200,
+          "actual": 4.878135445315851e-7,
+          "uniform": 0.0007711151908517885,
+          "local": 0.0000031471070620650643,
+          "signed": 4.878452435767662e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        }
+      ]
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.01,
+      "uniformRadius": 0.01,
+      "median": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "stats": [
+        {
+          "h": 1,
+          "actual": 2.9232064514539e-7,
+          "uniform": 4.723688650210176e-7,
+          "local": 2.9232064514539e-7,
+          "signed": 2.9232064514539e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 10,
+          "actual": 0.000003394924449038292,
+          "uniform": 0.000005099810089788592,
+          "local": 0.000003445331096290871,
+          "signed": 0.0000033949466267618158,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 25,
+          "actual": 0.000006608411858064657,
+          "uniform": 0.00001454707840204778,
+          "local": 0.000007058933915566552,
+          "signed": 0.000006608671215649339,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 50,
+          "actual": 0.000010218291165677944,
+          "uniform": 0.000036669202655128156,
+          "local": 0.000013817127482614056,
+          "signed": 0.000010220129369919102,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 100,
+          "actual": 0.000010912229966095283,
+          "uniform": 0.00012147070811739527,
+          "local": 0.000027071657995250444,
+          "signed": 0.000010914696593752445,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 200,
+          "actual": 0.000008229421263758491,
+          "uniform": 0.0007711151908517885,
+          "local": 0.000056779462279844693,
+          "signed": 0.00000823823753952988,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        }
+      ]
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.025,
+      "uniformRadius": 0.025,
+      "median": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "stats": [
+        {
+          "h": 1,
+          "actual": 0.000013166626791608078,
+          "uniform": 0.000021375500049803957,
+          "local": 0.000013166626791608078,
+          "signed": 0.000013166626791608078,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 10,
+          "actual": 0.00014366784995969078,
+          "uniform": 0.0002579698701035767,
+          "local": 0.0001497337759465441,
+          "signed": 0.00014372375099597716,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 25,
+          "actual": 0.0003132990233825147,
+          "uniform": 0.0009037150982263404,
+          "local": 0.0003196932445351336,
+          "signed": 0.00031399688986305665,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 50,
+          "actual": 0.0004993505838877912,
+          "uniform": 0.0033784029988809384,
+          "local": 0.0006559856589532339,
+          "signed": 0.0005051393588925295,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 100,
+          "actual": 0.00046699478674408474,
+          "uniform": 0,
+          "local": 0.0013899264119497036,
+          "signed": 0.0004733819947744519,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 200,
+          "actual": 0.0003436887610543824,
+          "uniform": 0,
+          "local": 0.003855092397919903,
+          "signed": 0.00035833009175405446,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        }
+      ]
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.05,
+      "uniformRadius": 0.05,
+      "median": {
+        "uniform": 11,
+        "local": 62.5,
+        "signed": 162.5
+      },
+      "stats": [
+        {
+          "h": 1,
+          "actual": 0.00026993966802540335,
+          "uniform": 0.00044907916831957704,
+          "local": 0.00026993966802540335,
+          "signed": 0.00026993966802540335,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 10,
+          "actual": 0.0025012180845101224,
+          "uniform": 0.008165404356016022,
+          "local": 0.0027553664603404016,
+          "signed": 0.002525734025070892,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 25,
+          "actual": 0.007654836822498926,
+          "uniform": 0,
+          "local": 0.008289949430608424,
+          "signed": 0.008171452390700244,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 50,
+          "actual": 0.013442681380711507,
+          "uniform": 0,
+          "local": 0.0076784322597937115,
+          "signed": 0.008026525190801768,
+          "uniformCount": 0,
+          "localCount": 11,
+          "signedCount": 15
+        },
+        {
+          "h": 100,
+          "actual": 0.007295783956021879,
+          "uniform": 0,
+          "local": 0,
+          "signed": 0.006703360913698325,
+          "uniformCount": 0,
+          "localCount": 0,
+          "signedCount": 13
+        },
+        {
+          "h": 200,
+          "actual": 0.00717641301310992,
+          "uniform": 0,
+          "local": 0,
+          "signed": 0.007285488262022998,
+          "uniformCount": 0,
+          "localCount": 0,
+          "signedCount": 3
+        }
+      ]
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.005,
+      "uniformRadius": 0.01,
+      "median": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "stats": [
+        {
+          "h": 1,
+          "actual": 1.7349991025723494e-8,
+          "uniform": 4.696935153772629e-7,
+          "local": 1.7349991025723494e-8,
+          "signed": 1.7349991025723494e-8,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 10,
+          "actual": 2.050368082904712e-7,
+          "uniform": 0.000005071259385317786,
+          "local": 2.0650146854101504e-7,
+          "signed": 2.0503688009054176e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 25,
+          "actual": 3.889531198732967e-7,
+          "uniform": 0.00001446732422531304,
+          "local": 4.232329194201955e-7,
+          "signed": 3.889539527641421e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 50,
+          "actual": 5.930738045391241e-7,
+          "uniform": 0.000036475953030844975,
+          "local": 8.112192844750416e-7,
+          "signed": 5.93079398587813e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 100,
+          "actual": 6.510980408677794e-7,
+          "uniform": 0.0001208902854560964,
+          "local": 0.000001565847282480249,
+          "signed": 6.511058573462101e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 200,
+          "actual": 4.865954375262533e-7,
+          "uniform": 0.0007683466256339074,
+          "local": 0.000003184463837235237,
+          "signed": 4.866272545401323e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        }
+      ]
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.01,
+      "uniformRadius": 0.01,
+      "median": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "stats": [
+        {
+          "h": 1,
+          "actual": 2.9159391116110083e-7,
+          "uniform": 4.696935153772629e-7,
+          "local": 2.9159391116110083e-7,
+          "signed": 2.9159391116110083e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 10,
+          "actual": 0.000003389911637409579,
+          "uniform": 0.000005071259385317786,
+          "local": 0.000003440323333477103,
+          "signed": 0.0000033899336996246575,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 25,
+          "actual": 0.000006609018118663303,
+          "uniform": 0.00001446732422531304,
+          "local": 0.000007023687092534724,
+          "signed": 0.000006609277259036377,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 50,
+          "actual": 0.000010171492876591196,
+          "uniform": 0.000036475953030844975,
+          "local": 0.000013794096592515969,
+          "signed": 0.000010173320103603111,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 100,
+          "actual": 0.000010940548344967413,
+          "uniform": 0.0001208902854560964,
+          "local": 0.000027214497058754498,
+          "signed": 0.000010943018079744856,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 200,
+          "actual": 0.000008211972575124118,
+          "uniform": 0.0007683466256339074,
+          "local": 0.0000575131076962672,
+          "signed": 0.000008220824767321265,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        }
+      ]
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.025,
+      "uniformRadius": 0.025,
+      "median": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "stats": [
+        {
+          "h": 1,
+          "actual": 0.000013150045349223996,
+          "uniform": 0.000021254673933154247,
+          "local": 0.000013150045349223996,
+          "signed": 0.000013150045349223996,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 10,
+          "actual": 0.00014343266844103893,
+          "uniform": 0.00025647150208837595,
+          "local": 0.00014950103641243743,
+          "signed": 0.00014348826043666647,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 25,
+          "actual": 0.00031336501191985293,
+          "uniform": 0.0008981972434476082,
+          "local": 0.0003197220120441997,
+          "signed": 0.0003140618767750547,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 50,
+          "actual": 0.0004976499275412223,
+          "uniform": 0.0033557824099910223,
+          "local": 0.0006550851552336114,
+          "signed": 0.0005034147744786507,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 100,
+          "actual": 0.00046915796194242176,
+          "uniform": 0,
+          "local": 0.0013995611794297253,
+          "signed": 0.0004755781275236956,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 200,
+          "actual": 0.00034397971297466326,
+          "uniform": 0,
+          "local": 0.00391617885722902,
+          "signed": 0.00035871318263308566,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        }
+      ]
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.05,
+      "uniformRadius": 0.05,
+      "median": {
+        "uniform": 11,
+        "local": 62.5,
+        "signed": 163
+      },
+      "stats": [
+        {
+          "h": 1,
+          "actual": 0.0002695409411169021,
+          "uniform": 0.0004464901517870655,
+          "local": 0.0002695409411169021,
+          "signed": 0.0002695409411169021,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 10,
+          "actual": 0.0024985473496513875,
+          "uniform": 0.008107291159528188,
+          "local": 0.002751649779966453,
+          "signed": 0.0025229409120221752,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 25,
+          "actual": 0.007662299128759151,
+          "uniform": 0,
+          "local": 0.008295015320922108,
+          "signed": 0.008178675471757064,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 50,
+          "actual": 0.013434453574611871,
+          "uniform": 0,
+          "local": 0.0077220746015693375,
+          "signed": 0.008084240649946856,
+          "uniformCount": 0,
+          "localCount": 11,
+          "signedCount": 15
+        },
+        {
+          "h": 100,
+          "actual": 0.0073752498824015585,
+          "uniform": 0,
+          "local": 0,
+          "signed": 0.006577658768135558,
+          "uniformCount": 0,
+          "localCount": 0,
+          "signedCount": 13
+        },
+        {
+          "h": 200,
+          "actual": 0.007080589613670289,
+          "uniform": 0,
+          "local": 0,
+          "signed": 0.007341038595908021,
+          "uniformCount": 0,
+          "localCount": 0,
+          "signedCount": 3
+        }
+      ]
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.005,
+      "uniformRadius": 0.025,
+      "median": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "stats": [
+        {
+          "h": 1,
+          "actual": 1.7227337123630392e-8,
+          "uniform": 0.000020905392883261586,
+          "local": 1.7227337123630392e-8,
+          "signed": 1.7227337123630392e-8,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 10,
+          "actual": 2.0418345797105468e-7,
+          "uniform": 0.0002521416676046146,
+          "local": 2.056477363994416e-7,
+          "signed": 2.0418352869120766e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 25,
+          "actual": 3.8918571028754117e-7,
+          "uniform": 0.0008822635990164822,
+          "local": 4.1688789271238684e-7,
+          "signed": 3.8918654226176575e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 50,
+          "actual": 5.844748507759755e-7,
+          "uniform": 0.0032905525099335008,
+          "local": 8.071957100389094e-7,
+          "signed": 5.844803400966575e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 100,
+          "actual": 6.552479051715918e-7,
+          "uniform": 0,
+          "local": 0.000001589491284252452,
+          "signed": 6.552557299627908e-7,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 200,
+          "actual": 4.823691729117769e-7,
+          "uniform": 0,
+          "local": 0.000003300292255313343,
+          "signed": 4.824013493195814e-7,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        }
+      ]
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.01,
+      "uniformRadius": 0.025,
+      "median": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "stats": [
+        {
+          "h": 1,
+          "actual": 2.894278727981264e-7,
+          "uniform": 0.000020905392883261586,
+          "local": 2.894278727981264e-7,
+          "signed": 2.894278727981264e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 10,
+          "actual": 0.000003374891410236651,
+          "uniform": 0.0002521416676046146,
+          "local": 0.000003425311895461075,
+          "signed": 0.0000033749131304194842,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 25,
+          "actual": 0.000006612328881077659,
+          "uniform": 0.0008822635990164822,
+          "local": 0.000006920512758605783,
+          "signed": 0.000006612587439718894,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 50,
+          "actual": 0.000010034084281380666,
+          "uniform": 0.0032905525099335008,
+          "local": 0.000013727470121528804,
+          "signed": 0.000010035880075162133,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 100,
+          "actual": 0.000011026870273487043,
+          "uniform": 0,
+          "local": 0.000027649185006280568,
+          "signed": 0.000011029350948192435,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 200,
+          "actual": 0.000008149240502503256,
+          "uniform": 0,
+          "local": 0.000059796427107656535,
+          "signed": 0.00000815820318511005,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        }
+      ]
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.025,
+      "uniformRadius": 0.025,
+      "median": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "stats": [
+        {
+          "h": 1,
+          "actual": 0.000013103195129629329,
+          "uniform": 0.000020905392883261586,
+          "local": 0.000013103195129629329,
+          "signed": 0.000013103195129629329,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 10,
+          "actual": 0.0001427290879256319,
+          "uniform": 0.0002521416676046146,
+          "local": 0.0001488036937222968,
+          "signed": 0.00014278376517868453,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 25,
+          "actual": 0.0003136249579342288,
+          "uniform": 0.0008822635990164822,
+          "local": 0.0003198662717565104,
+          "signed": 0.00031431907209865454,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 50,
+          "actual": 0.0004926654046362184,
+          "uniform": 0.0032905525099335008,
+          "local": 0.0006524906225455835,
+          "signed": 0.0004983618821322276,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 100,
+          "actual": 0.00047576914375395895,
+          "uniform": 0,
+          "local": 0.0014289035987460348,
+          "signed": 0.000482292906201997,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 200,
+          "actual": 0.00034452182739148137,
+          "uniform": 0,
+          "local": 0.0041306393097635,
+          "signed": 0.00035955055783838365,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        }
+      ]
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.05,
+      "uniformRadius": 0.05,
+      "median": {
+        "uniform": 11,
+        "local": 63,
+        "signed": 157
+      },
+      "stats": [
+        {
+          "h": 1,
+          "actual": 0.0002683929576171374,
+          "uniform": 0.0004389864784811898,
+          "local": 0.0002683929576171374,
+          "signed": 0.0002683929576171374,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 10,
+          "actual": 0.002491206474521801,
+          "uniform": 0.00793911432159779,
+          "local": 0.0027404587716019792,
+          "signed": 0.0025152505655696455,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 25,
+          "actual": 0.007685849674492407,
+          "uniform": 0,
+          "local": 0.008311899476039105,
+          "signed": 0.00820172700928888,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 50,
+          "actual": 0.01341226856337404,
+          "uniform": 0,
+          "local": 0.007855427773313684,
+          "signed": 0.008261928229187804,
+          "uniformCount": 0,
+          "localCount": 11,
+          "signedCount": 15
+        },
+        {
+          "h": 100,
+          "actual": 0.007622694563100748,
+          "uniform": 0,
+          "local": 0,
+          "signed": 0.00670443985623978,
+          "uniformCount": 0,
+          "localCount": 0,
+          "signedCount": 13
+        },
+        {
+          "h": 200,
+          "actual": 0.006805740742841529,
+          "uniform": 0,
+          "local": 0,
+          "signed": 0.00753890713887573,
+          "uniformCount": 0,
+          "localCount": 0,
+          "signedCount": 3
+        }
+      ]
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.005,
+      "uniformRadius": 0.05,
+      "median": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "stats": [
+        {
+          "h": 1,
+          "actual": 1.7015117567360292e-8,
+          "uniform": 0.0004126892581054838,
+          "local": 1.7015117567360292e-8,
+          "signed": 1.7015117567360292e-8,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 10,
+          "actual": 2.007721716668789e-7,
+          "uniform": 0.007351722565766714,
+          "local": 2.022332400847143e-7,
+          "signed": 2.0077223827055766e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 25,
+          "actual": 3.9128322419722346e-7,
+          "uniform": 0,
+          "local": 4.098959717897213e-7,
+          "signed": 3.912840547036959e-7,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 50,
+          "actual": 5.527590326946417e-7,
+          "uniform": 0,
+          "local": 7.932129905595538e-7,
+          "signed": 5.527641715093278e-7,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 100,
+          "actual": 6.729271045238925e-7,
+          "uniform": 0,
+          "local": 0.0000016890536154813545,
+          "signed": 6.729350506126689e-7,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 200,
+          "actual": 5.418851711618293e-7,
+          "uniform": 0,
+          "local": 0.000003880087581560423,
+          "signed": 5.41903711567015e-7,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        }
+      ]
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.01,
+      "uniformRadius": 0.05,
+      "median": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "stats": [
+        {
+          "h": 1,
+          "actual": 2.8609148569750646e-7,
+          "uniform": 0.0004126892581054838,
+          "local": 2.8609148569750646e-7,
+          "signed": 2.8609148569750646e-7,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 10,
+          "actual": 0.000003315093462201736,
+          "uniform": 0.007351722565766714,
+          "local": 0.000003365458380654677,
+          "signed": 0.000003315113878872315,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 25,
+          "actual": 0.000006645030819166403,
+          "uniform": 0,
+          "local": 0.000006925659071124671,
+          "signed": 0.000006645287926097036,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 50,
+          "actual": 0.000009527022926105412,
+          "uniform": 0,
+          "local": 0.000013496356523982997,
+          "signed": 0.000009528713085290363,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 100,
+          "actual": 0.000011393078141819347,
+          "uniform": 0,
+          "local": 0.000029477287440941172,
+          "signed": 0.000011395629322353347,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 200,
+          "actual": 0.000008790477573336526,
+          "uniform": 0,
+          "local": 0.00007026734821579174,
+          "signed": 0.000008795660398171877,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        }
+      ]
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.025,
+      "uniformRadius": 0.05,
+      "median": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "stats": [
+        {
+          "h": 1,
+          "actual": 0.000012952814733996374,
+          "uniform": 0.0004126892581054838,
+          "local": 0.000012952814733996374,
+          "signed": 0.000012952814733996374,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 10,
+          "actual": 0.00013994311153505632,
+          "uniform": 0.007351722565766714,
+          "local": 0.00014602733137958603,
+          "signed": 0.0001399943063185636,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 25,
+          "actual": 0.0003154921714912248,
+          "uniform": 0,
+          "local": 0.0003212233551963343,
+          "signed": 0.00031617863670192466,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 50,
+          "actual": 0.00047440000784565044,
+          "uniform": 0,
+          "local": 0.0006436447522316374,
+          "signed": 0.0004798693130814917,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 100,
+          "actual": 0.0005041583634304807,
+          "uniform": 0,
+          "local": 0.0015540949777036804,
+          "signed": 0.0005111785182431352,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 200,
+          "actual": 0.0003401204349908557,
+          "uniform": 0,
+          "local": 0.005172798710014016,
+          "signed": 0.0003567168121423866,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        }
+      ]
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.05,
+      "uniformRadius": 0.05,
+      "median": {
+        "uniform": 11,
+        "local": 63,
+        "signed": 165
+      },
+      "stats": [
+        {
+          "h": 1,
+          "actual": 0.00026443654547985237,
+          "uniform": 0.0004126892581054838,
+          "local": 0.00026443654547985237,
+          "signed": 0.00026443654547985237,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 10,
+          "actual": 0.002470891191259681,
+          "uniform": 0.007351722565766714,
+          "local": 0.002695104098117987,
+          "signed": 0.0024937733658575104,
+          "uniformCount": 16,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 25,
+          "actual": 0.007796181777031838,
+          "uniform": 0,
+          "local": 0.008402874294839885,
+          "signed": 0.008313059563529556,
+          "uniformCount": 0,
+          "localCount": 16,
+          "signedCount": 16
+        },
+        {
+          "h": 50,
+          "actual": 0.013359439846670228,
+          "uniform": 0,
+          "local": 0.00842912308044792,
+          "signed": 0.00904106305989118,
+          "uniformCount": 0,
+          "localCount": 11,
+          "signedCount": 15
+        },
+        {
+          "h": 100,
+          "actual": 0.008768233492301786,
+          "uniform": 0,
+          "local": 0,
+          "signed": 0.008658845038315491,
+          "uniformCount": 0,
+          "localCount": 0,
+          "signedCount": 13
+        },
+        {
+          "h": 200,
+          "actual": 0.006125995426015353,
+          "uniform": 0,
+          "local": 0,
+          "signed": 0.009003573453617353,
+          "uniformCount": 0,
+          "localCount": 0,
+          "signedCount": 4
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.005,
+      "phase": 0,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.923374108945631e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.005,
+      "phase": 0.39269908169872414,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.6081780672793853e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.005,
+      "phase": 0.7853981633974483,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.806276365720473e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.005,
+      "phase": 1.1780972450961724,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 6.616632249034366e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.005,
+      "phase": 1.5707963267948966,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 6.315892774018035e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.005,
+      "phase": 1.9634954084936207,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.092216944515445e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.005,
+      "phase": 2.356194490192345,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 3.9801613997303993e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.005,
+      "phase": 2.748893571891069,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.806079130934011e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.005,
+      "phase": 3.141592653589793,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.18133385355312e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.005,
+      "phase": 3.5342917352885173,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.395791093796285e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.005,
+      "phase": 3.9269908169872414,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.251904382389076e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.005,
+      "phase": 4.319689898685965,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 7.567438619001139e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.005,
+      "phase": 4.71238898038469,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 7.093044335854808e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.005,
+      "phase": 5.105088062083414,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.005850226212674e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.005,
+      "phase": 5.497787143782138,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.1321906778325676e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.005,
+      "phase": 5.890486225480862,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.40830402283276e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.01,
+      "phase": 0,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000010149487682327858
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.01,
+      "phase": 0.39269908169872414,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000007563250733151215
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.01,
+      "phase": 0.7853981633974483,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000007265472290748623
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.01,
+      "phase": 1.1780972450961724,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000009786180062097484
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.01,
+      "phase": 1.5707963267948966,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000009457499947314658
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.01,
+      "phase": 1.9634954084936207,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000006571688504046723
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.01,
+      "phase": 2.356194490192345,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000006135424913895955
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.01,
+      "phase": 2.748893571891069,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000007230747860593749
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.01,
+      "phase": 3.141592653589793,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00000775596310506238
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.01,
+      "phase": 3.5342917352885173,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00000687403911036527
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.01,
+      "phase": 3.9269908169872414,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000008685704277217202
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.01,
+      "phase": 4.319689898685965,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00001282197777096038
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.01,
+      "phase": 4.71238898038469,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000011939190174465557
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.01,
+      "phase": 5.105088062083414,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000006292836040585381
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.01,
+      "phase": 5.497787143782138,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000006585217950116487
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.01,
+      "phase": 5.890486225480862,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000009168014484044155
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.025,
+      "phase": 0,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000494894366464835
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.025,
+      "phase": 0.39269908169872414,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0003218980469246008
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.025,
+      "phase": 0.7853981633974483,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00023412548452472908
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.025,
+      "phase": 1.1780972450961724,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0003481268413148918
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.025,
+      "phase": 1.5707963267948966,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0003405934088668019
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.025,
+      "phase": 1.9634954084936207,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00030096001124161313
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.025,
+      "phase": 2.356194490192345,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0002648496037723391
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.025,
+      "phase": 2.748893571891069,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00026712785228041815
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.025,
+      "phase": 3.141592653589793,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0002907023289745344
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.025,
+      "phase": 3.5342917352885173,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00027725784146263193
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.025,
+      "phase": 3.9269908169872414,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0003594755455919885
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.025,
+      "phase": 4.319689898685965,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0005743143562979135
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.025,
+      "phase": 4.71238898038469,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0005301630306107992
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.025,
+      "phase": 5.105088062083414,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00022343302072261157
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.025,
+      "phase": 5.497787143782138,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00022824763353901527
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.025,
+      "phase": 5.890486225480862,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0004267690210345413
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.05,
+      "phase": 0,
+      "valid": {
+        "uniform": 11,
+        "local": 28,
+        "signed": 29
+      },
+      "maxError": 0.013738301149976904
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.05,
+      "phase": 0.39269908169872414,
+      "valid": {
+        "uniform": 11,
+        "local": 34,
+        "signed": 194
+      },
+      "maxError": 0.006452497810830625
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.05,
+      "phase": 0.7853981633974483,
+      "valid": {
+        "uniform": 11,
+        "local": 42,
+        "signed": 200
+      },
+      "maxError": 0.004119579062824386
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.05,
+      "phase": 1.1780972450961724,
+      "valid": {
+        "uniform": 11,
+        "local": 75,
+        "signed": 200
+      },
+      "maxError": 0.004400708033796211
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.05,
+      "phase": 1.5707963267948966,
+      "valid": {
+        "uniform": 11,
+        "local": 78,
+        "signed": 197
+      },
+      "maxError": 0.004239658866931382
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.05,
+      "phase": 1.9634954084936207,
+      "valid": {
+        "uniform": 11,
+        "local": 86,
+        "signed": 169
+      },
+      "maxError": 0.006701257996489325
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.05,
+      "phase": 2.356194490192345,
+      "valid": {
+        "uniform": 11,
+        "local": 76,
+        "signed": 156
+      },
+      "maxError": 0.007192912262402244
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.05,
+      "phase": 2.748893571891069,
+      "valid": {
+        "uniform": 11,
+        "local": 77,
+        "signed": 186
+      },
+      "maxError": 0.0035938236258892687
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.05,
+      "phase": 3.141592653589793,
+      "valid": {
+        "uniform": 11,
+        "local": 66,
+        "signed": 152
+      },
+      "maxError": 0.004094092589489842
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.05,
+      "phase": 3.5342917352885173,
+      "valid": {
+        "uniform": 11,
+        "local": 62,
+        "signed": 112
+      },
+      "maxError": 0.007162598450255553
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.05,
+      "phase": 3.9269908169872414,
+      "valid": {
+        "uniform": 11,
+        "local": 63,
+        "signed": 120
+      },
+      "maxError": 0.006026343983900622
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.05,
+      "phase": 4.319689898685965,
+      "valid": {
+        "uniform": 11,
+        "local": 66,
+        "signed": 111
+      },
+      "maxError": 0.010680864096031518
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.05,
+      "phase": 4.71238898038469,
+      "valid": {
+        "uniform": 11,
+        "local": 56,
+        "signed": 94
+      },
+      "maxError": 0.010042493621245126
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.05,
+      "phase": 5.105088062083414,
+      "valid": {
+        "uniform": 11,
+        "local": 54,
+        "signed": 200
+      },
+      "maxError": 0.0032657189920575315
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.05,
+      "phase": 5.497787143782138,
+      "valid": {
+        "uniform": 11,
+        "local": 43,
+        "signed": 185
+      },
+      "maxError": 0.004248709123039354
+    },
+    {
+      "name": "teacher",
+      "offset": 0,
+      "R": 0.05,
+      "phase": 5.890486225480862,
+      "valid": {
+        "uniform": 11,
+        "local": 38,
+        "signed": 56
+      },
+      "maxError": 0.010053340247579512
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.005,
+      "phase": 0,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.895442331492095e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.005,
+      "phase": 0.39269908169872414,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.572340594580166e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.005,
+      "phase": 0.7853981633974483,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.84893373885149e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.005,
+      "phase": 1.1780972450961724,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 6.632047963125747e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.005,
+      "phase": 1.5707963267948966,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 6.309354028733141e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.005,
+      "phase": 1.9634954084936207,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.063843251678706e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.005,
+      "phase": 2.356194490192345,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.0831603826774475e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.005,
+      "phase": 2.748893571891069,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.783411405891151e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.005,
+      "phase": 3.141592653589793,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.154114360125961e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.005,
+      "phase": 3.5342917352885173,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.360099056565934e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.005,
+      "phase": 3.9269908169872414,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.310457183895389e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.005,
+      "phase": 4.319689898685965,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 7.593018550091065e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.005,
+      "phase": 4.71238898038469,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 7.094412082458947e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.005,
+      "phase": 5.105088062083414,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 3.985392498657831e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.005,
+      "phase": 5.497787143782138,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.2200535002451496e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.005,
+      "phase": 5.890486225480862,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.387280645513609e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.01,
+      "phase": 0,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00001010482793838221
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.01,
+      "phase": 0.39269908169872414,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000007505159145383832
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.01,
+      "phase": 0.7853981633974483,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000007324831710353568
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.01,
+      "phase": 1.1780972450961724,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000009806722356537081
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.01,
+      "phase": 1.5707963267948966,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000009445181911427867
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.01,
+      "phase": 1.9634954084936207,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000006523991904692196
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.01,
+      "phase": 2.356194490192345,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000006306099821023902
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.01,
+      "phase": 2.748893571891069,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000007194396422559646
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.01,
+      "phase": 3.141592653589793,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00000771354959720562
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.01,
+      "phase": 3.5342917352885173,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000006817951115737587
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.01,
+      "phase": 3.9269908169872414,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000008790336551654843
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.01,
+      "phase": 4.319689898685965,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000012872131400902622
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.01,
+      "phase": 4.71238898038469,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000011948534495384543
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.01,
+      "phase": 5.105088062083414,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000006266723520610092
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.01,
+      "phase": 5.497787143782138,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0000067125987645071755
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.01,
+      "phase": 5.890486225480862,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00000913703481702524
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.025,
+      "phase": 0,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0004931991022834141
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.025,
+      "phase": 0.39269908169872414,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00031956886321419614
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.025,
+      "phase": 0.7853981633974483,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00023629044189896228
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.025,
+      "phase": 1.1780972450961724,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00034932031806382877
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.025,
+      "phase": 1.5707963267948966,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00034016151440560883
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.025,
+      "phase": 1.9634954084936207,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0002993845613522956
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.025,
+      "phase": 2.356194490192345,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0002634151527747563
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.025,
+      "phase": 2.748893571891069,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0002665961540900114
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.025,
+      "phase": 3.141592653589793,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00028983387205680624
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.025,
+      "phase": 3.5342917352885173,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00027707813998074167
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.025,
+      "phase": 3.9269908169872414,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00036540001648756716
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.025,
+      "phase": 4.319689898685965,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0005779118318683595
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.025,
+      "phase": 4.71238898038469,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000531555165426186
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.025,
+      "phase": 5.105088062083414,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00022342818224395454
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.025,
+      "phase": 5.497787143782138,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00023205892993517725
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.025,
+      "phase": 5.890486225480862,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000426036334675725
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.05,
+      "phase": 0,
+      "valid": {
+        "uniform": 11,
+        "local": 28,
+        "signed": 29
+      },
+      "maxError": 0.01372384750603952
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.05,
+      "phase": 0.39269908169872414,
+      "valid": {
+        "uniform": 11,
+        "local": 34,
+        "signed": 195
+      },
+      "maxError": 0.006414883803674147
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.05,
+      "phase": 0.7853981633974483,
+      "valid": {
+        "uniform": 11,
+        "local": 42,
+        "signed": 200
+      },
+      "maxError": 0.004122254540744654
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.05,
+      "phase": 1.1780972450961724,
+      "valid": {
+        "uniform": 11,
+        "local": 75,
+        "signed": 200
+      },
+      "maxError": 0.004400032484823269
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.05,
+      "phase": 1.5707963267948966,
+      "valid": {
+        "uniform": 11,
+        "local": 78,
+        "signed": 197
+      },
+      "maxError": 0.00422020119982968
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.05,
+      "phase": 1.9634954084936207,
+      "valid": {
+        "uniform": 11,
+        "local": 86,
+        "signed": 169
+      },
+      "maxError": 0.006634639088253535
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.05,
+      "phase": 2.356194490192345,
+      "valid": {
+        "uniform": 11,
+        "local": 76,
+        "signed": 157
+      },
+      "maxError": 0.007108217111196345
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.05,
+      "phase": 2.748893571891069,
+      "valid": {
+        "uniform": 11,
+        "local": 77,
+        "signed": 188
+      },
+      "maxError": 0.0035656770314316587
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.05,
+      "phase": 3.141592653589793,
+      "valid": {
+        "uniform": 11,
+        "local": 66,
+        "signed": 152
+      },
+      "maxError": 0.004062038365607553
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.05,
+      "phase": 3.5342917352885173,
+      "valid": {
+        "uniform": 11,
+        "local": 62,
+        "signed": 112
+      },
+      "maxError": 0.007126092109165007
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.05,
+      "phase": 3.9269908169872414,
+      "valid": {
+        "uniform": 11,
+        "local": 63,
+        "signed": 121
+      },
+      "maxError": 0.006098431242852849
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.05,
+      "phase": 4.319689898685965,
+      "valid": {
+        "uniform": 11,
+        "local": 66,
+        "signed": 110
+      },
+      "maxError": 0.010831596624782381
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.05,
+      "phase": 4.71238898038469,
+      "valid": {
+        "uniform": 11,
+        "local": 56,
+        "signed": 94
+      },
+      "maxError": 0.01012792040858226
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.05,
+      "phase": 5.105088062083414,
+      "valid": {
+        "uniform": 11,
+        "local": 54,
+        "signed": 200
+      },
+      "maxError": 0.003264873698915138
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.05,
+      "phase": 5.497787143782138,
+      "valid": {
+        "uniform": 11,
+        "local": 43,
+        "signed": 183
+      },
+      "maxError": 0.004247445343662885
+    },
+    {
+      "name": "teacher",
+      "offset": 0.000025,
+      "R": 0.05,
+      "phase": 5.890486225480862,
+      "valid": {
+        "uniform": 11,
+        "local": 38,
+        "signed": 56
+      },
+      "maxError": 0.010077927379238186
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.005,
+      "phase": 0,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.813482444017059e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.005,
+      "phase": 0.39269908169872414,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.466459619031746e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.005,
+      "phase": 0.7853981633974483,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.980479863138189e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.005,
+      "phase": 1.1780972450961724,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 6.678725751259154e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.005,
+      "phase": 1.5707963267948966,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 6.293665113809454e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.005,
+      "phase": 1.9634954084936207,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 3.984380455220028e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.005,
+      "phase": 2.356194490192345,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.397142431466104e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.005,
+      "phase": 2.748893571891069,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.7199683248266535e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.005,
+      "phase": 3.141592653589793,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.074326881610717e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.005,
+      "phase": 3.5342917352885173,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.25466290663594e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.005,
+      "phase": 3.9269908169872414,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.484943705803282e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.005,
+      "phase": 4.319689898685965,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 7.672547681295849e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.005,
+      "phase": 4.71238898038469,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 7.097335529215784e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.005,
+      "phase": 5.105088062083414,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 3.9247251432149896e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.005,
+      "phase": 5.497787143782138,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.490176214411258e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.005,
+      "phase": 5.890486225480862,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.330393315328293e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.01,
+      "phase": 0,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000009973764761157219
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.01,
+      "phase": 0.39269908169872414,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000007333501889045027
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.01,
+      "phase": 0.7853981633974483,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0000075010197716555295
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.01,
+      "phase": 1.1780972450961724,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000009865387539160687
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.01,
+      "phase": 1.5707963267948966,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00000940634929681745
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.01,
+      "phase": 1.9634954084936207,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000006381498821600498
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.01,
+      "phase": 2.356194490192345,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000006837144138567078
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.01,
+      "phase": 2.748893571891069,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000007088664370079333
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.01,
+      "phase": 3.141592653589793,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0000075893311322073445
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.01,
+      "phase": 3.5342917352885173,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0000066523293146693255
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.01,
+      "phase": 3.9269908169872414,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000009107517186817054
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.01,
+      "phase": 4.319689898685965,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000013027993163117887
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.01,
+      "phase": 4.71238898038469,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00001197484872164595
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.01,
+      "phase": 5.105088062083414,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000006189907808527283
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.01,
+      "phase": 5.497787143782138,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000007102446011075703
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.01,
+      "phase": 5.890486225480862,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000009049580394569915
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.025,
+      "phase": 0,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0004882283837276944
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.025,
+      "phase": 0.39269908169872414,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0003126871901560186
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.025,
+      "phase": 0.7853981633974483,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00024739631419570346
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.025,
+      "phase": 1.1780972450961724,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00035329998103901604
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.025,
+      "phase": 1.5707963267948966,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00033907890399263095
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.025,
+      "phase": 1.9634954084936207,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0002956750814409615
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.025,
+      "phase": 2.356194490192345,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0002606250254060081
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.025,
+      "phase": 2.748893571891069,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0002653774444205456
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.025,
+      "phase": 3.141592653589793,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00028746718618522893
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.025,
+      "phase": 3.5342917352885173,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00027754036370227473
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.025,
+      "phase": 3.9269908169872414,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0003832822251503342
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.025,
+      "phase": 4.319689898685965,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0005888026724757816
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.025,
+      "phase": 4.71238898038469,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000535959327345896
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.025,
+      "phase": 5.105088062083414,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00022360021771813875
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.025,
+      "phase": 5.497787143782138,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00024343827540477855
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.025,
+      "phase": 5.890486225480862,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00042395042799657143
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.05,
+      "phase": 0,
+      "valid": {
+        "uniform": 11,
+        "local": 28,
+        "signed": 29
+      },
+      "maxError": 0.01368306680148831
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.05,
+      "phase": 0.39269908169872414,
+      "valid": {
+        "uniform": 11,
+        "local": 35,
+        "signed": 199
+      },
+      "maxError": 0.0063040970943209875
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.05,
+      "phase": 0.7853981633974483,
+      "valid": {
+        "uniform": 11,
+        "local": 42,
+        "signed": 200
+      },
+      "maxError": 0.004131483981363582
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.05,
+      "phase": 1.1780972450961724,
+      "valid": {
+        "uniform": 11,
+        "local": 75,
+        "signed": 200
+      },
+      "maxError": 0.0043982584807697464
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.05,
+      "phase": 1.5707963267948966,
+      "valid": {
+        "uniform": 11,
+        "local": 77,
+        "signed": 197
+      },
+      "maxError": 0.004159866688856768
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.05,
+      "phase": 1.9634954084936207,
+      "valid": {
+        "uniform": 11,
+        "local": 86,
+        "signed": 172
+      },
+      "maxError": 0.00643568960773738
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.05,
+      "phase": 2.356194490192345,
+      "valid": {
+        "uniform": 11,
+        "local": 76,
+        "signed": 160
+      },
+      "maxError": 0.0068668861608914816
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.05,
+      "phase": 2.748893571891069,
+      "valid": {
+        "uniform": 11,
+        "local": 77,
+        "signed": 193
+      },
+      "maxError": 0.00349314064579498
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.05,
+      "phase": 3.141592653589793,
+      "valid": {
+        "uniform": 11,
+        "local": 66,
+        "signed": 154
+      },
+      "maxError": 0.003972795708026028
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.05,
+      "phase": 3.5342917352885173,
+      "valid": {
+        "uniform": 11,
+        "local": 63,
+        "signed": 114
+      },
+      "maxError": 0.007034301259402398
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.05,
+      "phase": 3.9269908169872414,
+      "valid": {
+        "uniform": 11,
+        "local": 63,
+        "signed": 121
+      },
+      "maxError": 0.006475522904328519
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.05,
+      "phase": 4.319689898685965,
+      "valid": {
+        "uniform": 11,
+        "local": 65,
+        "signed": 108
+      },
+      "maxError": 0.01129382143800409
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.05,
+      "phase": 4.71238898038469,
+      "valid": {
+        "uniform": 11,
+        "local": 55,
+        "signed": 93
+      },
+      "maxError": 0.010391128978895521
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.05,
+      "phase": 5.105088062083414,
+      "valid": {
+        "uniform": 11,
+        "local": 54,
+        "signed": 200
+      },
+      "maxError": 0.0032649222823427923
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.05,
+      "phase": 5.497787143782138,
+      "valid": {
+        "uniform": 11,
+        "local": 43,
+        "signed": 177
+      },
+      "maxError": 0.004244131059032937
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0001,
+      "R": 0.05,
+      "phase": 5.890486225480862,
+      "valid": {
+        "uniform": 11,
+        "local": 38,
+        "signed": 56
+      },
+      "maxError": 0.010154986317820889
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.005,
+      "phase": 0,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.523130557239413e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.005,
+      "phase": 0.39269908169872414,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.065995250982432e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.005,
+      "phase": 0.7853981633974483,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.512164113323634e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.005,
+      "phase": 1.1780972450961724,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 6.873688847185788e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.005,
+      "phase": 1.5707963267948966,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 6.239227707349063e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.005,
+      "phase": 1.9634954084936207,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.924728131085332e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.005,
+      "phase": 2.356194490192345,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.776314462869168e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.005,
+      "phase": 2.748893571891069,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.510266735016289e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.005,
+      "phase": 3.141592653589793,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.793124729003928e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.005,
+      "phase": 3.5342917352885173,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.21988787282283e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.005,
+      "phase": 3.9269908169872414,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 6.194889979293809e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.005,
+      "phase": 4.319689898685965,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 7.985435105325358e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.005,
+      "phase": 4.71238898038469,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 7.123307868112796e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.005,
+      "phase": 5.105088062083414,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.7427014914943147e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.005,
+      "phase": 5.497787143782138,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.629172889466939e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.005,
+      "phase": 5.890486225480862,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.136904535269536e-7
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.01,
+      "phase": 0,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000009504913568724379
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.01,
+      "phase": 0.39269908169872414,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000006687110368456017
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.01,
+      "phase": 0.7853981633974483,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000008736682501420804
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.01,
+      "phase": 1.1780972450961724,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000010107882553117677
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.01,
+      "phase": 1.5707963267948966,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000009276481311758406
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.01,
+      "phase": 1.9634954084936207,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000007795262266212304
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.01,
+      "phase": 2.356194490192345,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00000920900486328024
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.01,
+      "phase": 2.748893571891069,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000007113578765114415
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.01,
+      "phase": 3.141592653589793,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0000074681964525576596
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.01,
+      "phase": 3.5342917352885173,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000006869261028283334
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.01,
+      "phase": 3.9269908169872414,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000010413426856906265
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.01,
+      "phase": 4.319689898685965,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000013659094808249463
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.01,
+      "phase": 4.71238898038469,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000012097487777487804
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.01,
+      "phase": 5.105088062083414,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000007189517496151629
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.01,
+      "phase": 5.497787143782138,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000008728385136021294
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.01,
+      "phase": 5.890486225480862,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000008763740002963407
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.025,
+      "phase": 0,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00047039156855515566
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.025,
+      "phase": 0.39269908169872414,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0002868827600373922
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.025,
+      "phase": 0.7853981633974483,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0003003280535117926
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.025,
+      "phase": 1.1780972450961724,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0003732957129613762
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.025,
+      "phase": 1.5707963267948966,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0003394276138932078
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.025,
+      "phase": 1.9634954084936207,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00030365008468247044
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.025,
+      "phase": 2.356194490192345,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0003381028723288018
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.025,
+      "phase": 2.748893571891069,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0002690525654574559
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.025,
+      "phase": 3.141592653589793,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0002833165923568918
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.025,
+      "phase": 3.5342917352885173,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0002973294163506807
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.025,
+      "phase": 3.9269908169872414,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0004589217359542446
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.025,
+      "phase": 4.319689898685965,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000634458689283992
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.025,
+      "phase": 4.71238898038469,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0005550158026023369
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.025,
+      "phase": 5.105088062083414,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00022803444348514556
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.025,
+      "phase": 5.497787143782138,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0002874093837443433
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.025,
+      "phase": 5.890486225480862,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00041803041735211604
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.05,
+      "phase": 0,
+      "valid": {
+        "uniform": 11,
+        "local": 28,
+        "signed": 29
+      },
+      "maxError": 0.013557156089665413
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.05,
+      "phase": 0.39269908169872414,
+      "valid": {
+        "uniform": 11,
+        "local": 36,
+        "signed": 200
+      },
+      "maxError": 0.0058968727673924335
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.05,
+      "phase": 0.7853981633974483,
+      "valid": {
+        "uniform": 11,
+        "local": 44,
+        "signed": 200
+      },
+      "maxError": 0.004186397916438838
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.05,
+      "phase": 1.1780972450961724,
+      "valid": {
+        "uniform": 11,
+        "local": 75,
+        "signed": 200
+      },
+      "maxError": 0.004394264989754789
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.05,
+      "phase": 1.5707963267948966,
+      "valid": {
+        "uniform": 11,
+        "local": 77,
+        "signed": 197
+      },
+      "maxError": 0.004000777211545142
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.05,
+      "phase": 1.9634954084936207,
+      "valid": {
+        "uniform": 11,
+        "local": 85,
+        "signed": 182
+      },
+      "maxError": 0.005730906608724927
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.05,
+      "phase": 2.356194490192345,
+      "valid": {
+        "uniform": 11,
+        "local": 76,
+        "signed": 172
+      },
+      "maxError": 0.006253774907713956
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.05,
+      "phase": 2.748893571891069,
+      "valid": {
+        "uniform": 11,
+        "local": 75,
+        "signed": 183
+      },
+      "maxError": 0.003409790384588777
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.05,
+      "phase": 3.141592653589793,
+      "valid": {
+        "uniform": 11,
+        "local": 67,
+        "signed": 158
+      },
+      "maxError": 0.0037442665428827865
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.05,
+      "phase": 3.5342917352885173,
+      "valid": {
+        "uniform": 11,
+        "local": 64,
+        "signed": 122
+      },
+      "maxError": 0.007031216751065857
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.05,
+      "phase": 3.9269908169872414,
+      "valid": {
+        "uniform": 11,
+        "local": 63,
+        "signed": 121
+      },
+      "maxError": 0.008686856954078153
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.05,
+      "phase": 4.319689898685965,
+      "valid": {
+        "uniform": 11,
+        "local": 63,
+        "signed": 102
+      },
+      "maxError": 0.013360929524229263
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.05,
+      "phase": 4.71238898038469,
+      "valid": {
+        "uniform": 11,
+        "local": 54,
+        "signed": 89
+      },
+      "maxError": 0.011588970966954507
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.05,
+      "phase": 5.105088062083414,
+      "valid": {
+        "uniform": 11,
+        "local": 52,
+        "signed": 200
+      },
+      "maxError": 0.003268205865896135
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.05,
+      "phase": 5.497787143782138,
+      "valid": {
+        "uniform": 11,
+        "local": 42,
+        "signed": 108
+      },
+      "maxError": 0.004234938697832851
+    },
+    {
+      "name": "teacher",
+      "offset": 0.0004,
+      "R": 0.05,
+      "phase": 5.890486225480862,
+      "valid": {
+        "uniform": 11,
+        "local": 37,
+        "signed": 53
+      },
+      "maxError": 0.010513743246332861
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.005,
+      "phase": 0,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.968411756864639e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.005,
+      "phase": 0.39269908169872414,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.642100808253046e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.005,
+      "phase": 0.7853981633974483,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.836145345063861e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.005,
+      "phase": 1.1780972450961724,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 6.658842256332928e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.005,
+      "phase": 1.5707963267948966,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 6.358691604903416e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.005,
+      "phase": 1.9634954084936207,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.119775036747362e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.005,
+      "phase": 2.356194490192345,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.0114807295536164e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.005,
+      "phase": 2.748893571891069,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.837781981142833e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.005,
+      "phase": 3.141592653589793,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.217477216946633e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.005,
+      "phase": 3.5342917352885173,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.427237095555376e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.005,
+      "phase": 3.9269908169872414,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.286209362265349e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.005,
+      "phase": 4.319689898685965,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 7.621648654776223e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.005,
+      "phase": 4.71238898038469,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 7.141413133071005e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.005,
+      "phase": 5.105088062083414,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.0295485830697177e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.005,
+      "phase": 5.497787143782138,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.1635523921428085e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.005,
+      "phase": 5.890486225480862,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.446490265428586e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.01,
+      "phase": 0,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000010229430309108575
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.01,
+      "phase": 0.39269908169872414,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000007620977713840717
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.01,
+      "phase": 0.7853981633974483,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000007305641733157944
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.01,
+      "phase": 1.1780972450961724,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000009849031815361237
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.01,
+      "phase": 1.5707963267948966,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000009518968222621676
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.01,
+      "phase": 1.9634954084936207,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000006618319492060584
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.01,
+      "phase": 2.356194490192345,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000006186287964544365
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.01,
+      "phase": 2.748893571891069,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000007275991187244067
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.01,
+      "phase": 3.141592653589793,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000007807311803695832
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.01,
+      "phase": 3.5342917352885173,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000006921664910142139
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.01,
+      "phase": 3.9269908169872414,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000008739399250878064
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.01,
+      "phase": 4.319689898685965,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000012914608544675575
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.01,
+      "phase": 4.71238898038469,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000012023183210070007
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.01,
+      "phase": 5.105088062083414,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000006327783747902537
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.01,
+      "phase": 5.497787143782138,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000006633929379661441
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.01,
+      "phase": 5.890486225480862,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000009233787300720693
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.025,
+      "phase": 0,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0004993505838877912
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.025,
+      "phase": 0.39269908169872414,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00032458925416495456
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.025,
+      "phase": 0.7853981633974483,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0002360435696344428
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.025,
+      "phase": 1.1780972450961724,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0003502918166588689
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.025,
+      "phase": 1.5707963267948966,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00034287184903395834
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.025,
+      "phase": 1.9634954084936207,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0003037333648065737
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.025,
+      "phase": 2.356194490192345,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0002673338208499559
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.025,
+      "phase": 2.748893571891069,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0002690874537804438
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.025,
+      "phase": 3.141592653589793,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00029303920990488713
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.025,
+      "phase": 3.5342917352885173,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00027929904929993295
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.025,
+      "phase": 3.9269908169872414,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0003617398047777179
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.025,
+      "phase": 4.319689898685965,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0005787653797305519
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.025,
+      "phase": 4.71238898038469,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0005343702564036741
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.025,
+      "phase": 5.105088062083414,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00022447733456469967
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.025,
+      "phase": 5.497787143782138,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00023035704552339963
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.025,
+      "phase": 5.890486225480862,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00043001864251433856
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.05,
+      "phase": 0,
+      "valid": {
+        "uniform": 11,
+        "local": 28,
+        "signed": 29
+      },
+      "maxError": 0.013923772168117791
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.05,
+      "phase": 0.39269908169872414,
+      "valid": {
+        "uniform": 11,
+        "local": 34,
+        "signed": 190
+      },
+      "maxError": 0.006522187857023612
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.05,
+      "phase": 0.7853981633974483,
+      "valid": {
+        "uniform": 11,
+        "local": 42,
+        "signed": 200
+      },
+      "maxError": 0.004151818517119621
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.05,
+      "phase": 1.1780972450961724,
+      "valid": {
+        "uniform": 11,
+        "local": 73,
+        "signed": 200
+      },
+      "maxError": 0.004434875646394477
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.05,
+      "phase": 1.5707963267948966,
+      "valid": {
+        "uniform": 11,
+        "local": 77,
+        "signed": 197
+      },
+      "maxError": 0.004255393840283219
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.05,
+      "phase": 1.9634954084936207,
+      "valid": {
+        "uniform": 11,
+        "local": 86,
+        "signed": 169
+      },
+      "maxError": 0.006701032149764664
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.05,
+      "phase": 2.356194490192345,
+      "valid": {
+        "uniform": 11,
+        "local": 76,
+        "signed": 156
+      },
+      "maxError": 0.00725858382458204
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.05,
+      "phase": 2.748893571891069,
+      "valid": {
+        "uniform": 11,
+        "local": 77,
+        "signed": 185
+      },
+      "maxError": 0.003612306717520433
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.05,
+      "phase": 3.141592653589793,
+      "valid": {
+        "uniform": 11,
+        "local": 66,
+        "signed": 151
+      },
+      "maxError": 0.004113781795153141
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.05,
+      "phase": 3.5342917352885173,
+      "valid": {
+        "uniform": 11,
+        "local": 62,
+        "signed": 112
+      },
+      "maxError": 0.007213392643617416
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.05,
+      "phase": 3.9269908169872414,
+      "valid": {
+        "uniform": 11,
+        "local": 63,
+        "signed": 120
+      },
+      "maxError": 0.006077025040893068
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.05,
+      "phase": 4.319689898685965,
+      "valid": {
+        "uniform": 11,
+        "local": 66,
+        "signed": 111
+      },
+      "maxError": 0.010782910945269975
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.05,
+      "phase": 4.71238898038469,
+      "valid": {
+        "uniform": 11,
+        "local": 56,
+        "signed": 94
+      },
+      "maxError": 0.010135166187825149
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.05,
+      "phase": 5.105088062083414,
+      "valid": {
+        "uniform": 11,
+        "local": 54,
+        "signed": 200
+      },
+      "maxError": 0.0033024713346448175
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.05,
+      "phase": 5.497787143782138,
+      "valid": {
+        "uniform": 11,
+        "local": 43,
+        "signed": 178
+      },
+      "maxError": 0.004299393909559451
+    },
+    {
+      "name": "learned",
+      "offset": 0,
+      "R": 0.05,
+      "phase": 5.890486225480862,
+      "valid": {
+        "uniform": 11,
+        "local": 38,
+        "signed": 56
+      },
+      "maxError": 0.010152035229218391
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.005,
+      "phase": 0,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.940324543275643e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.005,
+      "phase": 0.39269908169872414,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.6058607404515297e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.005,
+      "phase": 0.7853981633974483,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.879753756475494e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.005,
+      "phase": 1.1780972450961724,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 6.675357212322809e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.005,
+      "phase": 1.5707963267948966,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 6.352797896329207e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.005,
+      "phase": 1.9634954084936207,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.091574238148008e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.005,
+      "phase": 2.356194490192345,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.11463257744321e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.005,
+      "phase": 2.748893571891069,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.815148124370014e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.005,
+      "phase": 3.141592653589793,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.190111206155589e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.005,
+      "phase": 3.5342917352885173,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.3911557402437016e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.005,
+      "phase": 3.9269908169872414,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.344196144323644e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.005,
+      "phase": 4.319689898685965,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 7.647520946168132e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.005,
+      "phase": 4.71238898038469,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 7.143565226976798e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.005,
+      "phase": 5.105088062083414,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.0093959318251077e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.005,
+      "phase": 5.497787143782138,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.2543540122114836e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.005,
+      "phase": 5.890486225480862,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.425542624190692e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.01,
+      "phase": 0,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000010184530579026311
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.01,
+      "phase": 0.39269908169872414,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000007562228000522341
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.01,
+      "phase": 0.7853981633974483,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000007367236770987364
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.01,
+      "phase": 1.1780972450961724,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00000986741997321136
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.01,
+      "phase": 1.5707963267948966,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000009503827248468537
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.01,
+      "phase": 1.9634954084936207,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0000065669674507288145
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.01,
+      "phase": 2.356194490192345,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000006359011204454999
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.01,
+      "phase": 2.748893571891069,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000007239686796389027
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.01,
+      "phase": 3.141592653589793,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000007764684376743011
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.01,
+      "phase": 3.5342917352885173,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000006864208160350171
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.01,
+      "phase": 3.9269908169872414,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000008847321577518752
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.01,
+      "phase": 4.319689898685965,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000012967220641043081
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.01,
+      "phase": 4.71238898038469,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000012033017693208757
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.01,
+      "phase": 5.105088062083414,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000006302297517936097
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.01,
+      "phase": 5.497787143782138,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000006765691983782474
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.01,
+      "phase": 5.890486225480862,
+      "valid": {
+        "uniform": 200,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000009202992638154874
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.025,
+      "phase": 0,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0004976499275412223
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.025,
+      "phase": 0.39269908169872414,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00032223366535200434
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.025,
+      "phase": 0.7853981633974483,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0002363469230909099
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.025,
+      "phase": 1.1780972450961724,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0003516126817574347
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.025,
+      "phase": 1.5707963267948966,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0003423976635766309
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.025,
+      "phase": 1.9634954084936207,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0003021229468017191
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.025,
+      "phase": 2.356194490192345,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00026583807673107935
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.025,
+      "phase": 2.748893571891069,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0002684852190847466
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.025,
+      "phase": 3.141592653589793,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00029207780384448497
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.025,
+      "phase": 3.5342917352885173,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0002790802006028963
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.025,
+      "phase": 3.9269908169872414,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0003677144951892727
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.025,
+      "phase": 4.319689898685965,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0005825050503908117
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.025,
+      "phase": 4.71238898038469,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0005358493413177052
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.025,
+      "phase": 5.105088062083414,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00022436000246550908
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.025,
+      "phase": 5.497787143782138,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00023267402821124298
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.025,
+      "phase": 5.890486225480862,
+      "valid": {
+        "uniform": 74,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00042930669636264627
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.05,
+      "phase": 0,
+      "valid": {
+        "uniform": 11,
+        "local": 28,
+        "signed": 29
+      },
+      "maxError": 0.013909675113797464
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.05,
+      "phase": 0.39269908169872414,
+      "valid": {
+        "uniform": 11,
+        "local": 34,
+        "signed": 192
+      },
+      "maxError": 0.006484228811794779
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.05,
+      "phase": 0.7853981633974483,
+      "valid": {
+        "uniform": 11,
+        "local": 42,
+        "signed": 200
+      },
+      "maxError": 0.004154707970479307
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.05,
+      "phase": 1.1780972450961724,
+      "valid": {
+        "uniform": 11,
+        "local": 74,
+        "signed": 200
+      },
+      "maxError": 0.00443386633236256
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.05,
+      "phase": 1.5707963267948966,
+      "valid": {
+        "uniform": 11,
+        "local": 77,
+        "signed": 197
+      },
+      "maxError": 0.004237211803422728
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.05,
+      "phase": 1.9634954084936207,
+      "valid": {
+        "uniform": 11,
+        "local": 86,
+        "signed": 169
+      },
+      "maxError": 0.006632373933156256
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.05,
+      "phase": 2.356194490192345,
+      "valid": {
+        "uniform": 11,
+        "local": 76,
+        "signed": 157
+      },
+      "maxError": 0.007172000805833997
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.05,
+      "phase": 2.748893571891069,
+      "valid": {
+        "uniform": 11,
+        "local": 77,
+        "signed": 187
+      },
+      "maxError": 0.003583811480465236
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.05,
+      "phase": 3.141592653589793,
+      "valid": {
+        "uniform": 11,
+        "local": 66,
+        "signed": 152
+      },
+      "maxError": 0.0040805667253117385
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.05,
+      "phase": 3.5342917352885173,
+      "valid": {
+        "uniform": 11,
+        "local": 62,
+        "signed": 112
+      },
+      "maxError": 0.007175659804245154
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.05,
+      "phase": 3.9269908169872414,
+      "valid": {
+        "uniform": 11,
+        "local": 63,
+        "signed": 121
+      },
+      "maxError": 0.006150831897765396
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.05,
+      "phase": 4.319689898685965,
+      "valid": {
+        "uniform": 11,
+        "local": 66,
+        "signed": 110
+      },
+      "maxError": 0.010935405584771707
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.05,
+      "phase": 4.71238898038469,
+      "valid": {
+        "uniform": 11,
+        "local": 55,
+        "signed": 94
+      },
+      "maxError": 0.01022112897307282
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.05,
+      "phase": 5.105088062083414,
+      "valid": {
+        "uniform": 11,
+        "local": 54,
+        "signed": 200
+      },
+      "maxError": 0.0033019305200189066
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.05,
+      "phase": 5.497787143782138,
+      "valid": {
+        "uniform": 11,
+        "local": 43,
+        "signed": 177
+      },
+      "maxError": 0.004298267299705792
+    },
+    {
+      "name": "learned",
+      "offset": 0.000025,
+      "R": 0.05,
+      "phase": 5.890486225480862,
+      "valid": {
+        "uniform": 11,
+        "local": 38,
+        "signed": 56
+      },
+      "maxError": 0.010176779427383051
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.005,
+      "phase": 0,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.857936050364794e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.005,
+      "phase": 0.39269908169872414,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.4988040234964e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.005,
+      "phase": 0.7853981633974483,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.011332227820893e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.005,
+      "phase": 1.1780972450961724,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 6.722922801593985e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.005,
+      "phase": 1.5707963267948966,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 6.334001901774528e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.005,
+      "phase": 1.9634954084936207,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.0081652018559946e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.005,
+      "phase": 2.356194490192345,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.4376335569334384e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.005,
+      "phase": 2.748893571891069,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.749372365763487e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.005,
+      "phase": 3.141592653589793,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.109922578371526e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.005,
+      "phase": 3.5342917352885173,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.2845836925770805e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.005,
+      "phase": 3.9269908169872414,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.520977035130868e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.005,
+      "phase": 4.319689898685965,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 7.725669555822153e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.005,
+      "phase": 4.71238898038469,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 7.14890100528297e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.005,
+      "phase": 5.105088062083414,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 3.9497337808021907e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.005,
+      "phase": 5.497787143782138,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.527525325029811e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.005,
+      "phase": 5.890486225480862,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.36594813427377e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.01,
+      "phase": 0,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00001005280735909546
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.01,
+      "phase": 0.39269908169872414,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000007388647912792856
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.01,
+      "phase": 0.7853981633974483,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000007549434311791416
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.01,
+      "phase": 1.1780972450961724,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000009927509875321528
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.01,
+      "phase": 1.5707963267948966,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000009467659495963454
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.01,
+      "phase": 1.9634954084936207,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0000064227609751819505
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.01,
+      "phase": 2.356194490192345,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000006894225288441526
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.01,
+      "phase": 2.748893571891069,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000007134180768579604
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.01,
+      "phase": 3.141592653589793,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000007639886052175501
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.01,
+      "phase": 3.5342917352885173,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000006696834748407442
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.01,
+      "phase": 3.9269908169872414,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00000916969035006458
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.01,
+      "phase": 4.319689898685965,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000013122180581140973
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.01,
+      "phase": 4.71238898038469,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00001206369455641023
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.01,
+      "phase": 5.105088062083414,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000006227519986628228
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.01,
+      "phase": 5.497787143782138,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00000716021791175369
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.01,
+      "phase": 5.890486225480862,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000009113612770952729
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.025,
+      "phase": 0,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0004926654046362184
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.025,
+      "phase": 0.39269908169872414,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0003152748787349271
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.025,
+      "phase": 0.7853981633974483,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00024459236166686336
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.025,
+      "phase": 1.1780972450961724,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00035555032436051544
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.025,
+      "phase": 1.5707963267948966,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0003413496072950302
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.025,
+      "phase": 1.9634954084936207,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0002983077368529429
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.025,
+      "phase": 2.356194490192345,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0002628437114642094
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.025,
+      "phase": 2.748893571891069,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00026751003204706004
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.025,
+      "phase": 3.141592653589793,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0002897306323264825
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.025,
+      "phase": 3.5342917352885173,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00027969467925405793
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.025,
+      "phase": 3.9269908169872414,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0003861117321490813
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.025,
+      "phase": 4.319689898685965,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0005936806599285058
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.025,
+      "phase": 4.71238898038469,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000540261495885956
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.025,
+      "phase": 5.105088062083414,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00022445182925695943
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.025,
+      "phase": 5.497787143782138,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0002443917816486764
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.025,
+      "phase": 5.890486225480862,
+      "valid": {
+        "uniform": 75,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00042728611495438935
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.05,
+      "phase": 0,
+      "valid": {
+        "uniform": 11,
+        "local": 28,
+        "signed": 29
+      },
+      "maxError": 0.013870859759630202
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.05,
+      "phase": 0.39269908169872414,
+      "valid": {
+        "uniform": 11,
+        "local": 34,
+        "signed": 196
+      },
+      "maxError": 0.006372449528535164
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.05,
+      "phase": 0.7853981633974483,
+      "valid": {
+        "uniform": 11,
+        "local": 42,
+        "signed": 200
+      },
+      "maxError": 0.004164622249463056
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.05,
+      "phase": 1.1780972450961724,
+      "valid": {
+        "uniform": 11,
+        "local": 74,
+        "signed": 200
+      },
+      "maxError": 0.004431320216484034
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.05,
+      "phase": 1.5707963267948966,
+      "valid": {
+        "uniform": 11,
+        "local": 77,
+        "signed": 197
+      },
+      "maxError": 0.004180615295073576
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.05,
+      "phase": 1.9634954084936207,
+      "valid": {
+        "uniform": 11,
+        "local": 86,
+        "signed": 172
+      },
+      "maxError": 0.006426711290419988
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.05,
+      "phase": 2.356194490192345,
+      "valid": {
+        "uniform": 11,
+        "local": 76,
+        "signed": 160
+      },
+      "maxError": 0.006929310925091587
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.05,
+      "phase": 2.748893571891069,
+      "valid": {
+        "uniform": 11,
+        "local": 77,
+        "signed": 191
+      },
+      "maxError": 0.003512215833115201
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.05,
+      "phase": 3.141592653589793,
+      "valid": {
+        "uniform": 11,
+        "local": 66,
+        "signed": 154
+      },
+      "maxError": 0.003991272997559468
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.05,
+      "phase": 3.5342917352885173,
+      "valid": {
+        "uniform": 11,
+        "local": 63,
+        "signed": 114
+      },
+      "maxError": 0.007084085876306707
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.05,
+      "phase": 3.9269908169872414,
+      "valid": {
+        "uniform": 11,
+        "local": 63,
+        "signed": 121
+      },
+      "maxError": 0.006527182684886308
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.05,
+      "phase": 4.319689898685965,
+      "valid": {
+        "uniform": 11,
+        "local": 65,
+        "signed": 108
+      },
+      "maxError": 0.011408280774217608
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.05,
+      "phase": 4.71238898038469,
+      "valid": {
+        "uniform": 11,
+        "local": 55,
+        "signed": 93
+      },
+      "maxError": 0.010493698858804025
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.05,
+      "phase": 5.105088062083414,
+      "valid": {
+        "uniform": 11,
+        "local": 54,
+        "signed": 200
+      },
+      "maxError": 0.0033003681657494204
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.05,
+      "phase": 5.497787143782138,
+      "valid": {
+        "uniform": 11,
+        "local": 42,
+        "signed": 120
+      },
+      "maxError": 0.00429497334261523
+    },
+    {
+      "name": "learned",
+      "offset": 0.0001,
+      "R": 0.05,
+      "phase": 5.890486225480862,
+      "valid": {
+        "uniform": 11,
+        "local": 38,
+        "signed": 55
+      },
+      "maxError": 0.010258783945505522
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.005,
+      "phase": 0,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.564289401371835e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.005,
+      "phase": 0.39269908169872414,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.094079566336151e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.005,
+      "phase": 0.7853981633974483,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.551516214213639e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.005,
+      "phase": 1.1780972450961724,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 6.92279427885157e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.005,
+      "phase": 1.5707963267948966,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 6.282591081551086e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.005,
+      "phase": 1.9634954084936207,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.920685758599164e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.005,
+      "phase": 2.356194490192345,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.840585830113528e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.005,
+      "phase": 2.748893571891069,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.538926980387089e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.005,
+      "phase": 3.141592653589793,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.825957862730779e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.005,
+      "phase": 3.5342917352885173,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.258074518791201e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.005,
+      "phase": 3.9269908169872414,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 6.2425073253907e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.005,
+      "phase": 4.319689898685965,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 8.048665471053837e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.005,
+      "phase": 4.71238898038469,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 7.174390067769265e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.005,
+      "phase": 5.105088062083414,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 4.7308825157547934e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.005,
+      "phase": 5.497787143782138,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.684320268192289e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.005,
+      "phase": 5.890486225480862,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 5.171654006745948e-7
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.01,
+      "phase": 0,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000009578415160004204
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.01,
+      "phase": 0.39269908169872414,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000006732206150224875
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.01,
+      "phase": 0.7853981633974483,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000008823882778255181
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.01,
+      "phase": 1.1780972450961724,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000010173641655933274
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.01,
+      "phase": 1.5707963267948966,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00000933472239799661
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.01,
+      "phase": 1.9634954084936207,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000007794506569373675
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.01,
+      "phase": 2.356194490192345,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000009308016320197702
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.01,
+      "phase": 2.748893571891069,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000007185604599689154
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.01,
+      "phase": 3.141592653589793,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000007543559698241431
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.01,
+      "phase": 3.5342917352885173,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000006929575936810013
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.01,
+      "phase": 3.9269908169872414,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000010500752815833314
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.01,
+      "phase": 4.319689898685965,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000013768522537038803
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.01,
+      "phase": 4.71238898038469,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000012192318370542744
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.01,
+      "phase": 5.105088062083414,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000007161384368554786
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.01,
+      "phase": 5.497787143782138,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000008811934863448237
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.01,
+      "phase": 5.890486225480862,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.000008827206191332187
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.025,
+      "phase": 0,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0004746013468533615
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.025,
+      "phase": 0.39269908169872414,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00028904277126683196
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.025,
+      "phase": 0.7853981633974483,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0002985977579855714
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.025,
+      "phase": 1.1780972450961724,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0003762462382283928
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.025,
+      "phase": 1.5707963267948966,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00034201680962643295
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.025,
+      "phase": 1.9634954084936207,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0003069116880147243
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.025,
+      "phase": 2.356194490192345,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0003419982167679829
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.025,
+      "phase": 2.748893571891069,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0002715522827241476
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.025,
+      "phase": 3.141592653589793,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00028568757917935033
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.025,
+      "phase": 3.5342917352885173,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00029993445038977275
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.025,
+      "phase": 3.9269908169872414,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0004630266490074129
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.025,
+      "phase": 4.319689898685965,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0006401106137344334
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.025,
+      "phase": 4.71238898038469,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0005596512990241971
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.025,
+      "phase": 5.105088062083414,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00022921720957128758
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.025,
+      "phase": 5.497787143782138,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.00028975526062501
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.025,
+      "phase": 5.890486225480862,
+      "valid": {
+        "uniform": 11,
+        "local": 200,
+        "signed": 200
+      },
+      "maxError": 0.0004214145597705478
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.05,
+      "phase": 0,
+      "valid": {
+        "uniform": 11,
+        "local": 28,
+        "signed": 28
+      },
+      "maxError": 0.013753811919581747
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.05,
+      "phase": 0.39269908169872414,
+      "valid": {
+        "uniform": 11,
+        "local": 36,
+        "signed": 200
+      },
+      "maxError": 0.005957948143876639
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.05,
+      "phase": 0.7853981633974483,
+      "valid": {
+        "uniform": 11,
+        "local": 43,
+        "signed": 200
+      },
+      "maxError": 0.004220388200651996
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.05,
+      "phase": 1.1780972450961724,
+      "valid": {
+        "uniform": 11,
+        "local": 74,
+        "signed": 200
+      },
+      "maxError": 0.004428619135040542
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.05,
+      "phase": 1.5707963267948966,
+      "valid": {
+        "uniform": 11,
+        "local": 76,
+        "signed": 197
+      },
+      "maxError": 0.004020766319670342
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.05,
+      "phase": 1.9634954084936207,
+      "valid": {
+        "uniform": 11,
+        "local": 84,
+        "signed": 182
+      },
+      "maxError": 0.005683757248310201
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.05,
+      "phase": 2.356194490192345,
+      "valid": {
+        "uniform": 11,
+        "local": 75,
+        "signed": 172
+      },
+      "maxError": 0.006309793505222161
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.05,
+      "phase": 2.748893571891069,
+      "valid": {
+        "uniform": 11,
+        "local": 75,
+        "signed": 183
+      },
+      "maxError": 0.003436233318128494
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.05,
+      "phase": 3.141592653589793,
+      "valid": {
+        "uniform": 11,
+        "local": 67,
+        "signed": 158
+      },
+      "maxError": 0.0037654560183597134
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.05,
+      "phase": 3.5342917352885173,
+      "valid": {
+        "uniform": 11,
+        "local": 64,
+        "signed": 122
+      },
+      "maxError": 0.007089156034041958
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.05,
+      "phase": 3.9269908169872414,
+      "valid": {
+        "uniform": 11,
+        "local": 63,
+        "signed": 121
+      },
+      "maxError": 0.008790642732151825
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.05,
+      "phase": 4.319689898685965,
+      "valid": {
+        "uniform": 11,
+        "local": 63,
+        "signed": 102
+      },
+      "maxError": 0.013537018251424646
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.05,
+      "phase": 4.71238898038469,
+      "valid": {
+        "uniform": 11,
+        "local": 53,
+        "signed": 89
+      },
+      "maxError": 0.011726037540508582
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.05,
+      "phase": 5.105088062083414,
+      "valid": {
+        "uniform": 11,
+        "local": 52,
+        "signed": 200
+      },
+      "maxError": 0.0033067211835087046
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.05,
+      "phase": 5.497787143782138,
+      "valid": {
+        "uniform": 11,
+        "local": 42,
+        "signed": 106
+      },
+      "maxError": 0.004285263289906918
+    },
+    {
+      "name": "learned",
+      "offset": 0.0004,
+      "R": 0.05,
+      "phase": 5.890486225480862,
+      "valid": {
+        "uniform": 11,
+        "local": 37,
+        "signed": 53
+      },
+      "maxError": 0.010638925627332029
+    }
+  ]
+}
