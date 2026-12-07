@@ -1,0 +1,38 @@
+{
+  "ref": "59ba81ffb6a108e373c8ddc19ae5d19a387c3a02",
+  "files": [
+    {
+      "path": "research/2026-12-07-latent-certificate/run.cjs",
+      "blob": "458d8c4ef80ee87ea70d73462ff217052312f324"
+    },
+    {
+      "path": "research/2026-12-07-sparse-normal-form/results.json",
+      "blob": "2a34b5d983a6b05e989c30a1485336284081c448"
+    },
+    {
+      "path": "research/2026-12-07-compiled-center/results.json",
+      "blob": "45c3665cf7e3c16c9b6475badd38e5fdd3d0535e"
+    },
+    {
+      "path": "research/2026-12-07-bounded-sparse/results.json",
+      "blob": "1ce1038391345bc016ece66541ab3386375ce80e"
+    },
+    {
+      "path": "research/2026-12-07-trajectory-tube/results.json",
+      "blob": "082714058547e44855b0bde4378c5f1985896bb0"
+    },
+    {
+      "path": "research/2026-12-07-latent-certificate/results.json",
+      "blob": "07aaafe7233771cd5b568cb14776064804681313"
+    },
+    {
+      "path": "research/2026-12-07-latent-certificate/summary.svg",
+      "blob": "002e06bc3f6a4441667c0c2c36a1070d81990ce7"
+    }
+  ],
+  "exactJSON": true,
+  "exactSVG": true,
+  "standaloneNode": false,
+  "renderedSVG": false,
+  "paidCompute": 0
+}
