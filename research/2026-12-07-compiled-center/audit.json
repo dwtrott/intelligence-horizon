@@ -1,0 +1,7 @@
+{
+  "repeatJson": true,
+  "repeatSVG": true,
+  "run.cjs": true,
+  "results.json": true,
+  "summary.svg": true
+}
