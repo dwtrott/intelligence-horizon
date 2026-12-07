@@ -1,0 +1,42 @@
+{
+  "teacher": [
+    {
+      "offset": 0.000025,
+      "radius": 0.009639450243878257,
+      "radialSquaredMultiplier": 0.9999329467508573,
+      "angle": 0.02677747291472597
+    },
+    {
+      "offset": 0.0001,
+      "radius": 0.019443897246203077,
+      "radialSquaredMultiplier": 0.9997322806451544,
+      "angle": 0.026490716658495676
+    },
+    {
+      "offset": 0.0004,
+      "radius": 0.0403544378780791,
+      "radialSquaredMultiplier": 0.9989369949787239,
+      "angle": 0.025334515684540017
+    }
+  ],
+  "learned": [
+    {
+      "offset": 0.000025,
+      "radius": 0.009659459993325046,
+      "radialSquaredMultiplier": 0.9999325742948274,
+      "angle": 0.026707397647666237
+    },
+    {
+      "offset": 0.0001,
+      "radius": 0.019486867973029277,
+      "radialSquaredMultiplier": 0.9997307964074333,
+      "angle": 0.026418669160888655
+    },
+    {
+      "offset": 0.0004,
+      "radius": 0.040468130529348285,
+      "radialSquaredMultiplier": 0.9989311519062586,
+      "angle": 0.02525322791507093
+    }
+  ]
+}
