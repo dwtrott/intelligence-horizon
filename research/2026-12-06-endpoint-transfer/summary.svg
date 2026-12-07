@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" width="1000" height="800"><rect width="1000" height="800" fill="white"/><g font-family="Arial,sans-serif" fill="#17212b">
+<text x="40" y="38" font-size="25" font-weight="bold">Independent downstream endpoint transfer</text>
+<text x="40" y="64" font-size="15" >48 terminal configurations; 46 task scores; 1,104 targets. Exploratory, not same-run dynamics.</text>
+<text x="40" y="103" font-size="17" font-weight="bold">A   Point MSE × 1000</text>
+<text x="40" y="149" font-size="12" >Persistence</text>
+<rect x="190" y="135" width="205.51992661341146" height="18" fill="#9099a5"/>
+<text x="400.5199266134115" y="149" font-size="12" >0.971</text>
+<text x="40" y="179" font-size="12" >Historical increments</text>
+<rect x="190" y="165" width="217.39130434782612" height="18" fill="#9099a5"/>
+<text x="412.3913043478261" y="179" font-size="12" >1.027</text>
+<text x="40" y="209" font-size="12" >Own-state driver</text>
+<rect x="190" y="195" width="198.49391002421515" height="18" fill="#0072B2"/>
+<text x="393.49391002421515" y="209" font-size="12" >0.938</text>
+<text x="40" y="239" font-size="12" >Aggregate proxy</text>
+<rect x="190" y="225" width="197.56022276835125" height="18" fill="#009E73"/>
+<text x="392.56022276835125" y="239" font-size="12" >0.934</text>
+<text x="40" y="269" font-size="12" >Compact nonlinear</text>
+<rect x="190" y="255" width="197.71237400180237" height="18" fill="#56B4E9"/>
+<text x="392.71237400180235" y="269" font-size="12" >0.934</text>
+<text x="40" y="299" font-size="12" >Full nonlinear</text>
+<rect x="190" y="285" width="200.38394641317296" height="18" fill="#D55E00"/>
+<text x="395.38394641317296" y="299" font-size="12" >0.947</text>
+<line x1="190" y1="127" x2="190" y2="315" stroke="#aab4be" stroke-width="1" />
+<text x="525" y="103" font-size="17" font-weight="bold">B   Event log loss</text>
+<text x="525" y="149" font-size="12" >Persistence</text>
+<rect x="675" y="135" width="214.43855692672687" height="18" fill="#9099a5"/>
+<text x="894.4385569267268" y="149" font-size="12" >0.295</text>
+<text x="525" y="179" font-size="12" >Historical increments</text>
+<rect x="675" y="165" width="209.87738547042596" height="18" fill="#9099a5"/>
+<text x="889.8773854704259" y="179" font-size="12" >0.289</text>
+<text x="525" y="209" font-size="12" >Own-state driver</text>
+<rect x="675" y="195" width="208.63924511827793" height="18" fill="#0072B2"/>
+<text x="888.6392451182779" y="209" font-size="12" >0.287</text>
+<text x="525" y="239" font-size="12" >Aggregate proxy</text>
+<rect x="675" y="225" width="209.34796218710915" height="18" fill="#009E73"/>
+<text x="889.3479621871091" y="239" font-size="12" >0.288</text>
+<text x="525" y="269" font-size="12" >Compact nonlinear</text>
+<rect x="675" y="255" width="209.63490735969103" height="18" fill="#56B4E9"/>
+<text x="889.634907359691" y="269" font-size="12" >0.289</text>
+<text x="525" y="299" font-size="12" >Full nonlinear</text>
+<rect x="675" y="285" width="209.38574612260035" height="18" fill="#D55E00"/>
+<text x="889.3857461226004" y="299" font-size="12" >0.289</text>
+<text x="525" y="329" font-size="12" >Event prevalence</text>
+<rect x="675" y="315" width="217.3913043478261" height="18" fill="#9099a5"/>
+<text x="897.3913043478261" y="329" font-size="12" >0.300</text>
+<line x1="675" y1="127" x2="675" y2="345" stroke="#aab4be" stroke-width="1" />
+<text x="40" y="373" font-size="18" font-weight="bold">C   Static elimination fails to preserve oscillatory instability</text>
+<line x1="80" y1="725" x2="80" y2="425" stroke="#aab4be" stroke-width="1" />
+<text x="80" y="747" font-size="12" text-anchor="middle">0.0</text>
+<line x1="291.25" y1="725" x2="291.25" y2="425" stroke="#aab4be" stroke-width="1" />
+<text x="291.25" y="747" font-size="12" text-anchor="middle">0.5</text>
+<line x1="502.5" y1="725" x2="502.5" y2="425" stroke="#aab4be" stroke-width="1" />
+<text x="502.5" y="747" font-size="12" text-anchor="middle">1.0</text>
+<line x1="713.75" y1="725" x2="713.75" y2="425" stroke="#aab4be" stroke-width="1" />
+<text x="713.75" y="747" font-size="12" text-anchor="middle">1.5</text>
+<line x1="925" y1="725" x2="925" y2="425" stroke="#aab4be" stroke-width="1" />
+<text x="925" y="747" font-size="12" text-anchor="middle">2.0</text>
+<line x1="80" y1="725" x2="925" y2="725" stroke="#aab4be" stroke-width="1" />
+<text x="70" y="729" font-size="12" text-anchor="end">0.00</text>
+<line x1="80" y1="675" x2="925" y2="675" stroke="#aab4be" stroke-width="1" />
+<text x="70" y="679" font-size="12" text-anchor="end">0.25</text>
+<line x1="80" y1="625" x2="925" y2="625" stroke="#aab4be" stroke-width="1" />
+<text x="70" y="629" font-size="12" text-anchor="end">0.50</text>
+<line x1="80" y1="575" x2="925" y2="575" stroke="#aab4be" stroke-width="1" />
+<text x="70" y="579" font-size="12" text-anchor="end">0.75</text>
+<line x1="80" y1="525" x2="925" y2="525" stroke="#aab4be" stroke-width="1" />
+<text x="70" y="529" font-size="12" text-anchor="end">1.00</text>
+<line x1="80" y1="475" x2="925" y2="475" stroke="#aab4be" stroke-width="1" />
+<text x="70" y="479" font-size="12" text-anchor="end">1.25</text>
+<line x1="80" y1="425" x2="925" y2="425" stroke="#aab4be" stroke-width="1" />
+<text x="70" y="429" font-size="12" text-anchor="end">1.50</text>
+<line x1="80" y1="525" x2="925" y2="525" stroke="#777" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M80.00 585.00 L88.45 587.89 L96.90 590.84 L105.35 593.85 L113.80 596.94 L122.25 600.10 L130.70 603.34 L139.15 606.68 L147.60 610.11 L156.05 613.64 L164.50 617.30 L172.95 621.08 L181.40 625.00 L189.85 629.08 L198.30 633.35 L206.75 637.82 L215.20 642.54 L223.65 647.54 L232.10 652.89 L240.55 658.67 L249.00 665.00 L257.45 672.08 L265.90 680.28 L274.35 690.36 L282.80 705.00 L291.25 705.00 L299.70 690.36 L308.15 680.28 L316.60 672.08 L325.05 665.00 L333.50 658.67 L341.95 652.89 L350.40 647.54 L358.85 642.54 L367.30 637.82 L375.75 633.35 L384.20 629.08 L392.65 625.00 L401.10 621.08 L409.55 617.30 L418.00 613.64 L426.45 610.11 L434.90 606.68 L443.35 603.34 L451.80 600.10 L460.25 596.94 L468.70 593.85 L477.15 590.84 L485.60 587.89 L494.05 585.00 L502.50 582.17 L510.95 579.40 L519.40 576.68 L527.85 574.00 L536.30 571.38 L544.75 568.80 L553.20 566.25 L561.65 563.75 L570.10 561.29 L578.55 558.87 L587.00 556.48 L595.45 554.12 L603.90 551.79 L612.35 549.50 L620.80 547.24 L629.25 545.00 L637.70 542.79 L646.15 540.61 L654.60 538.45 L663.05 536.32 L671.50 534.21 L679.95 532.13 L688.40 530.06 L696.85 528.02 L705.30 526.00 L713.75 524.00 L722.20 522.02 L730.65 520.06 L739.10 518.12 L747.55 516.19 L756.00 514.29 L764.45 512.40 L772.90 510.52 L781.35 508.67 L789.80 506.83 L798.25 505.00 L806.70 503.19 L815.15 501.39 L823.60 499.61 L832.05 497.84 L840.50 496.09 L848.95 494.35 L857.40 492.62 L865.85 490.91 L874.30 489.20 L882.75 487.51 L891.20 485.83 L899.65 484.17 L908.10 482.51 L916.55 480.87 L925.00 479.24" fill="none" stroke="#D55E00" stroke-width="3"/>
+<path d="M80.00 585.00 L88.45 587.35 L96.90 589.71 L105.35 592.06 L113.80 594.41 L122.25 596.76 L130.70 599.12 L139.15 601.47 L147.60 603.82 L156.05 606.18 L164.50 608.53 L172.95 610.88 L181.40 613.24 L189.85 615.59 L198.30 617.94 L206.75 620.29 L215.20 622.65 L223.65 625.00 L232.10 627.35 L240.55 629.71 L249.00 632.06 L257.45 634.41 L265.90 636.76 L274.35 639.12 L282.80 641.47 L291.25 643.82 L299.70 646.18 L308.15 648.53 L316.60 650.88 L325.05 653.24 L333.50 655.59 L341.95 657.94 L350.40 660.29 L358.85 662.65 L367.30 665.00 L375.75 667.35 L384.20 669.71 L392.65 672.06 L401.10 674.41 L409.55 676.76 L418.00 679.12 L426.45 681.47 L434.90 683.82 L443.35 686.18 L451.80 688.53 L460.25 690.88 L468.70 693.24 L477.15 695.59 L485.60 697.94 L494.05 700.29 L502.50 702.65 L510.95 705.00 L519.40 707.35 L527.85 709.71 L536.30 712.06 L544.75 714.41 L553.20 716.76 L561.65 719.12 L570.10 721.47 L578.55 723.82 L587.00 723.82 L595.45 721.47 L603.90 719.12 L612.35 716.76 L620.80 714.41 L629.25 712.06 L637.70 709.71 L646.15 707.35 L654.60 705.00 L663.05 702.65 L671.50 700.29 L679.95 697.94 L688.40 695.59 L696.85 693.24 L705.30 690.88 L713.75 688.53 L722.20 686.18 L730.65 683.82 L739.10 681.47 L747.55 679.12 L756.00 676.76 L764.45 674.41 L772.90 672.06 L781.35 669.71 L789.80 667.35 L798.25 665.00 L806.70 662.65 L815.15 660.29 L823.60 657.94 L832.05 655.59 L840.50 653.24 L848.95 650.88 L857.40 648.53 L865.85 646.18 L874.30 643.82 L882.75 641.47 L891.20 639.12 L899.65 636.76 L908.10 634.41 L916.55 632.06 L925.00 629.71" fill="none" stroke="#0072B2" stroke-width="3"/>
+<line x1="100" y1="400" x2="135" y2="400" stroke="#D55E00" stroke-width="3" />
+<text x="145" y="405" font-size="14" >Full Jacobian radius</text>
+<line x1="380" y1="400" x2="415" y2="400" stroke="#0072B2" stroke-width="3" />
+<text x="425" y="405" font-size="14" >Static reduced radius</text>
+<text x="505" y="770" font-size="14" text-anchor="middle">Negative feedback magnitude k</text>
+<text x="40" y="790" font-size="13" >Constructed bounded tanh map; not an empirical LLM transition.</text>
+</g></svg>
