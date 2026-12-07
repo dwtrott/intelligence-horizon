@@ -1,0 +1,11 @@
+{
+  "sourceCommit": "f72f397cf32977fc6358f2076764d23c29a374bf",
+  "sourceBlob": "a21a61e89b6a32bf487be8f30c8284d6cebea517",
+  "inputBlob": "979a3dcb6786a29213bec3ea3a427c514c79975b",
+  "repeatedCoreExact": true,
+  "heldoutMutation": "After splitting and normalizing, replace each test x_j by -2*x_j+1+j/30",
+  "all150ModelsSleepAndFinalStatesIdentical": true,
+  "scoresChanged": true,
+  "standaloneNodeCLI": false,
+  "visualSVGRendering": false
+}
