@@ -12,14 +12,13 @@ Full separable null in continuous time on [0,1]^n: dx_i/dt=x_i(1-x_i)f_i(x_i,u),
 Let h_l(r)=(1-r)r^l, l>=0. The memory output is convolution with K_l=sum b_j h_l(rho_j). Each pole has unit DC mass. For a same-sign cluster choose B=sum b_j and r=sum b_j rho_j/B, so sum b_j(rho_j-r)=0 and r lies in the convex hull. The replacement is one normalized pole with weight B. Let R=max rho_j in cluster. Taylor's integral remainder in l1 gives
 
     sum_l |sum_j b_j h_l(rho_j)-B h_l(r)|
-    <= 2 sum_j |b_j|(rho_j-r)^2/(1-R)^2 * 2.
+    <= 2 sum_j |b_j|(rho_j-r)^2/(1-R)^2.
 
 Indeed h_l''(z)=(1-z)l(l-1)z^(l-2)-2l z^(l-1), and summing absolute values gives <=4/(1-z)^2 by geometric-series differentiation (terms with vanishing factors omitted). The integral remainder has factor 1/2. The DC error is exactly zero since total mass is preserved. Therefore the sum of positive kernel errors equals the sum of absolute negative kernel errors, both equal half its l1 norm. For arbitrary common input history in [0,1], padded with zeros before time zero, absolute output error is bounded by
 
-    E_C = 2 sum_j |b_j|(rho_j-r)^2/(1-R)^2 / 2
-        = sum_j |b_j|(rho_j-r)^2/(1-R)^2.
+    E_C = sum_j |b_j|(rho_j-r)^2/(1-R)^2.
 
-Correction to the displayed loose first bound: the direct Taylor calculation actually gives l1 <=2 sum_j |b_j|(rho_j-r)^2/(1-R)^2, hence the half-l1 bound is the latter E_C. The executed code uses the conservative l1 bound A_C=2 sum_j |b_j|(rho_j-r)^2/(1-R)^2 directly as an absolute error certificate; no results changed. One can halve it analytically for the stated zero-history normalized kernel setup; not re-scored. For multiple clusters triangle inequality gives sum A_C; signed opposite groups are kept separate. For arbitrary initialized memories an additional homogeneous transient appears; zero initial memory is essential for the reported guarantee. No exact nonlinear closure on all hidden-state fibers is implied.
+The executed code uses the conservative l1 bound A_C=2 sum_j |b_j|(rho_j-r)^2/(1-R)^2 directly as an absolute error certificate; no results changed. One can halve it analytically for the stated zero-history normalized kernel setup; not re-scored. For multiple clusters triangle inequality gives sum A_C; signed opposite groups are kept separate. For arbitrary initialized memories an additional homogeneous transient appears; zero initial memory is essential for the reported guarantee. No exact nonlinear closure on all hidden-state fibers is implied.
 
 For the first N lags of the total difference kernel D, max(sum positive D_l, sum negative -D_l) is the exact worst-case absolute output at step N over [0,1] inputs, attained by a binary sign-selected input. The infinite-history worst-case is bracketed by that value and that value plus sum full/reduced |b|rho^N. Thus a cheap exact finite-horizon diagnostic can reveal conservative certificate design. Use N=512, no Monte Carlo estimate of worst-case.
 
