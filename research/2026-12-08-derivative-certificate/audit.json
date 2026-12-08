@@ -1,0 +1,88 @@
+{
+  "sourceCommit": "eea98a245fe574303cf4b102f66ca76ad2838253",
+  "archiveCommit": "7ad3b4b34b434451610b209fbb14a6fca868b497",
+  "method": "Executed experiment function refetched from immutable archive commit in JavaScript isolate; compared all archived JSON partitions and SVG strings verbatim. Node CLI filesystem wrapper and SVG rendering not tested.",
+  "checks": [
+    {
+      "path": "summary.json",
+      "match": true,
+      "characters": 23690,
+      "fetchedCharacters": 23690
+    },
+    {
+      "path": "forecast.svg",
+      "match": true,
+      "characters": 3006,
+      "fetchedCharacters": 3006
+    },
+    {
+      "path": "certificates.svg",
+      "match": true,
+      "characters": 4696,
+      "fetchedCharacters": 4696
+    },
+    {
+      "path": "cert-0.json",
+      "match": true,
+      "characters": 604954,
+      "fetchedCharacters": 604954
+    },
+    {
+      "path": "cert-1.json",
+      "match": true,
+      "characters": 595222,
+      "fetchedCharacters": 595222
+    },
+    {
+      "path": "cert-2.json",
+      "match": true,
+      "characters": 592096,
+      "fetchedCharacters": 592096
+    },
+    {
+      "path": "cert-3.json",
+      "match": true,
+      "characters": 593692,
+      "fetchedCharacters": 593692
+    },
+    {
+      "path": "cert-4.json",
+      "match": true,
+      "characters": 591633,
+      "fetchedCharacters": 591633
+    },
+    {
+      "path": "trials-0.json",
+      "match": true,
+      "characters": 98924,
+      "fetchedCharacters": 98924
+    },
+    {
+      "path": "trials-1.json",
+      "match": true,
+      "characters": 98386,
+      "fetchedCharacters": 98386
+    },
+    {
+      "path": "trials-2.json",
+      "match": true,
+      "characters": 97798,
+      "fetchedCharacters": 97798
+    },
+    {
+      "path": "trials-3.json",
+      "match": true,
+      "characters": 98203,
+      "fetchedCharacters": 98203
+    },
+    {
+      "path": "trials-4.json",
+      "match": true,
+      "characters": 97220,
+      "fetchedCharacters": 97220
+    }
+  ],
+  "allMatch": true,
+  "forecastOrdering": "Predictions generated before test labels; independent held-out seed streams and held-out doses. No separate mutation audit in this milestone.",
+  "paidCompute": 0
+}
