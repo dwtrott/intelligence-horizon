@@ -1,15 +1,24 @@
 # Intelligence Horizon
 
-Forecast emerging AI capabilities from predictive loss and prerequisite skills.
+Research on forecasting capability scores, identifiability of dynamical coupling, and mechanism-preserving model reduction.
 
-## Hypothesis
-A model using held-out cross-entropy and prerequisite capability scores predicts future mathematical reasoning performance better than loss-only and loss-plus-compute baselines.
+## Current evidence status (2026-12-08)
 
-## First experiment
-Use public Pythia checkpoints and existing evaluations where available. Record checkpoint, model family, training compute, corpus, tokenizer, loss and evaluation protocol. Use common held-out bits per byte for cross-tokenizer comparisons. Evaluate arithmetic, compositional reasoning and logic as candidate precursors to harder mathematical tasks. Use verified answers and contamination controls. Fit regularized probabilistic models A (loss), B (loss + compute), C (B + prerequisite scores). Split by checkpoint chronology and hold out entire model sizes/families; fit preprocessing and dependency selection only on training data. Never use future checkpoint features. Compare log loss, Brier score and calibration, with clustered uncertainty intervals. Report negative results and missing data.
+The original cross-capability forecasting hypothesis is **not supported by the tested specifications**. This is not evidence that latent capabilities are uncoupled. The revision-3 review reports that the GLUE pipeline fails a planted-coupling positive control even without observation noise. Its serial-change diagnostic is consistent with substantial measurement noise, but does not uniquely identify noise versus genuine mean reversion or seed variation.
 
-## Falsification
-The hypothesis is unsupported if C fails to improve held-out predictive log loss over B with uncertainty intervals excluding zero improvement, or if gains disappear under family holdout or leakage controls. Distinguish conditional capability forecasts from calendar-time forecasts. No claim of a universal perplexity threshold or intelligence explosion is assumed.
+No demonstrated LLM bifurcation, causal capability coupling, or measured matched-utility architectural cost advantage. Constructed maps and small trained models are separate evidence categories. The hourly research schedule is paused at the user's request.
 
-## Status
-Protocol initialized; empirical evaluation pending.
+## Start here
+
+- [Review response, claim corrections and experimental release gates](research/2026-12-08-review-remediation/README.md)
+- [GLUE held-corpus study](research/2026-12-07-glue-corpus-transfer/findings.md)
+- [ElementalTask pilot](research/2026-12-08-elemental-pilot/findings.md)
+- [Residual-gating and additive comparator follow-up](research/2026-12-08-residual-gating/findings.md)
+- [Earlier results index on main](https://github.com/dwtrott/intelligence-horizon/blob/main/results/README.md)
+- [Draft research PR #8](https://github.com/dwtrott/intelligence-horizon/pull/8)
+
+## Research gates
+
+Before interpreting a negative comparison as evidence about mechanisms, establish measurement validity, a false-positive rate and sensitivity to prespecified planted effects with independent simulation replicates. Before a causal interpretation, perform selective interventions with sham and exclusion checks. Before claiming computational improvement, measure end-to-end cost at matched utility. Preserve historical results and label retrospective analyses as exploratory.
+
+The original hypothesis and historical protocol are preserved in Git history. The current review response supersedes earlier interpretations, not the numerical archives.
