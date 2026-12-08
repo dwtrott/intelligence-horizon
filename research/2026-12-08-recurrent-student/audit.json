@@ -1,0 +1,38 @@
+{
+  "sourceRef": "873fdf143536aa2bce33cd9ca47858c6bed12caf",
+  "jsonMatch": true,
+  "svgMatch": true,
+  "mutationForecastTrajectories": 1152,
+  "mutationForecastScalarValues": 589824,
+  "allNonPersistenceForecastsUnchanged": true,
+  "modelsUnchanged": true,
+  "reducedPairwisePosthoc": {
+    "merge_refit minus prune_refit": {
+      "delta": -0.000036603107351390345,
+      "low": -0.00007241885527350429,
+      "high": -0.0000025311642271458556,
+      "wins": 14
+    },
+    "merge_refit minus grid_scratch": {
+      "delta": -0.0003437043535318804,
+      "low": -0.0003962027367788937,
+      "high": -0.00029299828238726525,
+      "wins": 24
+    },
+    "distill minus prune_refit": {
+      "delta": -0.000039913930023026096,
+      "low": -0.00007982986613296763,
+      "high": -0.000005972960938295706,
+      "wins": 14
+    },
+    "distill minus grid_scratch": {
+      "delta": -0.00034701517620351613,
+      "low": -0.0003993140405942833,
+      "high": -0.0002969496936689082,
+      "wins": 24
+    }
+  },
+  "warmChecks": 16640,
+  "maxWarmViolation": 0,
+  "execution": "Refetched source executed as pure JavaScript; Node CLI and visual SVG rendering not tested. Mutation flips all clean trajectory targets before scoring; persistence intentionally uses previous clean outcome. Four-corner test not mutated. Secondary plot and reduced pairwise comparisons post hoc."
+}
