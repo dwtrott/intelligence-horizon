@@ -1,0 +1,21 @@
+{
+  "ref": "2a66fc0ce0b635b5e78dcd3c773b2b75a4205982",
+  "checks": {
+    "results": true,
+    "coverageSvg": true,
+    "maeSvg": true,
+    "repeat": true,
+    "findingsPresent": true,
+    "rows": 4608,
+    "violations": 0
+  },
+  "blobs": {
+    "source": "ad8209003a492fdbe63235199c1d6af4b859b22d",
+    "maeSource": "3cfe8706491b5f3f5c5a2519603fc8fac453ca2a",
+    "results": "f83fd4cf02efbcc3aa3b39fee641be4f2fa2a4e2",
+    "coverageSvg": "0b1fc565b7078307a395983559a8c87eb3e15e9d",
+    "maeSvg": "970df62bf2815c01a07946c7740977455d2d2017",
+    "findings": "6005d5f4107cb73d3d1a960d59169ef679cb87ee"
+  },
+  "scope": "Refetched core JS executed twice in JS runtime; standalone Node filesystem wrapper and SVG visual rendering not independently tested; no interval arithmetic."
+}
