@@ -1,0 +1,9 @@
+# Development gate outcome
+
+Protocol frozen at 0dea3e3; executable at 21bef24; results at 71a4613. Re-executed fetched source in JS runtime: exact JSON equality = true. Standalone Node CLI not tested. Figure is generated from archived counts.
+
+The gate FAILS. At noise .013 the null rejection rate is 3/200 (Wilson 95% .0051–.0432), satisfying the specified false-positive criterion, but at planted effect .3 power is 163/200 (.7554–.8627), failing the lower-bound .80 criterion. At .6 power falls to 68/200; no monotone sensitivity assumption is justified. At zero noise, rejection of null is 7/200 and effect .3 only 21/200. These are synthetic development results, not evidence against actual coupling. No real panel scored. Do not adjust the threshold or reuse these seeds as independent confirmation.
+
+Implementation scope and deviations: only target coordinate 0 is scored, other six generated; source coordinates 1 and 2 are prespecified. The code uses three origins (5,7,9) and equal run counts; inner validation is one earlier destination per training group. Threshold calibrated at noise .013 only; noiseless null is a stress test. The LCG seeds are deterministic distinct streams, not a proof of independent random panels; Wilson intervals are nominal Monte Carlo summaries. No event probability calibration, raw-label mutation audit, repeated item-level noise measurements or independent implementation in this milestone. The logistic generator produces saturation and trajectory-dependent effective effects; fixed coefficient is not a standardized effect size. Investigate saturation, logit-scale matched features, and group variation in a separate development protocol, then verify with fresh seeds. Do not promote this prototype to a real-data test. No paid compute.
+
+[Source](power.cjs) · [Results](power-results.json) · [Plot](power.svg) · [Protocol](power-protocol.md)
