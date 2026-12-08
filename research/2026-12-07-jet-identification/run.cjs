@@ -42,8 +42,8 @@ return {params,ts,ds,ns,totals,cells,grouped,rows};
 function plot(o){
  const W=860,H=440, xs=[100,280,460,640],colors=['#287a9f','#b45d35'];
  let s='<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'"><rect width="100%" height="100%" fill="white"/><g font-family="Arial,sans-serif" fill="#253348"><text x="40" y="33" font-size="21" font-weight="bold">Finite-amplitude interaction recovery</text><text x="40" y="57" font-size="13">Constructed bounded ODEs · delay 0.4 · 128 draws per radius · log MAE</text>';
- const yp=v=>310-(Math.log10(Math.max(v,1e-7))+7)*40;
- for(let k=-7;k<=0;k++)s+='<line x1="80" x2="755" y1="'+yp(10**k)+'" y2="'+yp(10**k)+'" stroke="#dce3e8"/><text x="70" y="'+(yp(10**k)+4)+'" text-anchor="end" font-size="11">10^'+k+'</text>';
+ const yp=v=>310-(Math.log10(Math.max(v,1e-4))+4)*44;
+ for(let k=-4;k<=1;k++)s+='<line x1="80" x2="755" y1="'+yp(10**k)+'" y2="'+yp(10**k)+'" stroke="#dce3e8"/><text x="70" y="'+(yp(10**k)+4)+'" text-anchor="end" font-size="11">10^'+k+'</text>';
  for(let j=0;j<2;j++){
  const eta=o.ns[j+1],c=colors[j], g=o.grouped.filter(x=>x.t===.4&&x.eta===eta);
  for(const key of ['mae','naiveMAE']){
