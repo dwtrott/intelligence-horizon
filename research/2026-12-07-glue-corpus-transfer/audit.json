@@ -1,0 +1,33 @@
+{
+  "sourceBlob": "ae5e37f4cfe3e47f4dbddada49a4e7f71394b0fd",
+  "codeBlob": "aa2bcc0b2b939c18115cae647bc94aaa98a07700",
+  "ref": "93cb1d08aa932f543dc3b000357cba78591d6ba0",
+  "checks": [
+    {
+      "name": "results.json",
+      "sha": "cb68713b40759bd07d45e82d0b69b7476086a9af",
+      "match": true
+    },
+    {
+      "name": "summary.svg",
+      "sha": "957ea06e75a21b1933ac14fa3b91738855405c82",
+      "match": true
+    },
+    {
+      "name": "preds-babylm3.json",
+      "sha": "d0444409e3a34deba68f6c43d6e3218da95d86bc",
+      "match": true
+    },
+    {
+      "name": "preds-hybrid_3.7B.json",
+      "sha": "015e7cbba81e968804179c3c13e56e201d864752",
+      "match": true
+    },
+    {
+      "name": "preds-tinystories.json",
+      "sha": "17c46c07f89d553ef640f6a0b90c02e250007083",
+      "match": true
+    }
+  ],
+  "execution": "Refetched frozen core JS executed against refetched source CSV; exact equality of archived summaries, all forecasts and SVG. CLI and SVG rendering not independently exercised."
+}
