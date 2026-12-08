@@ -1,0 +1,43 @@
+{
+  "ref": "062d41b4d34bda40d87131e9409142875672ab53",
+  "sourceBlob": "ff89db03678b32995604ca6e7155da561af8455f",
+  "deterministic": true,
+  "matches": {
+    "results.json": {
+      "equal": true,
+      "blob": "0976030c848cf6a9868f966cc54c83bcab2a563b"
+    },
+    "summary.svg": {
+      "equal": true,
+      "blob": "7ca1ca6b88b3fe3a7d80b60ec1e2708fe26429ab"
+    },
+    "merging.svg": {
+      "equal": true,
+      "blob": "3cb078c01c124a4a2024dba2b08cc0532d4cf3cb"
+    },
+    "trials-0.json": {
+      "equal": true,
+      "blob": "db52c19092207a560b08e3bf3468a44a5e8587f9"
+    },
+    "trials-1.json": {
+      "equal": true,
+      "blob": "8a13c58b70b45ab2bd656c52e6abaa3a631c2f3f"
+    },
+    "trials-2.json": {
+      "equal": true,
+      "blob": "317f106ce8447a6ff5dc47883d1e5a2a6f17e9c5"
+    },
+    "trials-3.json": {
+      "equal": true,
+      "blob": "05283fcc46ca0846a08d9d3b2fa85ac074315e59"
+    },
+    "trials-4.json": {
+      "equal": true,
+      "blob": "0edaef99f9ac3bdc75e202d4deffe4cfa713eda7"
+    },
+    "trials-5.json": {
+      "equal": true,
+      "blob": "fa822aff2a8cf275617bf704969f25aa99634b26"
+    }
+  }
+}
