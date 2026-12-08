@@ -1,0 +1,102 @@
+{
+  "sourceBlob": "f3eb44fa82ba0e4bcd1d4df07f0993b36d473f8a",
+  "realSourceBlob": "4ef36af334df8bfde16c746358c79ce8ad72518c",
+  "inputBlob": "977f2a8374f75eb4237a32779307732c2896b98b",
+  "resultsBlob": "b065ad0a0ed769c3275cb57de1b6886e5d9360f0",
+  "figureBlob": "0388d1bc2d0327747c9f8db0f56c46b2c22654ad",
+  "byteIdenticalResults": true,
+  "byteIdenticalSvg": true,
+  "syntheticMutation": [
+    true,
+    true
+  ],
+  "realMutation": [
+    {
+      "s": "70m",
+      "t": 93000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "160m",
+      "t": 93000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "410m",
+      "t": 93000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "1.4b",
+      "t": 93000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "2.8b",
+      "t": 93000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "6.9b",
+      "t": 93000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "12b",
+      "t": 93000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "70m",
+      "t": 113000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "160m",
+      "t": 113000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "410m",
+      "t": 113000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "1.4b",
+      "t": 113000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "2.8b",
+      "t": 113000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "6.9b",
+      "t": 113000,
+      "changed": 12,
+      "same": true
+    },
+    {
+      "s": "12b",
+      "t": 113000,
+      "changed": 12,
+      "same": true
+    }
+  ],
+  "realForecastCount": 168,
+  "syntheticTestSequences": 144,
+  "execution": "Refetched JavaScript cores run again in isolated JS runtime; standalone Node CLI and visual SVG rendering not checked. Synthetic mutation changes held-out labels at scoring; Pythia mutates raw destination before row construction."
+}

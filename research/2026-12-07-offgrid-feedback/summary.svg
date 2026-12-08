@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="570" viewBox="0 0 1100 570" font-family="Arial,sans-serif" fill="#20252c"><rect width="1100" height="570" fill="white"/><text x="30" y="35" font-size="24" font-weight="bold">Off-grid nonlinear feedback: held-out simulation and real forecasts</text><text x="30" y="72" font-size="17" font-weight="bold">A. Autonomous synthetic trajectory RMSE (log scale)</text><text x="620" y="72" font-size="17" font-weight="bold">B. Real Pythia event log loss</text>
+<line x1="68" y1="400" x2="570" y2="400" stroke="#d8dce2"/><text x="60" y="404" font-size="12" text-anchor="end">0.0001</text>
+<line x1="68" y1="324" x2="570" y2="324" stroke="#d8dce2"/><text x="60" y="328" font-size="12" text-anchor="end">0.001</text>
+<line x1="68" y1="248" x2="570" y2="248" stroke="#d8dce2"/><text x="60" y="252" font-size="12" text-anchor="end">0.01</text>
+<line x1="68" y1="172" x2="570" y2="172" stroke="#d8dce2"/><text x="60" y="176" font-size="12" text-anchor="end">0.1</text>
+<line x1="68" y1="96" x2="570" y2="96" stroke="#d8dce2"/><text x="60" y="100" font-size="12" text-anchor="end">1</text>
+<circle cx="85" cy="141.96228397388842" r="4.5" fill="#2369a3"/>
+<circle cx="95" cy="141.25150301747442" r="4.5" fill="#cb6b32"/>
+<circle cx="105" cy="128.02223018676023" r="4.5" fill="#38845d"/>
+<text x="95" y="421" font-size="11" text-anchor="middle">No memory</text>
+<circle cx="157" cy="163.41310107442038" r="4.5" fill="#2369a3"/>
+<circle cx="167" cy="165.31971773814502" r="4.5" fill="#cb6b32"/>
+<circle cx="177" cy="141.62708540676618" r="4.5" fill="#38845d"/>
+<text x="167" y="421" font-size="11" text-anchor="middle">One state</text>
+<circle cx="229" cy="325.2265545417871" r="4.5" fill="#2369a3"/>
+<circle cx="239" cy="365.1089916902748" r="4.5" fill="#cb6b32"/>
+<circle cx="249" cy="307.14546897306775" r="4.5" fill="#38845d"/>
+<text x="239" y="421" font-size="11" text-anchor="middle">Two states</text>
+<circle cx="301" cy="139.47362501359999" r="4.5" fill="#2369a3"/>
+<circle cx="311" cy="136.27358936597966" r="4.5" fill="#cb6b32"/>
+<circle cx="321" cy="127.97923906604302" r="4.5" fill="#38845d"/>
+<text x="311" y="421" font-size="11" text-anchor="middle">FIR2</text>
+<circle cx="373" cy="139.99417593883635" r="4.5" fill="#2369a3"/>
+<circle cx="383" cy="137.48053655489076" r="4.5" fill="#cb6b32"/>
+<circle cx="393" cy="127.99356653857024" r="4.5" fill="#38845d"/>
+<text x="383" y="421" font-size="11" text-anchor="middle">FIR6</text>
+<circle cx="445" cy="158.9913783126281" r="4.5" fill="#2369a3"/>
+<circle cx="455" cy="170.14021503321467" r="4.5" fill="#cb6b32"/>
+<circle cx="465" cy="131.84732055890686" r="4.5" fill="#38845d"/>
+<text x="455" y="421" font-size="11" text-anchor="middle">FIR32</text>
+<circle cx="517" cy="193.8178232257994" r="4.5" fill="#2369a3"/>
+<circle cx="527" cy="216.85071294495373" r="4.5" fill="#cb6b32"/>
+<circle cx="537" cy="180.41530406716168" r="4.5" fill="#38845d"/>
+<text x="527" y="421" font-size="11" text-anchor="middle">FIR64</text>
+<circle cx="95" cy="452" r="5" fill="#2369a3"/><text x="105" y="456" font-size="12">iid</text>
+<circle cx="235" cy="452" r="5" fill="#cb6b32"/><text x="245" y="456" font-size="12">block</text>
+<circle cx="375" cy="452" r="5" fill="#38845d"/><text x="385" y="456" font-size="12">critical</text>
+<text x="620" y="118" font-size="13">Persistence</text><rect x="760" y="103" width="146.28139494583" height="23" fill="#2369a3"/><text x="912.28139494583" y="119" font-size="12">0.3657</text>
+<text x="620" y="169" font-size="13">Historical mean</text><rect x="760" y="154" width="237.36698637443942" height="23" fill="#8a99a8"/><text x="1003.3669863744394" y="170" font-size="12">0.5934</text>
+<text x="620" y="220" font-size="13">Common driver</text><rect x="760" y="205" width="155.65672056187967" height="23" fill="#8a99a8"/><text x="921.6567205618796" y="221" font-size="12">0.3891</text>
+<text x="620" y="271" font-size="13">Own recurrence</text><rect x="760" y="256" width="155.85877218998905" height="23" fill="#8a99a8"/><text x="921.858772189989" y="272" font-size="12">0.3896</text>
+<text x="620" y="322" font-size="13">Aggregate cross</text><rect x="760" y="307" width="157.69878858316466" height="23" fill="#8a99a8"/><text x="923.6987885831646" y="323" font-size="12">0.3942</text>
+<text x="620" y="373" font-size="13">Task deviations</text><rect x="760" y="358" width="156.90216020423466" height="23" fill="#cb6b32"/><text x="922.9021602042346" y="374" font-size="12">0.3923</text>
+<text x="620" y="425" font-size="12">168 held-out targets; 19 events; lower is better.</text><text x="30" y="504" font-size="13">Synthetic: 16 trajectories per regime, 160 steps; known future driver, no teacher forcing on test.</text><text x="30" y="528" font-size="13">Real: reused Pythia panel, held-out model sizes and chronological training; descriptive comparison.</text><text x="30" y="552" font-size="12">No empirical LLM bifurcation or hardware speedup is inferred.</text></svg>

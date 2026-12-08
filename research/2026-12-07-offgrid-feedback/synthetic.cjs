@@ -1,0 +1,21 @@
+function run(){
+ const mean=a=>a.reduce((s,v)=>s+v,0)/a.length, dot=(a,b)=>a.reduce((s,v,i)=>s+v*b[i],0);
+ function rng(seed){return ()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296)}
+ function seq(seed,reg){let r=rng(seed),mu=reg==="critical"?.06:-.08+.2*r(),x=.04+.16*r(),z=[0,0],u=0,rows=[];for(let t=0;t<160;t++){if(reg==="critical")u=0;else if(reg==="iid"||t%16===0)u=2*r()-1;let target=(1+mu)*x+x**3/3+.4*u+x*(.8*z[0]-1.2*z[1]),next=Math.tanh(target);rows.push({x,u,mu,next,label:target+.006*(r()-.5)});z=z.map((v,j)=>[.737,.963][j]*v+(1-[.737,.963][j])*x*x);x=next}return rows}
+ const train=Array.from({length:16},(_,i)=>seq(1000+i,"iid")),val=Array.from({length:8},(_,i)=>seq(2000+i,"iid"));
+ const base=(x,u)=>[x,x**3,u,x**5,x*u,u**3];
+ function features(rows,poles,taps){let z=poles.map(()=>0),h=[],out=[];for(const r of rows){out.push([...base(r.x,r.u),...z.map(v=>r.x*v),...Array.from({length:taps},(_,i)=>r.x*(h[i]??0))]);z=z.map((v,j)=>poles[j]*v+(1-poles[j])*r.x*r.x);h.unshift(r.x*r.x);if(h.length>taps)h.pop()}return out}
+ function solve(A,b){let M=A.map((r,i)=>[...r,b[i]]),n=b.length;for(let j=0;j<n;j++){let p=j;for(let i=j+1;i<n;i++)if(Math.abs(M[i][j])>Math.abs(M[p][j]))p=i;[M[j],M[p]]=[M[p],M[j]];let d=M[j][j];if(Math.abs(d)<1e-12)throw Error("singular");for(let k=j;k<=n;k++)M[j][k]/=d;for(let i=0;i<n;i++)if(i!==j){let v=M[i][j];for(let k=j;k<=n;k++)M[i][k]-=v*M[j][k]}}return M.map(r=>r[n])}
+ let fits=0;
+ function fit(poles,taps=0){fits++;let n=6+poles.length+taps,A=Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>i===j?1e-5:0)),b=Array(n).fill(0);for(const s of train){let X=features(s,poles,taps);for(let t=0;t<s.length;t++){let v=X[t],y=s[t].label-s[t].mu*s[t].x;for(let i=0;i<n;i++){b[i]+=v[i]*y;for(let j=0;j<n;j++)A[i][j]+=v[i]*v[j]}}}let w=solve(A,b),loss=mean(val.flatMap(s=>features(s,poles,taps).map((v,t)=>(dot(v,w)+s[t].mu*s[t].x-s[t].label)**2)));return {poles,taps,w,loss}}
+ let grid=[.5,.65,.8,.9,.98],one=grid.map(a=>fit([a])).sort((a,b)=>a.loss-b.loss)[0],two=grid.flatMap((a,i)=>grid.slice(i+1).map(b=>fit([a,b]))).sort((a,b)=>a.loss-b.loss)[0];
+ function refine(m){for(const step of [.04,.02,.01,.005,.002,.001]){let improved=true;for(let k=0;k<25&&improved;k++){improved=false;for(let j=0;j<m.poles.length;j++)for(const sign of [-1,1]){let p=m.poles.slice();p[j]=Math.round((p[j]+sign*step)*1000)/1000;if(p[j]<=.05||p[j]>=.999||p.some((v,i)=>i&&v<=p[i-1]))continue;let f=fit(p);if(f.loss<m.loss){m=f;improved=true}}}}return m}
+ one=refine(one);two=refine(two);
+ const models={common:fit([]),one,two,fir2:fit([],2),fir6:fit([],6),fir32:fit([],32),fir64:fit([],64)};
+ function rollout(rows,m){let x=rows[0].x,z=m.poles.map(()=>0),h=[],pred=[];for(const r of rows){let v=[...base(x,r.u),...z.map(v=>x*v),...Array.from({length:m.taps},(_,i)=>x*(h[i]??0))];let next=Math.tanh(dot(v,m.w)+r.mu*x);z=z.map((v,j)=>m.poles[j]*v+(1-m.poles[j])*x*x);h.unshift(x*x);if(h.length>m.taps)h.pop();x=next;pred.push(x)}return pred}
+ const trajectories=[],summary={};let ri=0;
+ for(const regime of ["iid","block","critical"]){for(let i=0;i<16;i++){let s=seq(3000+ri*100+i,regime),truth=s.map(r=>r.next),event=+(Math.abs(truth.at(-1))>=.25),scores={};for(const [k,m] of Object.entries(models)){let p=rollout(s,m);scores[k]={mse:mean(p.map((v,j)=>(v-truth[j])**2)),event:+(Math.abs(p.at(-1))>=.25),last:p.at(-1)}}trajectories.push({regime,i,initial:s[0].x,mu:s[0].mu,event,truthLast:truth.at(-1),scores})}ri++}
+ let R=rng(9040);for(const regime of ["iid","block","critical"]){let a=trajectories.filter(t=>t.regime===regime);summary[regime]={events:a.reduce((s,t)=>s+t.event,0),models:{},contrasts:{}};for(const k of Object.keys(models)){summary[regime].models[k]={rmse:Math.sqrt(mean(a.map(t=>t.scores[k].mse))),accuracy:mean(a.map(t=>+(t.scores[k].event===t.event)))};if(k!=="two"){let d=a.map(t=>t.scores[k].mse-t.scores.two.mse),b=Array.from({length:4000},()=>mean(d.map(()=>d[Math.floor(R()*d.length)]))).sort((x,y)=>x-y);summary[regime].contrasts[k]={difference:mean(d),range:[b[100],b[3899]]}}}}
+ return {models,fits,summary,trajectories};
+}
+module.exports={run};

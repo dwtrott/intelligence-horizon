@@ -1,0 +1,20 @@
+{
+  "ref": "fe3035f9054ccfac4cc24e519f6a56bdb0c03188",
+  "audit": [
+    {
+      "path": "empirical-summary.json",
+      "identical": true
+    },
+    {
+      "path": "empirical-predictions.json",
+      "identical": true
+    },
+    {
+      "path": "empirical.svg",
+      "identical": true
+    }
+  ],
+  "mutationChecks": 594,
+  "all": true,
+  "scope": "Refetched immutable source and raw data, executed function in JS runtime; Node CLI and SVG rendering not checked"
+}

@@ -1,0 +1,10 @@
+{
+  "sourceRefetched": true,
+  "jsonExact": true,
+  "svgExact": true,
+  "maxEigenResidual": 3.0242196130828062e-15,
+  "maxLinearSolveResidual": 3.9012384425359255e-16,
+  "standaloneNode": false,
+  "intervalArithmetic": false,
+  "paidComputeUSD": 0
+}

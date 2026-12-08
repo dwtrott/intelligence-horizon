@@ -1,0 +1,12 @@
+{
+  "sourceCommit": "c4872c5ef919b99f2a98e2989dd8c1732d245c2c",
+  "inputBlob": "e71f26c1f45c3d89e6b90582ace7ffa22599f770",
+  "sourceBlob": "d1dba91bc958d3c4ae89a39128ca4c5f8ab0129b",
+  "mutatedRows": 19,
+  "changedScoringTargets": 198,
+  "forecastVectorsCompared": 1144,
+  "methodForecastsCompared": 11440,
+  "allForecastsAndEventProbabilitiesUnchanged": true,
+  "allSelectedHyperparametersUnchanged": true,
+  "scope": "All forecasts at origin 20000; test destinations at step 21250 for fold 0 doubled; later-origin predictions not compared. Exact comparison against refetched archived CSV."
+}

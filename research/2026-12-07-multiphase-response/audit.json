@@ -1,0 +1,35 @@
+{
+  "sourceBlob": "8f49fb231251eee2e6d63bad0e624ed3de5b2394",
+  "wrapperWritesChunks": true,
+  "summaryMatches": true,
+  "svgMatches": true,
+  "chunks": {
+    "iris": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "wine": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "mutation": {
+    "iris": {
+      "modelsUnchanged": true,
+      "scoresChanged": true
+    },
+    "wine": {
+      "modelsUnchanged": true,
+      "scoresChanged": true
+    }
+  },
+  "note": "First audit's comparison of fetched source text with submitted replacement was false (unresolved text mismatch); all numerical outputs matched. This audit evaluates fetched source directly; standalone Node wrapper not executed."
+}

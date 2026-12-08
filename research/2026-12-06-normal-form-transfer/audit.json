@@ -1,0 +1,11 @@
+{
+  "inputBlob": "01e54ace2945c8a4939a0e8af9c56ee601236340",
+  "executedSourceBlob": "238b187f7d8cbbf5621a984f0eadab4416a61b16",
+  "deterministic": true,
+  "heldSeed": 0,
+  "mutatedStep": 143000,
+  "unchangedForecastRows": 161,
+  "changedTargetRows": 7,
+  "maxCubicError": 2.1075780765045238e-7,
+  "maxFixedPointResidual": 2.220446049250313e-16
+}

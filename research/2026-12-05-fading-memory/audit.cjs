@@ -1,0 +1,7 @@
+function audit(R){
+let a=R.forecasts.filter(f=>f.design==="method"&&f.mode==="nested"),n=a.filter(f=>f.predictor==="nonlinear");let out={event:{},spectral:[]};for(const m of ["sharedLinear","sharedQuadratic","sharedDispersion","modelHistory"]){let b=a.filter(f=>f.predictor===m);if(n.some((v,i)=>v.model!==b[i].model||v.method!==b[i].method||v.task!==b[i].task))throw Error("pair mismatch");let stats={};for(const key of ["log","brier"]){let sum=0,lo=0,hi=0;for(let i=0;i<n.length;i++){let v=n[i],w=b[i],l=Math.max(0,v.actual-v.sd/Math.sqrt(3)),u=Math.min(100,v.actual+v.sd/Math.sqrt(3)),labs=[];if(l<v.origin+5&&u>v.origin-5)labs.push(0);if(l<=v.origin-5||u>=v.origin+5)labs.push(1);let loss=(p,y)=>key==="log"?-Math.log(y?p:1-p):(p-y)**2;let diff=y=>loss(w.pr,y)-loss(v.pr,y);sum+=diff(v.event);lo+=Math.min(...labs.map(diff));hi+=Math.max(...labs.map(diff));}stats[key]={difference:sum/n.length,range:[lo/n.length,hi/n.length]};}out.event[m]=stats;}
+for(const L of [1,4,8,13,14,16,32]){let a=.8,b=.02,c=1,d=.95,k=a+b*c*(1-d**L)/(1-d);out.spectral.push({L,k,classification:k<1?"stable":k>1?"unstable":"boundary"});}
+return out;
+}
+module.exports={audit};
+if(require.main===module){const fs=require("fs"),p=require("path"),D=JSON.parse(fs.readFileSync(p.join(__dirname,"../2026-12-05-hankel-certification/input.json"),"utf8"));fs.writeFileSync(p.join(__dirname,"audit.json"),JSON.stringify(audit(require("./run.cjs").run(D)),null,2)+"\n");}

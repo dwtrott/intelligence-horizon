@@ -1,0 +1,7 @@
+function coverage(csv,source,blob){
+const [h,...ls]=csv.trim().split("\n"),c=h.split(","),rs=ls.map(l=>Object.fromEntries(l.split(",").map((v,i)=>[c[i],v])));if(rs.some(x=>!x.benchmark||!x.state||!x.step))throw Error("invalid CSV");
+let groups={};for(const x of rs){let k=[x.base,x.exp,x.teacher,x.n_examples,x.repeat,x.max_tokens].join("|");let z=groups[k]??={};(z[x.step]??=[]).push(x)}
+const ts=Object.entries(groups).map(([key,z])=>({key,steps:Object.keys(z).map(Number).sort((a,b)=>a-b),complete:Object.entries(z).filter(([s,b])=>new Set(b.map(x=>x.benchmark)).size===5&&b.length===5&&b.every(x=>x.state==="finished")).map(([s])=>+s).sort((a,b)=>a-b)}));
+return {source,blob,rows:rs.length,stateCounts:Object.fromEntries(["finished","crashed"].map(s=>[s,rs.filter(x=>x.state===s).length])),trajectories:ts.length,completeCounts:Object.fromEntries([0,1,2,3,4,5].map(n=>[n,ts.filter(x=>x.complete.length===n).length])),repeated:ts.filter(x=>x.complete.length>=2)};}
+if(typeof module!=="undefined")module.exports={coverage};
+if(typeof require!=="undefined"&&require.main===module){const fs=require("node:fs"),crypto=require("node:crypto"),csv=fs.readFileSync(process.argv[2],"utf8"),blob=crypto.createHash("sha1").update("blob "+Buffer.byteLength(csv)+"\0").update(csv).digest("hex");if(blob!=="0d6514740a20eff8130b4d120d6f72a5a9b5824e")throw Error("unexpected data blob");console.log(JSON.stringify(coverage(csv,"https://github.com/tecunningham/open-labs/blob/main/data/posttraining/marin_sft_scaling.csv",blob),null,2));}

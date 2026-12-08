@@ -1,0 +1,47 @@
+{
+  "codeBlob": "69e370ecc9553f3858a908f0258442410ef816e6",
+  "ref": "fc061cbccf451e6d7cc89bba9feb945a5f61b4b0",
+  "checks": [
+    {
+      "name": "results.json",
+      "sha": "955fd3af373d86f96be5d7b1b4f00d55f204f76f",
+      "match": true
+    },
+    {
+      "name": "summary.svg",
+      "sha": "68487c94a5b2bd6ebb800b2b2718113ed59b234e",
+      "match": true
+    },
+    {
+      "name": "records-diagonal.json",
+      "sha": "42b313f10fb116367aaabac9eb3f5b1caf153d84",
+      "match": true
+    },
+    {
+      "name": "records-alias-rotation.json",
+      "sha": "93d3da142cdafe3c5623166f5ea8a6b8131f2911",
+      "match": true
+    },
+    {
+      "name": "records-nonnormal.json",
+      "sha": "53bee98199e74fd71e53e90f0f2757b72068dbf6",
+      "match": true
+    },
+    {
+      "name": "records-unstable-rotation.json",
+      "sha": "d25b346eb47620f2b11e1d687f81d33ec81f83cf",
+      "match": true
+    },
+    {
+      "name": "records-near-critical.json",
+      "sha": "5ee25d01b35a3912085376d920f604c474c3608b",
+      "match": true
+    },
+    {
+      "name": "records-weak-stable.json",
+      "sha": "429171d9e0e9b587a982d7208627643c19886d2d",
+      "match": true
+    }
+  ],
+  "execution": "Refetched core JS executed and all numerical partitions, summary and SVG matched exactly. CLI and SVG rendering not independently exercised."
+}

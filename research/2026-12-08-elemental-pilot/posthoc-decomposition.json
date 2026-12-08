@@ -1,0 +1,52 @@
+{
+  "exclude_flat_lower_reverse": {
+    "n": 66,
+    "metrics": [
+      {
+        "name": "persistence",
+        "mse": 0.002535946720548394
+      },
+      {
+        "name": "historical",
+        "mse": 0.05986022278395617
+      },
+      {
+        "name": "common",
+        "mse": 0.022563933214305033
+      },
+      {
+        "name": "aggregate",
+        "mse": 0.02419378716327166
+      },
+      {
+        "name": "mixed",
+        "mse": 0.03812159645653638
+      }
+    ]
+  },
+  "flat_lower_reverse_only": {
+    "n": 33,
+    "metrics": [
+      {
+        "name": "persistence",
+        "mse": 0
+      },
+      {
+        "name": "historical",
+        "mse": 0.8175571753654918
+      },
+      {
+        "name": "common",
+        "mse": 0.3235215650075155
+      },
+      {
+        "name": "aggregate",
+        "mse": 0.3059132910599994
+      },
+      {
+        "name": "mixed",
+        "mse": 0.12970115857366724
+      }
+    ]
+  }
+}

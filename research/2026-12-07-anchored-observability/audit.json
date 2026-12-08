@@ -1,0 +1,14 @@
+{
+  "verifiedAt": "37d69a01e13f5648a876a2ca97ce748825e88341",
+  "sourceBlob": "ee53432556e62fe2397e574f55885a7f461725af",
+  "inputBlob": "8919a2bdb08d71c48bebe0d5e23663e9c35d924c",
+  "resultsBlob": "44d146db08abc5ad12258a936f7f44105b3fa396",
+  "svgBlob": "ef4ffbf5298a2a53b96ac149840db83ada82dd4a",
+  "repeatExact": true,
+  "refetchedCoreJsonExact": true,
+  "refetchedCoreSvgExact": true,
+  "standaloneNodeExecuted": false,
+  "svgVisuallyInspected": false,
+  "newForecastLeakageAudit": false,
+  "paidCompute": 0
+}

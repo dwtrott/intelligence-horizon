@@ -1,0 +1,9 @@
+{
+  "sourceBlob": "e71f26c1f45c3d89e6b90582ace7ffa22599f770",
+  "mutatedRawRows": 64,
+  "changedTargets": 682,
+  "unchangedPointPredictions": 4774,
+  "unchangedProbabilities": 5456,
+  "scope": "Dolma-DCLM, origin 22500; all raw destination PPLs in suffix 14 doubled",
+  "exactReproductionOfSummary": true
+}

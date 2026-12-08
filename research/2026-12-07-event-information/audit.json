@@ -1,0 +1,9 @@
+{
+  "sourceBlob": "0dc176cbeb782939efd85708b18f6247153501ad",
+  "summaryExact": true,
+  "svgExact": true,
+  "exact14": true,
+  "refetchedAllFiveForecastArchives": true,
+  "allSizeScoresRecomputed": true,
+  "scope": "Full independent refit only for 14M; aggregate score and plot regeneration all sizes; no standalone Node CLI or visual rendering test."
+}

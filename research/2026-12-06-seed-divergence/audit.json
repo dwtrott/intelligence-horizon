@@ -1,0 +1,14 @@
+{
+  "sourceBlob": "0dc176cbeb782939efd85708b18f6247153501ad",
+  "codeRef": "05ebed559045fdd52e74994f1560e5088579866a",
+  "runBlob": "65dbab77b2c6615bbf0c038e8b2d6a0a01284fd1",
+  "reportBlob": "b685186b94a47a087851d152bec6b697612cdd59",
+  "coreTwiceByteIdentical": true,
+  "reportTwiceByteIdentical": true,
+  "scopedTransformedPanelMutation": {
+    "changed": 67,
+    "predictionsUnchanged": true
+  },
+  "standaloneNodeWrapperExecuted": false,
+  "svgVisuallyRendered": false
+}

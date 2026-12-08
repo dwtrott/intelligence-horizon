@@ -1,0 +1,1767 @@
+{
+  "inputBlob": "0d6514740a20eff8130b4d120d6f72a5a9b5824e",
+  "predictions": [
+    {
+      "teacher": "glm5",
+      "family": "glm5",
+      "j": 0,
+      "own": 0.0011,
+      "other": 0.10135,
+      "target": 0.004433333333333333,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0.0011,
+          "probability": 0.16216216216216217
+        },
+        "historical": {
+          "prediction": 0.0053952380952380944,
+          "probability": 0.10810810810810811
+        },
+        "drift": {
+          "prediction": 0.0025285714285714286,
+          "probability": 0.05405405405405406
+        },
+        "common": {
+          "prediction": 0.006831563168696563,
+          "probability": 0.05405405405405406
+        },
+        "proxy": {
+          "prediction": 0.0036729952471322254,
+          "probability": 0.05405405405405406
+        },
+        "mixed": {
+          "prediction": 0.002503252046039647,
+          "probability": 0.05405405405405406
+        }
+      }
+    },
+    {
+      "teacher": "glm5",
+      "family": "glm5",
+      "j": 1,
+      "own": 0,
+      "other": 0.101625,
+      "target": 0.0011,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0,
+          "probability": 0.16216216216216217
+        },
+        "historical": {
+          "prediction": 0.0014285714285714284,
+          "probability": 0.08108108108108109
+        },
+        "drift": {
+          "prediction": 0.0009523809523809523,
+          "probability": 0.05405405405405406
+        },
+        "common": {
+          "prediction": 0.0017866747279875802,
+          "probability": 0.05405405405405406
+        },
+        "proxy": {
+          "prediction": 0,
+          "probability": 0.05405405405405406
+        },
+        "mixed": {
+          "prediction": 0,
+          "probability": 0.05405405405405406
+        }
+      }
+    },
+    {
+      "teacher": "glm5",
+      "family": "glm5",
+      "j": 2,
+      "own": 0.10833333333333332,
+      "other": 0.07454166666666666,
+      "target": 0.13,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0.10833333333333332,
+          "probability": 0.16216216216216217
+        },
+        "historical": {
+          "prediction": 0.1005952380952381,
+          "probability": 0.1891891891891892
+        },
+        "drift": {
+          "prediction": 0.135,
+          "probability": 0.10810810810810811
+        },
+        "common": {
+          "prediction": 0.13704429687170225,
+          "probability": 0.10810810810810811
+        },
+        "proxy": {
+          "prediction": 0.13530824533858765,
+          "probability": 0.08108108108108109
+        },
+        "mixed": {
+          "prediction": 0.14029682584352177,
+          "probability": 0.10810810810810811
+        }
+      }
+    },
+    {
+      "teacher": "glm5",
+      "family": "glm5",
+      "j": 3,
+      "own": 0.0011,
+      "other": 0.10135,
+      "target": 0.0033,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0.0011,
+          "probability": 0.16216216216216217
+        },
+        "historical": {
+          "prediction": 0.0009476190476190476,
+          "probability": 0.08108108108108109
+        },
+        "drift": {
+          "prediction": 0.0020476190476190477,
+          "probability": 0.05405405405405406
+        },
+        "common": {
+          "prediction": 0.0030204863079767693,
+          "probability": 0.05405405405405406
+        },
+        "proxy": {
+          "prediction": 0.00025309169088586565,
+          "probability": 0.05405405405405406
+        },
+        "mixed": {
+          "prediction": 0,
+          "probability": 0.05405405405405406
+        }
+      }
+    },
+    {
+      "teacher": "glm5",
+      "family": "glm5",
+      "j": 4,
+      "own": 0.29596666666666666,
+      "other": 0.027633333333333333,
+      "target": 0.3293333333333333,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0.29596666666666666,
+          "probability": 0.16216216216216217
+        },
+        "historical": {
+          "prediction": 0.26103809523809524,
+          "probability": 0.24324324324324326
+        },
+        "drift": {
+          "prediction": 0.3517047619047619,
+          "probability": 0.8108108108108109
+        },
+        "common": {
+          "prediction": 0.3657380622031174,
+          "probability": 0.8918918918918919
+        },
+        "proxy": {
+          "prediction": 0.3651719013107207,
+          "probability": 0.7837837837837838
+        },
+        "mixed": {
+          "prediction": 0.3670396368171616,
+          "probability": 0.8648648648648649
+        }
+      }
+    },
+    {
+      "teacher": "gpt-oss-120b-high",
+      "family": "gpt",
+      "j": 0,
+      "own": 0.003333333333333333,
+      "other": 0.11642499999999999,
+      "target": 0.0077666666666666665,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0.003333333333333333,
+          "probability": 0.10810810810810811
+        },
+        "historical": {
+          "prediction": 0.0050761904761904755,
+          "probability": 0.05405405405405406
+        },
+        "drift": {
+          "prediction": 0.004604761904761905,
+          "probability": 0.05405405405405406
+        },
+        "common": {
+          "prediction": 0.00891886859307188,
+          "probability": 0.05405405405405406
+        },
+        "proxy": {
+          "prediction": 0.0031984186774879726,
+          "probability": 0.05405405405405406
+        },
+        "mixed": {
+          "prediction": 0.002623311984830389,
+          "probability": 0.05405405405405406
+        }
+      }
+    },
+    {
+      "teacher": "gpt-oss-120b-high",
+      "family": "gpt",
+      "j": 1,
+      "own": 0.0011,
+      "other": 0.11698333333333333,
+      "target": 0,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0.0011,
+          "probability": 0.10810810810810811
+        },
+        "historical": {
+          "prediction": 0.0012714285714285714,
+          "probability": 0.05405405405405406
+        },
+        "drift": {
+          "prediction": 0.0020523809523809522,
+          "probability": 0.05405405405405406
+        },
+        "common": {
+          "prediction": 0.0029304315054732117,
+          "probability": 0.05405405405405406
+        },
+        "proxy": {
+          "prediction": 0,
+          "probability": 0.05405405405405406
+        },
+        "mixed": {
+          "prediction": 0,
+          "probability": 0.05405405405405406
+        }
+      }
+    },
+    {
+      "teacher": "gpt-oss-120b-high",
+      "family": "gpt",
+      "j": 2,
+      "own": 0.14416666666666667,
+      "other": 0.08121666666666666,
+      "target": 0.13999999999999999,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0.14416666666666667,
+          "probability": 0.10810810810810811
+        },
+        "historical": {
+          "prediction": 0.09547619047619048,
+          "probability": 0.43243243243243246
+        },
+        "drift": {
+          "prediction": 0.1651190476190476,
+          "probability": 0.05405405405405406
+        },
+        "common": {
+          "prediction": 0.17069310353283593,
+          "probability": 0.08108108108108109
+        },
+        "proxy": {
+          "prediction": 0.16762089210748018,
+          "probability": 0.08108108108108109
+        },
+        "mixed": {
+          "prediction": 0.17249542629837777,
+          "probability": 0.08108108108108109
+        }
+      }
+    },
+    {
+      "teacher": "gpt-oss-120b-high",
+      "family": "gpt",
+      "j": 3,
+      "own": 0.0011,
+      "other": 0.11698333333333333,
+      "target": 0.0011,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0.0011,
+          "probability": 0.10810810810810811
+        },
+        "historical": {
+          "prediction": 0.0009476190476190476,
+          "probability": 0.05405405405405406
+        },
+        "drift": {
+          "prediction": 0.0020476190476190477,
+          "probability": 0.05405405405405406
+        },
+        "common": {
+          "prediction": 0.0029458429175928834,
+          "probability": 0.05405405405405406
+        },
+        "proxy": {
+          "prediction": 0,
+          "probability": 0.05405405405405406
+        },
+        "mixed": {
+          "prediction": 0,
+          "probability": 0.05405405405405406
+        }
+      }
+    },
+    {
+      "teacher": "gpt-oss-120b-high",
+      "family": "gpt",
+      "j": 4,
+      "own": 0.3193333333333333,
+      "other": 0.037425,
+      "target": 0.27890000000000004,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0.3193333333333333,
+          "probability": 0.10810810810810811
+        },
+        "historical": {
+          "prediction": 0.2577,
+          "probability": 0.8108108108108109
+        },
+        "drift": {
+          "prediction": 0.36970476190476187,
+          "probability": 0.5405405405405406
+        },
+        "common": {
+          "prediction": 0.3819499604026496,
+          "probability": 0.918918918918919
+        },
+        "proxy": {
+          "prediction": 0.380228847934872,
+          "probability": 0.6216216216216216
+        },
+        "mixed": {
+          "prediction": 0.38338383448964086,
+          "probability": 0.8918918918918919
+        }
+      }
+    },
+    {
+      "teacher": "kimi-k2pt5",
+      "family": "kimi",
+      "j": 0,
+      "own": 0.01,
+      "other": 0.10549166666666666,
+      "target": 0.0022,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0.01,
+          "probability": 0.13513513513513514
+        },
+        "historical": {
+          "prediction": 0.004123809523809524,
+          "probability": 0.05405405405405406
+        },
+        "drift": {
+          "prediction": 0.010638095238095238,
+          "probability": 0.05405405405405406
+        },
+        "common": {
+          "prediction": 0.01610198199108655,
+          "probability": 0.05405405405405406
+        },
+        "proxy": {
+          "prediction": 0.011826103619215989,
+          "probability": 0.05405405405405406
+        },
+        "mixed": {
+          "prediction": 0.01178410871659391,
+          "probability": 0.05405405405405406
+        }
+      }
+    },
+    {
+      "teacher": "kimi-k2pt5",
+      "family": "kimi",
+      "j": 1,
+      "own": 0.0022,
+      "other": 0.10744166666666667,
+      "target": 0.0011,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0.0022,
+          "probability": 0.13513513513513514
+        },
+        "historical": {
+          "prediction": 0.0011142857142857141,
+          "probability": 0.08108108108108109
+        },
+        "drift": {
+          "prediction": 0.003157142857142857,
+          "probability": 0.05405405405405406
+        },
+        "common": {
+          "prediction": 0.004130188461584216,
+          "probability": 0.05405405405405406
+        },
+        "proxy": {
+          "prediction": 0.00011048391714605244,
+          "probability": 0.05405405405405406
+        },
+        "mixed": {
+          "prediction": 0,
+          "probability": 0.05405405405405406
+        }
+      }
+    },
+    {
+      "teacher": "kimi-k2pt5",
+      "family": "kimi",
+      "j": 2,
+      "own": 0.11666666666666667,
+      "other": 0.078825,
+      "target": 0.06499999999999999,
+      "event": 1,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0.11666666666666667,
+          "probability": 0.13513513513513514
+        },
+        "historical": {
+          "prediction": 0.09940476190476191,
+          "probability": 0.1891891891891892
+        },
+        "drift": {
+          "prediction": 0.14214285714285715,
+          "probability": 0.10810810810810811
+        },
+        "common": {
+          "prediction": 0.14486843520766274,
+          "probability": 0.13513513513513514
+        },
+        "proxy": {
+          "prediction": 0.14232054549119819,
+          "probability": 0.10810810810810811
+        },
+        "mixed": {
+          "prediction": 0.14803002231855245,
+          "probability": 0.10810810810810811
+        }
+      }
+    },
+    {
+      "teacher": "kimi-k2pt5",
+      "family": "kimi",
+      "j": 3,
+      "own": 0.0022333333333333333,
+      "other": 0.10743333333333333,
+      "target": 0,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0.0022333333333333333,
+          "probability": 0.13513513513513514
+        },
+        "historical": {
+          "prediction": 0.0007857142857142857,
+          "probability": 0.08108108108108109
+        },
+        "drift": {
+          "prediction": 0.003019047619047619,
+          "probability": 0.05405405405405406
+        },
+        "common": {
+          "prediction": 0.004038067283272063,
+          "probability": 0.05405405405405406
+        },
+        "proxy": {
+          "prediction": 0.000022140235160423606,
+          "probability": 0.05405405405405406
+        },
+        "mixed": {
+          "prediction": 0,
+          "probability": 0.05405405405405406
+        }
+      }
+    },
+    {
+      "teacher": "kimi-k2pt5",
+      "family": "kimi",
+      "j": 4,
+      "own": 0.30086666666666667,
+      "other": 0.032775,
+      "target": 0.1971,
+      "event": 1,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0.30086666666666667,
+          "probability": 0.13513513513513514
+        },
+        "historical": {
+          "prediction": 0.26033809523809526,
+          "probability": 0.24324324324324326
+        },
+        "drift": {
+          "prediction": 0.3546,
+          "probability": 0.7567567567567568
+        },
+        "common": {
+          "prediction": 0.3669225826711967,
+          "probability": 0.8648648648648649
+        },
+        "proxy": {
+          "prediction": 0.3658072704684303,
+          "probability": 0.6216216216216216
+        },
+        "mixed": {
+          "prediction": 0.3694823169430133,
+          "probability": 0.8648648648648649
+        }
+      }
+    },
+    {
+      "teacher": "qwen3-235b-thinking",
+      "family": "qwen",
+      "j": 0,
+      "own": 0.0033,
+      "other": 0.09077500000000001,
+      "target": 0.0011,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0.0033,
+          "probability": 0.23529411764705882
+        },
+        "historical": {
+          "prediction": 0.004811111111111111,
+          "probability": 0.058823529411764705
+        },
+        "drift": {
+          "prediction": 0.004411111111111111,
+          "probability": 0.058823529411764705
+        },
+        "common": {
+          "prediction": 0.011321234892625986,
+          "probability": 0.058823529411764705
+        },
+        "proxy": {
+          "prediction": 0.006572464143042928,
+          "probability": 0.058823529411764705
+        },
+        "mixed": {
+          "prediction": 0.005991793752002747,
+          "probability": 0.058823529411764705
+        }
+      }
+    },
+    {
+      "teacher": "qwen3-235b-thinking",
+      "family": "qwen",
+      "j": 1,
+      "own": 0,
+      "other": 0.09160000000000001,
+      "target": 0,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0,
+          "probability": 0.23529411764705882
+        },
+        "historical": {
+          "prediction": 0.0011,
+          "probability": 0.058823529411764705
+        },
+        "drift": {
+          "prediction": 0,
+          "probability": 0.058823529411764705
+        },
+        "common": {
+          "prediction": 0.0026605263009947494,
+          "probability": 0.058823529411764705
+        },
+        "proxy": {
+          "prediction": 0,
+          "probability": 0.058823529411764705
+        },
+        "mixed": {
+          "prediction": 0,
+          "probability": 0.058823529411764705
+        }
+      }
+    },
+    {
+      "teacher": "qwen3-235b-thinking",
+      "family": "qwen",
+      "j": 2,
+      "own": 0.08666666666666668,
+      "other": 0.06993333333333335,
+      "target": 0.10666666666666666,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0.08666666666666668,
+          "probability": 0.23529411764705882
+        },
+        "historical": {
+          "prediction": 0.12305555555555554,
+          "probability": 0.17647058823529413
+        },
+        "drift": {
+          "prediction": 0.11694444444444446,
+          "probability": 0.17647058823529413
+        },
+        "common": {
+          "prediction": 0.11122037215446551,
+          "probability": 0.17647058823529413
+        },
+        "proxy": {
+          "prediction": 0.11029017398108294,
+          "probability": 0.17647058823529413
+        },
+        "mixed": {
+          "prediction": 0.11217999317562402,
+          "probability": 0.17647058823529413
+        }
+      }
+    },
+    {
+      "teacher": "qwen3-235b-thinking",
+      "family": "qwen",
+      "j": 3,
+      "own": 0,
+      "other": 0.09160000000000001,
+      "target": 0.0011,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0,
+          "probability": 0.23529411764705882
+        },
+        "historical": {
+          "prediction": 0.0014777777777777777,
+          "probability": 0.058823529411764705
+        },
+        "drift": {
+          "prediction": 0.0014777777777777777,
+          "probability": 0.058823529411764705
+        },
+        "common": {
+          "prediction": 0.0036787052562463718,
+          "probability": 0.058823529411764705
+        },
+        "proxy": {
+          "prediction": 0.0003674139868005445,
+          "probability": 0.058823529411764705
+        },
+        "mixed": {
+          "prediction": 0.0004090194242372131,
+          "probability": 0.058823529411764705
+        }
+      }
+    },
+    {
+      "teacher": "qwen3-235b-thinking",
+      "family": "qwen",
+      "j": 4,
+      "own": 0.27643333333333336,
+      "other": 0.02249166666666667,
+      "target": 0.2711,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0.27643333333333336,
+          "probability": 0.23529411764705882
+        },
+        "historical": {
+          "prediction": 0.3053888888888889,
+          "probability": 0.11764705882352941
+        },
+        "drift": {
+          "prediction": 0.33293333333333336,
+          "probability": 0.7647058823529411
+        },
+        "common": {
+          "prediction": 0.3309772065036828,
+          "probability": 0.5294117647058824
+        },
+        "proxy": {
+          "prediction": 0.3321683340845922,
+          "probability": 0.7058823529411765
+        },
+        "mixed": {
+          "prediction": 0.33303624901556156,
+          "probability": 0.7058823529411765
+        }
+      }
+    },
+    {
+      "teacher": "qwen3-30b-a3b-thinking",
+      "family": "qwen",
+      "j": 0,
+      "own": 0.011133333333333334,
+      "other": 0.11135,
+      "target": 0.0122,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0.011133333333333334,
+          "probability": 0.23529411764705882
+        },
+        "historical": {
+          "prediction": 0.004811111111111111,
+          "probability": 0.058823529411764705
+        },
+        "drift": {
+          "prediction": 0.012244444444444445,
+          "probability": 0.058823529411764705
+        },
+        "common": {
+          "prediction": 0.019685209478839283,
+          "probability": 0.058823529411764705
+        },
+        "proxy": {
+          "prediction": 0.0040615818741188,
+          "probability": 0.058823529411764705
+        },
+        "mixed": {
+          "prediction": 0.006471485711659373,
+          "probability": 0.058823529411764705
+        }
+      }
+    },
+    {
+      "teacher": "qwen3-30b-a3b-thinking",
+      "family": "qwen",
+      "j": 1,
+      "own": 0,
+      "other": 0.11413333333333334,
+      "target": 0,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0,
+          "probability": 0.23529411764705882
+        },
+        "historical": {
+          "prediction": 0.0011,
+          "probability": 0.058823529411764705
+        },
+        "drift": {
+          "prediction": 0,
+          "probability": 0.058823529411764705
+        },
+        "common": {
+          "prediction": 0.0026605263009947494,
+          "probability": 0.058823529411764705
+        },
+        "proxy": {
+          "prediction": 0,
+          "probability": 0.058823529411764705
+        },
+        "mixed": {
+          "prediction": 0,
+          "probability": 0.058823529411764705
+        }
+      }
+    },
+    {
+      "teacher": "qwen3-30b-a3b-thinking",
+      "family": "qwen",
+      "j": 2,
+      "own": 0.115,
+      "other": 0.08538333333333332,
+      "target": 0.17083333333333334,
+      "event": 1,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0.115,
+          "probability": 0.23529411764705882
+        },
+        "historical": {
+          "prediction": 0.12305555555555554,
+          "probability": 0.058823529411764705
+        },
+        "drift": {
+          "prediction": 0.14527777777777778,
+          "probability": 0.17647058823529413
+        },
+        "common": {
+          "prediction": 0.1425929650588584,
+          "probability": 0.17647058823529413
+        },
+        "proxy": {
+          "prediction": 0.13359886881797076,
+          "probability": 0.17647058823529413
+        },
+        "mixed": {
+          "prediction": 0.14233334137619777,
+          "probability": 0.17647058823529413
+        }
+      }
+    },
+    {
+      "teacher": "qwen3-30b-a3b-thinking",
+      "family": "qwen",
+      "j": 3,
+      "own": 0.0022,
+      "other": 0.11358333333333334,
+      "target": 0.0011,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0.0022,
+          "probability": 0.23529411764705882
+        },
+        "historical": {
+          "prediction": 0.0014777777777777777,
+          "probability": 0.058823529411764705
+        },
+        "drift": {
+          "prediction": 0.003677777777777778,
+          "probability": 0.058823529411764705
+        },
+        "common": {
+          "prediction": 0.006022054783174803,
+          "probability": 0.058823529411764705
+        },
+        "proxy": {
+          "prediction": 0,
+          "probability": 0.058823529411764705
+        },
+        "mixed": {
+          "prediction": 0,
+          "probability": 0.058823529411764705
+        }
+      }
+    },
+    {
+      "teacher": "qwen3-30b-a3b-thinking",
+      "family": "qwen",
+      "j": 4,
+      "own": 0.3282,
+      "other": 0.03208333333333334,
+      "target": 0.376,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0.3282,
+          "probability": 0.23529411764705882
+        },
+        "historical": {
+          "prediction": 0.3053888888888889,
+          "probability": 0.058823529411764705
+        },
+        "drift": {
+          "prediction": 0.3847,
+          "probability": 0.7647058823529411
+        },
+        "common": {
+          "prediction": 0.3927005534165361,
+          "probability": 0.8235294117647058
+        },
+        "proxy": {
+          "prediction": 0.3870349015273959,
+          "probability": 0.8235294117647058
+        },
+        "mixed": {
+          "prediction": 0.3978635096829657,
+          "probability": 0.8823529411764706
+        }
+      }
+    },
+    {
+      "teacher": "qwen3-32b",
+      "family": "qwen",
+      "j": 0,
+      "own": 0.0089,
+      "other": 0.10434166666666667,
+      "target": 0.017766666666666667,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0.0089,
+          "probability": 0.23529411764705882
+        },
+        "historical": {
+          "prediction": 0.004811111111111111,
+          "probability": 0.058823529411764705
+        },
+        "drift": {
+          "prediction": 0.010011111111111111,
+          "probability": 0.058823529411764705
+        },
+        "common": {
+          "prediction": 0.017297946673586487,
+          "probability": 0.058823529411764705
+        },
+        "proxy": {
+          "prediction": 0.0055264547809160255,
+          "probability": 0.058823529411764705
+        },
+        "mixed": {
+          "prediction": 0.006886245860946362,
+          "probability": 0.058823529411764705
+        }
+      }
+    },
+    {
+      "teacher": "qwen3-32b",
+      "family": "qwen",
+      "j": 1,
+      "own": 0.006699999999999999,
+      "other": 0.10489166666666666,
+      "target": 0.0011,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0.006699999999999999,
+          "probability": 0.23529411764705882
+        },
+        "historical": {
+          "prediction": 0.0011,
+          "probability": 0.058823529411764705
+        },
+        "drift": {
+          "prediction": 0.006688888888888888,
+          "probability": 0.058823529411764705
+        },
+        "common": {
+          "prediction": 0.009803455690670568,
+          "probability": 0.058823529411764705
+        },
+        "proxy": {
+          "prediction": 0,
+          "probability": 0.058823529411764705
+        },
+        "mixed": {
+          "prediction": 0.001461447538588568,
+          "probability": 0.058823529411764705
+        }
+      }
+    },
+    {
+      "teacher": "qwen3-32b",
+      "family": "qwen",
+      "j": 2,
+      "own": 0.13,
+      "other": 0.07406666666666667,
+      "target": 0.1425,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0.13,
+          "probability": 0.23529411764705882
+        },
+        "historical": {
+          "prediction": 0.12305555555555554,
+          "probability": 0.058823529411764705
+        },
+        "drift": {
+          "prediction": 0.16027777777777777,
+          "probability": 0.17647058823529413
+        },
+        "common": {
+          "prediction": 0.1593392053573731,
+          "probability": 0.17647058823529413
+        },
+        "proxy": {
+          "prediction": 0.15467402254534046,
+          "probability": 0.17647058823529413
+        },
+        "mixed": {
+          "prediction": 0.1624590018792797,
+          "probability": 0.17647058823529413
+        }
+      }
+    },
+    {
+      "teacher": "qwen3-32b",
+      "family": "qwen",
+      "j": 3,
+      "own": 0.0011,
+      "other": 0.10629166666666667,
+      "target": 0.0011,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0.0011,
+          "probability": 0.23529411764705882
+        },
+        "historical": {
+          "prediction": 0.0014777777777777777,
+          "probability": 0.058823529411764705
+        },
+        "drift": {
+          "prediction": 0.002577777777777778,
+          "probability": 0.058823529411764705
+        },
+        "common": {
+          "prediction": 0.004850124578424469,
+          "probability": 0.058823529411764705
+        },
+        "proxy": {
+          "prediction": 0,
+          "probability": 0.058823529411764705
+        },
+        "mixed": {
+          "prediction": 0,
+          "probability": 0.058823529411764705
+        }
+      }
+    },
+    {
+      "teacher": "qwen3-32b",
+      "family": "qwen",
+      "j": 4,
+      "own": 0.2795666666666667,
+      "other": 0.036675,
+      "target": 0.31666666666666665,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0.2795666666666667,
+          "probability": 0.23529411764705882
+        },
+        "historical": {
+          "prediction": 0.3053888888888889,
+          "probability": 0.11764705882352941
+        },
+        "drift": {
+          "prediction": 0.3360666666666667,
+          "probability": 0.7647058823529411
+        },
+        "common": {
+          "prediction": 0.33468102822990653,
+          "probability": 0.7058823529411765
+        },
+        "proxy": {
+          "prediction": 0.3316615896735907,
+          "probability": 0.47058823529411764
+        },
+        "mixed": {
+          "prediction": 0.3414844453392134,
+          "probability": 0.8235294117647058
+        }
+      }
+    },
+    {
+      "teacher": "qwen3-4b",
+      "family": "qwen",
+      "j": 0,
+      "own": 0,
+      "other": 0.06483333333333333,
+      "target": 0.004433333333333333,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0,
+          "probability": 0.23529411764705882
+        },
+        "historical": {
+          "prediction": 0.004811111111111111,
+          "probability": 0.058823529411764705
+        },
+        "drift": {
+          "prediction": 0.0011111111111111111,
+          "probability": 0.058823529411764705
+        },
+        "common": {
+          "prediction": 0.0078054442783749844,
+          "probability": 0.058823529411764705
+        },
+        "proxy": {
+          "prediction": 0.014572885887123634,
+          "probability": 0.17647058823529413
+        },
+        "mixed": {
+          "prediction": 0.011472962849736595,
+          "probability": 0.058823529411764705
+        }
+      }
+    },
+    {
+      "teacher": "qwen3-4b",
+      "family": "qwen",
+      "j": 1,
+      "own": 0,
+      "other": 0.06483333333333333,
+      "target": 0.0011,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0,
+          "probability": 0.23529411764705882
+        },
+        "historical": {
+          "prediction": 0.0011,
+          "probability": 0.058823529411764705
+        },
+        "drift": {
+          "prediction": 0,
+          "probability": 0.058823529411764705
+        },
+        "common": {
+          "prediction": 0.0026605263009947494,
+          "probability": 0.058823529411764705
+        },
+        "proxy": {
+          "prediction": 0.011113370127469902,
+          "probability": 0.058823529411764705
+        },
+        "mixed": {
+          "prediction": 0.008780791536881253,
+          "probability": 0.058823529411764705
+        }
+      }
+    },
+    {
+      "teacher": "qwen3-4b",
+      "family": "qwen",
+      "j": 2,
+      "own": 0.07333333333333333,
+      "other": 0.0465,
+      "target": 0.125,
+      "event": 1,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0.07333333333333333,
+          "probability": 0.23529411764705882
+        },
+        "historical": {
+          "prediction": 0.12305555555555554,
+          "probability": 0.35294117647058826
+        },
+        "drift": {
+          "prediction": 0.10361111111111111,
+          "probability": 0.17647058823529413
+        },
+        "common": {
+          "prediction": 0.09657408152349996,
+          "probability": 0.17647058823529413
+        },
+        "proxy": {
+          "prediction": 0.10498069590200479,
+          "probability": 0.17647058823529413
+        },
+        "mixed": {
+          "prediction": 0.10172413951169053,
+          "probability": 0.17647058823529413
+        }
+      }
+    },
+    {
+      "teacher": "qwen3-4b",
+      "family": "qwen",
+      "j": 3,
+      "own": 0,
+      "other": 0.06483333333333333,
+      "target": 0.0011,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0,
+          "probability": 0.23529411764705882
+        },
+        "historical": {
+          "prediction": 0.0014777777777777777,
+          "probability": 0.058823529411764705
+        },
+        "drift": {
+          "prediction": 0.0014777777777777777,
+          "probability": 0.058823529411764705
+        },
+        "common": {
+          "prediction": 0.0036787052562463718,
+          "probability": 0.058823529411764705
+        },
+        "proxy": {
+          "prediction": 0.012197495011185838,
+          "probability": 0.058823529411764705
+        },
+        "mixed": {
+          "prediction": 0.009901705737292708,
+          "probability": 0.058823529411764705
+        }
+      }
+    },
+    {
+      "teacher": "qwen3-4b",
+      "family": "qwen",
+      "j": 4,
+      "own": 0.186,
+      "other": 0.018333333333333333,
+      "target": 0.25666666666666665,
+      "event": 1,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0.186,
+          "probability": 0.23529411764705882
+        },
+        "historical": {
+          "prediction": 0.3053888888888889,
+          "probability": 0.9411764705882353
+        },
+        "drift": {
+          "prediction": 0.2425,
+          "probability": 0.7647058823529411
+        },
+        "common": {
+          "prediction": 0.22586491130519454,
+          "probability": 0.17647058823529413
+        },
+        "proxy": {
+          "prediction": 0.23431720206462914,
+          "probability": 0.17647058823529413
+        },
+        "mixed": {
+          "prediction": 0.2301054246981336,
+          "probability": 0.17647058823529413
+        }
+      }
+    },
+    {
+      "teacher": "qwen3pt5-397b",
+      "family": "qwen",
+      "j": 0,
+      "own": 0.0011,
+      "other": 0.043800000000000006,
+      "target": 0,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0.0011,
+          "probability": 0.23529411764705882
+        },
+        "historical": {
+          "prediction": 0.004811111111111111,
+          "probability": 0.058823529411764705
+        },
+        "drift": {
+          "prediction": 0.002211111111111111,
+          "probability": 0.058823529411764705
+        },
+        "common": {
+          "prediction": 0.008976863600553081,
+          "probability": 0.058823529411764705
+        },
+        "proxy": {
+          "prediction": 0.02333494144503247,
+          "probability": 0.17647058823529413
+        },
+        "mixed": {
+          "prediction": 0.018773535510023913,
+          "probability": 0.17647058823529413
+        }
+      }
+    },
+    {
+      "teacher": "qwen3pt5-397b",
+      "family": "qwen",
+      "j": 1,
+      "own": 0,
+      "other": 0.044075,
+      "target": 0.0011,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0,
+          "probability": 0.23529411764705882
+        },
+        "historical": {
+          "prediction": 0.0011,
+          "probability": 0.058823529411764705
+        },
+        "drift": {
+          "prediction": 0,
+          "probability": 0.058823529411764705
+        },
+        "common": {
+          "prediction": 0.0026605263009947494,
+          "probability": 0.058823529411764705
+        },
+        "proxy": {
+          "prediction": 0.018642503059246578,
+          "probability": 0.17647058823529413
+        },
+        "mixed": {
+          "prediction": 0.014829611028696631,
+          "probability": 0.17647058823529413
+        }
+      }
+    },
+    {
+      "teacher": "qwen3pt5-397b",
+      "family": "qwen",
+      "j": 2,
+      "own": 0.03833333333333333,
+      "other": 0.03449166666666667,
+      "target": 0.04416666666666667,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0.03833333333333333,
+          "probability": 0.23529411764705882
+        },
+        "historical": {
+          "prediction": 0.12305555555555554,
+          "probability": 0.9411764705882353
+        },
+        "drift": {
+          "prediction": 0.06861111111111111,
+          "probability": 0.17647058823529413
+        },
+        "common": {
+          "prediction": 0.058484693831279064,
+          "probability": 0.17647058823529413
+        },
+        "proxy": {
+          "prediction": 0.07195680726660723,
+          "probability": 0.17647058823529413
+        },
+        "mixed": {
+          "prediction": 0.0656141094163337,
+          "probability": 0.17647058823529413
+        }
+      }
+    },
+    {
+      "teacher": "qwen3pt5-397b",
+      "family": "qwen",
+      "j": 3,
+      "own": 0,
+      "other": 0.044075,
+      "target": 0,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0,
+          "probability": 0.23529411764705882
+        },
+        "historical": {
+          "prediction": 0.0014777777777777777,
+          "probability": 0.058823529411764705
+        },
+        "drift": {
+          "prediction": 0.0014777777777777777,
+          "probability": 0.058823529411764705
+        },
+        "common": {
+          "prediction": 0.0036787052562463718,
+          "probability": 0.058823529411764705
+        },
+        "proxy": {
+          "prediction": 0.019726627942962514,
+          "probability": 0.17647058823529413
+        },
+        "mixed": {
+          "prediction": 0.015950525229108087,
+          "probability": 0.17647058823529413
+        }
+      }
+    },
+    {
+      "teacher": "qwen3pt5-397b",
+      "family": "qwen",
+      "j": 4,
+      "own": 0.1368666666666667,
+      "other": 0.009858333333333332,
+      "target": 0.18643333333333334,
+      "event": 0,
+      "forecasts": {
+        "persistence": {
+          "prediction": 0.1368666666666667,
+          "probability": 0.23529411764705882
+        },
+        "historical": {
+          "prediction": 0.3053888888888889,
+          "probability": 0.9411764705882353
+        },
+        "drift": {
+          "prediction": 0.1933666666666667,
+          "probability": 0.7647058823529411
+        },
+        "common": {
+          "prediction": 0.1702040016370302,
+          "probability": 0.17647058823529413
+        },
+        "proxy": {
+          "prediction": 0.183334590646047,
+          "probability": 0.17647058823529413
+        },
+        "mixed": {
+          "prediction": 0.17593052356777103,
+          "probability": 0.17647058823529413
+        }
+      }
+    }
+  ],
+  "events": 5,
+  "mutations": 240,
+  "pooled": {
+    "persistence": {
+      "mse": 0.0008609325833333333,
+      "brier": 0.11782512429197174,
+      "logloss": 0.40344439951324407
+    },
+    "historical": {
+      "mse": 0.0011349409050768454,
+      "brier": 0.13540924727214818,
+      "logloss": 0.4387569244702142
+    },
+    "drift": {
+      "mse": 0.001176251283131771,
+      "brier": 0.14353340528408326,
+      "logloss": 0.41582843871454295
+    },
+    "common": {
+      "mse": 0.001408040353236484,
+      "brier": 0.15296285015961436,
+      "logloss": 0.45461581064288625
+    },
+    "proxy": {
+      "mse": 0.001400852484728034,
+      "brier": 0.14246349594708332,
+      "logloss": 0.42227287535212915
+    },
+    "mixed": {
+      "mse": 0.0014848742780678896,
+      "brier": 0.16627220131381729,
+      "logloss": 0.4920959723064282
+    }
+  },
+  "balanced": {
+    "persistence": {
+      "mse": 0.0010154539666666663,
+      "brier": 0.11675751501992969,
+      "logloss": 0.3971862128708118
+    },
+    "historical": {
+      "mse": 0.0009805042595364072,
+      "brier": 0.14292922118789508,
+      "logloss": 0.434441072938764
+    },
+    "drift": {
+      "mse": 0.002081064383547493,
+      "brier": 0.13121905970311468,
+      "logloss": 0.3909777014416622
+    },
+    "common": {
+      "mse": 0.0024989497531734306,
+      "brier": 0.15921289755106272,
+      "logloss": 0.4851538276633215
+    },
+    "proxy": {
+      "mse": 0.0024367582558482816,
+      "brier": 0.13613806455852653,
+      "logloss": 0.40381425568813917
+    },
+    "mixed": {
+      "mse": 0.002603822375097131,
+      "brier": 0.16257900470375922,
+      "logloss": 0.48863860943066706
+    }
+  },
+  "byFamily": {
+    "glm5": {
+      "persistence": {
+        "mse": 0.00031998799999999995,
+        "brier": 0.026296566837107384,
+        "logloss": 0.17693070815907821
+      },
+      "historical": {
+        "mse": 0.0011070892970521536,
+        "brier": 0.023959094229364503,
+        "logloss": 0.154391812136992
+      },
+      "drift": {
+        "mse": 0.00010613983673469411,
+        "brier": 0.13557341124908692,
+        "logloss": 0.3892255336462176
+      },
+      "common": {
+        "mse": 0.00027624551178569514,
+        "brier": 0.16318480642804967,
+        "logloss": 0.5011486912333021
+      },
+      "proxy": {
+        "mse": 0.00026473043749878614,
+        "brier": 0.12593133674214757,
+        "logloss": 0.35654866249137673
+      },
+      "mixed": {
+        "mse": 0.0003087230317283883,
+        "brier": 0.15368882395909425,
+        "logloss": 0.4565199809704602
+      }
+    },
+    "gpt": {
+      "persistence": {
+        "mse": 0.0003346159999999989,
+        "brier": 0.011687363038714392,
+        "logloss": 0.1144103511777442
+      },
+      "historical": {
+        "mse": 0.00048813760544217706,
+        "brier": 0.17063550036523012,
+        "logloss": 0.47962255839482903
+      },
+      "drift": {
+        "mse": 0.0017783158458049863,
+        "brier": 0.06077428780131483,
+        "logloss": 0.19999679464145032
+      },
+      "common": {
+        "mse": 0.002314936615525788,
+        "brier": 0.1719503287070855,
+        "logloss": 0.5527145130937221
+      },
+      "proxy": {
+        "mse": 0.0022105055988624204,
+        "brier": 0.08035062089116143,
+        "logloss": 0.2446255049042922
+      },
+      "mixed": {
+        "mse": 0.0024000976994710257,
+        "brier": 0.16216216216216217,
+        "logloss": 0.49517809860336587
+      }
+    },
+    "kimi": {
+      "persistence": {
+        "mse": 0.002700800666666667,
+        "brier": 0.31015339663988317,
+        "logloss": 0.8877012059907482
+      },
+      "historical": {
+        "mse": 0.0010374125850340144,
+        "brier": 0.24923301680058435,
+        "logloss": 0.6606771452215706
+      },
+      "drift": {
+        "mse": 0.006168363668934243,
+        "brier": 0.1726807888970051,
+        "logloss": 0.5340093014915573
+      },
+      "common": {
+        "mse": 0.007087485932082702,
+        "brier": 0.15500365230094965,
+        "logloss": 0.4626743127038108
+      },
+      "proxy": {
+        "mse": 0.006906850273424134,
+        "brier": 0.18948137326515707,
+        "logloss": 0.5733513603407682
+      },
+      "mixed": {
+        "mse": 0.007340542588150462,
+        "brier": 0.16449963476990506,
+        "logloss": 0.5073030229666528
+      }
+    },
+    "qwen": {
+      "persistence": {
+        "mse": 0.0007064111999999997,
+        "brier": 0.11889273356401381,
+        "logloss": 0.40970258615567673
+      },
+      "historical": {
+        "mse": 0.0012893775506172835,
+        "brier": 0.12788927335640138,
+        "logloss": 0.4430727760016642
+      },
+      "drift": {
+        "mse": 0.0002714381827160495,
+        "brier": 0.15584775086505184,
+        "logloss": 0.44067917598742357
+      },
+      "common": {
+        "mse": 0.0003171309532995375,
+        "brier": 0.14671280276816603,
+        "logloss": 0.424077793622451
+      },
+      "proxy": {
+        "mse": 0.00036494671360778565,
+        "brier": 0.14878892733564006,
+        "logloss": 0.44073149501611936
+      },
+      "mixed": {
+        "mse": 0.0003659261810386489,
+        "brier": 0.1699653979238754,
+        "logloss": 0.49555333518218936
+      }
+    }
+  },
+  "bootstrap": {
+    "persistence": {
+      "mse": [
+        -0.0034769901990449434,
+        0.00017587499361648124
+      ],
+      "brier": [
+        -0.1389335281227173,
+        0.07739225712198686
+      ],
+      "logloss": [
+        -0.33017851011850186,
+        0.21540131906522608
+      ]
+    },
+    "historical": {
+      "mse": [
+        -0.0045277559360063935,
+        0.0008609088174512001
+      ],
+      "brier": [
+        -0.09517896274653032,
+        0.05303100538114096
+      ],
+      "logloss": [
+        -0.2304850116772354,
+        0.10191045189605712
+      ]
+    },
+    "drift": {
+      "mse": [
+        -0.0009297799881605878,
+        -0.00014853559665814679
+      ],
+      "brier": [
+        -0.0795703175353414,
+        0.0016070124178232045
+      ],
+      "logloss": [
+        -0.2351045177701281,
+        0.003206097062617791
+      ]
+    },
+    "common": {
+      "mse": [
+        -0.00020199129898559767,
+        -0.00004063637384090228
+      ],
+      "brier": [
+        -0.016374288812332397,
+        0.009642074506939366
+      ],
+      "logloss": [
+        -0.05805212591129014,
+        0.051082562376599056
+      ]
+    },
+    "proxy": {
+      "mse": [
+        -0.00033626738460214637,
+        -0.00002248603083023271
+      ],
+      "brier": [
+        -0.06665277360030938,
+        0.011796932067202337
+      ],
+      "logloss": [
+        -0.20161990531582277,
+        0.024543423410815696
+      ]
+    }
+  },
+  "sensitivity": {
+    "common": [
+      {
+        "e": 0,
+        "bounds": [
+          -0.00010487262192370033,
+          -0.00010487262192370033
+        ]
+      },
+      {
+        "e": 0.005,
+        "bounds": [
+          -0.00013912668306317245,
+          -0.00007806818976996752
+        ]
+      },
+      {
+        "e": 0.01,
+        "bounds": [
+          -0.00017251628584620182,
+          -0.000058122133048960965
+        ]
+      },
+      {
+        "e": 0.02,
+        "bounds": [
+          -0.00023929549141226076,
+          -0.000024239957807486145
+        ]
+      },
+      {
+        "e": 0.05,
+        "bounds": [
+          -0.0004388013429588473,
+          0.00007081050380098031
+        ]
+      }
+    ],
+    "persistence": [
+      {
+        "e": 0,
+        "bounds": [
+          -0.0015883684084304647,
+          -0.0015883684084304647
+        ]
+      },
+      {
+        "e": 0.005,
+        "bounds": [
+          -0.0017858793056182865,
+          -0.0013877368760831304
+        ]
+      },
+      {
+        "e": 0.01,
+        "bounds": [
+          -0.0019805528368361637,
+          -0.0011881777633244465
+        ]
+      },
+      {
+        "e": 0.02,
+        "bounds": [
+          -0.0023698998992719164,
+          -0.0007902696122004414
+        ]
+      },
+      {
+        "e": 0.05,
+        "bounds": [
+          -0.0035347583293694907,
+          0.0004019010678567122
+        ]
+      }
+    ]
+  },
+  "alias": [
+    {
+      "t": 1,
+      "normDifference": 2.005311992240905e-16
+    },
+    {
+      "t": 1.4142135623730951,
+      "normDifference": 1.4528677641457244
+    },
+    {
+      "t": 2,
+      "normDifference": 3.2836211951274087e-16
+    },
+    {
+      "t": 2.8284271247461903,
+      "normDifference": 0.5830655528017865
+    }
+  ]
+}

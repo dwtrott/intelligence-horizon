@@ -1,0 +1,13 @@
+{
+  "ref": "d5faf5b5910b45593bf68a32e200dacf22bdb8bd",
+  "sourceBlob": "cfb2f53d1374c47491ee4930bc967a25d468de79",
+  "inputBlob": "d2016b8842d9a41f4bc935da54e36188d26611a5",
+  "resultsBlob": "657f7ffed0c3225a2ee3231a4ad3d61cdc28b47e",
+  "svgBlob": "48c9995b5605afc63c000a32c5989e6c8fb20874",
+  "refetchedCoreExecuted": true,
+  "resultsExact": true,
+  "svgExact": true,
+  "mutations": 240,
+  "standaloneNodeCLI": false,
+  "visualSVGRendered": false
+}

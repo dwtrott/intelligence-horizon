@@ -1,0 +1,224 @@
+{
+  "ref": "9ab85b0bae0fbad90cb3d2884d6b6df98d1bc228",
+  "blobs": [
+    "88eb17698bc55f3d70dda69a234e5f69be79ebdb",
+    "de9ebe1b4ae64d784d68d043df0b3eee5895d8b1",
+    "17fd3fdc8f56e434d229e27cc987bbe86d5ad0ad",
+    "15d11bf57a3a9399a61f46579b3b68d9c28709da"
+  ],
+  "exactRun": true,
+  "repeat": true,
+  "exactPlot": true,
+  "scope": "V8 execution of refetched pure functions, no Node wrapper or visual render check",
+  "external": {
+    "url": "https://github.com/yinli-systems/l20-pretraining-lab/blob/main/pretraining/reports/metrics/efficiency-all-results-final-20260912.json",
+    "blob": "a782f6ddee35d80edc2d8d25053e694c0a0af991",
+    "checkpoints": 36,
+    "taskComparisons": 252,
+    "groups": {
+      "pythia_1b": [
+        {
+          "job": "pythia_1b",
+          "tokens": 300000000000,
+          "taskCount": 7
+        }
+      ],
+      "dd_dclm_baseline_qc_20p": [
+        {
+          "job": "dd_dclm_baseline_qc_20p_10000",
+          "tokens": 14417920000,
+          "taskCount": 7
+        },
+        {
+          "job": "dd_dclm_baseline_qc_20p_12500",
+          "tokens": 18022400000,
+          "taskCount": 7
+        },
+        {
+          "job": "dd_dclm_baseline_qc_20p_15000",
+          "tokens": 21626880000,
+          "taskCount": 7
+        },
+        {
+          "job": "dd_dclm_baseline_qc_20p_20000",
+          "tokens": 28835840000,
+          "taskCount": 7
+        },
+        {
+          "job": "dd_dclm_baseline_qc_20p_42500",
+          "tokens": 61276160000,
+          "taskCount": 7
+        }
+      ],
+      "tinyllama": [
+        {
+          "job": "tinyllama_early_10b",
+          "tokens": 10000000000,
+          "taskCount": 7
+        },
+        {
+          "job": "tinyllama_early_21b",
+          "tokens": 21000000000,
+          "taskCount": 7
+        },
+        {
+          "job": "tinyllama_early_31b",
+          "tokens": 31000000000,
+          "taskCount": 7
+        },
+        {
+          "job": "tinyllama_early_63b",
+          "tokens": 63000000000,
+          "taskCount": 7
+        },
+        {
+          "job": "tinyllama_early_105b",
+          "tokens": 105000000000,
+          "taskCount": 7
+        },
+        {
+          "job": "tinyllama_503b",
+          "tokens": 503000000000,
+          "taskCount": 7
+        },
+        {
+          "job": "tinyllama_1t",
+          "tokens": 1000000000000,
+          "taskCount": 7
+        },
+        {
+          "job": "tinyllama_1_5t",
+          "tokens": 1500000000000,
+          "taskCount": 7
+        },
+        {
+          "job": "tinyllama_2t",
+          "tokens": 2000000000000,
+          "taskCount": 7
+        },
+        {
+          "job": "tinyllama_2_5t",
+          "tokens": 2500000000000,
+          "taskCount": 7
+        }
+      ],
+      "weborganizer_dclm": [
+        {
+          "job": "weborganizer_dclm",
+          "tokens": 28795904000,
+          "taskCount": 7
+        }
+      ],
+      "dd_fineweb_edu": [
+        {
+          "job": "dd_fineweb_edu_12500",
+          "tokens": 18022400000,
+          "taskCount": 7
+        },
+        {
+          "job": "dd_fineweb_edu_15000",
+          "tokens": 21626880000,
+          "taskCount": 7
+        },
+        {
+          "job": "dd_fineweb_edu_10000",
+          "tokens": 14417920000,
+          "taskCount": 7
+        },
+        {
+          "job": "dd_fineweb_edu_20000",
+          "tokens": 28835840000,
+          "taskCount": 7
+        },
+        {
+          "job": "dd_fineweb_edu_42500",
+          "tokens": 61276160000,
+          "taskCount": 7
+        }
+      ],
+      "dd_dclm_baseline": [
+        {
+          "job": "dd_dclm_baseline_10000",
+          "tokens": 14417920000,
+          "taskCount": 7
+        },
+        {
+          "job": "dd_dclm_baseline_12500",
+          "tokens": 18022400000,
+          "taskCount": 7
+        },
+        {
+          "job": "dd_dclm_baseline_15000",
+          "tokens": 21626880000,
+          "taskCount": 7
+        },
+        {
+          "job": "dd_dclm_baseline_20000",
+          "tokens": 28835840000,
+          "taskCount": 7
+        },
+        {
+          "job": "dd_dclm_baseline_42500",
+          "tokens": 61276160000,
+          "taskCount": 7
+        }
+      ],
+      "dd_dclm_baseline_qc_7p_fw3": [
+        {
+          "job": "dd_dclm_baseline_qc_7p_fw3_10000",
+          "tokens": 14417920000,
+          "taskCount": 7
+        },
+        {
+          "job": "dd_dclm_baseline_qc_7p_fw3_12500",
+          "tokens": 18022400000,
+          "taskCount": 7
+        },
+        {
+          "job": "dd_dclm_baseline_qc_7p_fw3_15000",
+          "tokens": 21626880000,
+          "taskCount": 7
+        },
+        {
+          "job": "dd_dclm_baseline_qc_7p_fw3_20000",
+          "tokens": 28835840000,
+          "taskCount": 7
+        },
+        {
+          "job": "dd_dclm_baseline_qc_7p_fw3_42500",
+          "tokens": 61276160000,
+          "taskCount": 7
+        }
+      ],
+      "weborganizer_domain_mix": [
+        {
+          "job": "weborganizer_domain_mix",
+          "tokens": 28795904000,
+          "taskCount": 7
+        }
+      ],
+      "phi_1_5": [
+        {
+          "job": "phi_1_5",
+          "tokens": 150000000000,
+          "taskCount": 7
+        }
+      ],
+      "opt_1_3b": [
+        {
+          "job": "opt_1_3b",
+          "tokens": 180000000000,
+          "taskCount": 7
+        }
+      ],
+      "falcon_rw_1b": [
+        {
+          "job": "falcon_rw_1b",
+          "tokens": 350000000000,
+          "taskCount": 7
+        }
+      ]
+    },
+    "reason": "Repeated groups concentrated in DataDecide and TinyLlama; no independent seeds documented, other endpoints are not longitudinal. No scoring."
+  }
+}

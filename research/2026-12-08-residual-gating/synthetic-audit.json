@@ -1,0 +1,43 @@
+{
+  "ref": "fe3035f9054ccfac4cc24e519f6a56bdb0c03188",
+  "audit": [
+    {
+      "path": "summary.json",
+      "identical": true
+    },
+    {
+      "path": "forecast.svg",
+      "identical": true
+    },
+    {
+      "path": "trials-0.json",
+      "identical": true
+    },
+    {
+      "path": "trials-1.json",
+      "identical": true
+    },
+    {
+      "path": "trials-2.json",
+      "identical": true
+    },
+    {
+      "path": "trials-3.json",
+      "identical": true
+    },
+    {
+      "path": "trials-4.json",
+      "identical": true
+    },
+    {
+      "path": "trials-5.json",
+      "identical": true
+    },
+    {
+      "path": "trials-6.json",
+      "identical": true
+    }
+  ],
+  "execution": "Refetched function executed in JS runtime; standalone Node filesystem wrapper and SVG rendering not verified",
+  "all": true
+}

@@ -1,0 +1,61 @@
+{
+  "ref": "3808372c6f0fa4f8ed4a43f1147da578d0c956a8",
+  "checks": [
+    {
+      "name": "summary.json",
+      "exact": true,
+      "blob": "5b553c71ece1cea8db24601fd45c07724bd25d59"
+    },
+    {
+      "name": "predictions.json",
+      "exact": true,
+      "blob": "bf341d8df5cd728f2191c94dc2fad263d3d63400"
+    },
+    {
+      "name": "forecast.svg",
+      "exact": true,
+      "blob": "d04a8fa297b3033256f6555eba104df920da7a78"
+    }
+  ],
+  "flatLowerReverse": {
+    "amber": {
+      "n": 10,
+      "origin": [
+        1
+      ],
+      "destination": [
+        1
+      ]
+    },
+    "olmo2_1b_early": {
+      "n": 6,
+      "origin": [
+        0
+      ],
+      "destination": [
+        0
+      ]
+    },
+    "olmo2_7b_early": {
+      "n": 6,
+      "origin": [
+        0
+      ],
+      "destination": [
+        0
+      ]
+    },
+    "pythia_6.9b": {
+      "n": 11,
+      "origin": [
+        1
+      ],
+      "destination": [
+        1
+      ]
+    }
+  },
+  "execution": "refetched source and four data archives, executed JS Function, not Node CLI",
+  "sourceProvenance": "28 original CSV strings and blob hashes, unreviewed GitHub pivots; not HF v0.1",
+  "leakage": "mutated all held-family destination values and refit for fixed origin; forecasts unchanged; does not test normalization metadata or upstream leakage"
+}

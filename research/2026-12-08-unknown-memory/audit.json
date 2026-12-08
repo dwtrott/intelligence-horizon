@@ -1,0 +1,32 @@
+{
+  "parent": "defdfcf68f1860c9fd88f87e0975bca041101d76",
+  "protocol": "455e9c8425720e1ea49c97cd5a9258c590740755",
+  "source": "1b21d58cfca61b17993fbce82de7573d16ee9036",
+  "archive": "c7fead9bf1c009471b92dbaad2e4690f9ad6fec1",
+  "source_execution": "Refetched source and evaluated exported functions; two complete runs identical; separate refetch execution matched archive",
+  "verified_exact_files": [
+    "results.json",
+    "summary.svg",
+    "rho.svg",
+    "trials-0-0.json",
+    "trials-0-1.json",
+    "trials-0-2.json",
+    "trials-1-0.json",
+    "trials-1-1.json",
+    "trials-1-2.json",
+    "trials-2-0.json",
+    "trials-2-1.json",
+    "trials-2-2.json",
+    "trials-3-0.json",
+    "trials-3-1.json",
+    "trials-3-2.json"
+  ],
+  "trials": 6912,
+  "violations": 0,
+  "empty_intervals": 0,
+  "incorrect_issued_signs": 0,
+  "standalone_cli_tested": false,
+  "svg_visual_render_tested": false,
+  "outward_rounding": false,
+  "paid_compute": 0
+}

@@ -1,0 +1,13 @@
+{
+  "sourceBlob": "e71f26c1f45c3d89e6b90582ace7ffa22599f770",
+  "sourceCodeBlob": "f27e147a9414424156c22a7d417efde076b9cd71",
+  "refetchedSummaryReproducedExactly": true,
+  "mutatedRawRunRows": 20,
+  "changedHeldoutTargets": 198,
+  "unchangedTargetForecastVectors": 198,
+  "unchangedMethodForecasts": 1386,
+  "unchangedProbabilityForecasts": 1584,
+  "scope": "origin 22500 fold 0 only; doubled 14-run destination PPL before bounded transformation",
+  "standaloneNodeWrapperTested": false,
+  "initialCombinedExecutionTimedOut": true
+}

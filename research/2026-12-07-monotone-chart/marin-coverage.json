@@ -1,0 +1,78 @@
+{
+  "source": "https://github.com/tecunningham/open-labs/blob/main/data/posttraining/marin_sft_scaling.csv",
+  "blob": "0d6514740a20eff8130b4d120d6f72a5a9b5824e",
+  "rows": 1014,
+  "stateCounts": {
+    "finished": 1013,
+    "crashed": 1
+  },
+  "trajectories": 108,
+  "completeCounts": {
+    "0": 86,
+    "1": 18,
+    "2": 0,
+    "3": 2,
+    "4": 1,
+    "5": 1
+  },
+  "repeated": [
+    {
+      "key": "marin-32b-base|exp3956nopack|kimi-k2pt5|50000|1|32768",
+      "steps": [
+        391,
+        782,
+        1173,
+        1954
+      ],
+      "complete": [
+        391,
+        782,
+        1173,
+        1954
+      ]
+    },
+    {
+      "key": "marin-32b-base|exp3956nopack|qwen3-30b-a3b-thinking|50000|1|32768",
+      "steps": [
+        391,
+        782,
+        1173,
+        1564,
+        1954
+      ],
+      "complete": [
+        391,
+        782,
+        1173,
+        1564,
+        1954
+      ]
+    },
+    {
+      "key": "marin-32b-base|exp3956nopack|qwen3-32b|50000|1|32768",
+      "steps": [
+        391,
+        782,
+        1173
+      ],
+      "complete": [
+        391,
+        782,
+        1173
+      ]
+    },
+    {
+      "key": "marin-32b-base|exp3956nopack|qwen3-4b|50000|1|32768",
+      "steps": [
+        391,
+        782,
+        1173
+      ],
+      "complete": [
+        391,
+        782,
+        1173
+      ]
+    }
+  ]
+}

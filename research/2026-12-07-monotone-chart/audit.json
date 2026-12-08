@@ -1,0 +1,20 @@
+{
+  "ref": "e5a666fbfd39fc9c4c81758c51bcd65031e6ee5a",
+  "files": {
+    "research/2026-12-07-monotone-chart/run.cjs": "9b248cab3e8ea533a4625d2cc9cf13db85338b7c",
+    "research/2026-12-07-monotone-chart/results.json": "cacb75c16d030ef5053d5207841800c7540d4aaf",
+    "research/2026-12-07-monotone-chart/summary.svg": "02412f593e3de4825502a0d7301715714f47cb33",
+    "research/2026-12-07-monotone-chart/marin-coverage.cjs": "42421de7e2175b9fd9e0a105477912244f77441f",
+    "research/2026-12-07-monotone-chart/marin-coverage.json": "41555013046a8800d33d0f627e9904e55f3d11ab",
+    "research/2026-12-07-sparse-normal-form/results.json": "2a34b5d983a6b05e989c30a1485336284081c448",
+    "research/2026-12-07-compiled-center/results.json": "45c3665cf7e3c16c9b6475badd38e5fdd3d0535e",
+    "research/2026-12-07-latent-certificate/results.json": "07aaafe7233771cd5b568cb14776064804681313"
+  },
+  "exactJSON": true,
+  "exactSVG": true,
+  "exactCoverage": true,
+  "sourceCSVBlob": "0d6514740a20eff8130b4d120d6f72a5a9b5824e",
+  "minimumRadialSquaredDerivativeLowerBound": 0.9963641259135828,
+  "maximumBoundarySquaredRadiusRatio": 0.999438328071156,
+  "scope": "Refetched core functions executed in JS isolate; no standalone Node or visual SVG rendering. Floating-point, not interval certified."
+}
