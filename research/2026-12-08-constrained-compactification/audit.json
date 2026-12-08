@@ -1,0 +1,54 @@
+{
+  "source": "2bf7debb597b60867cb1b59e1f8218cf840a2364",
+  "archiveRef": "318882460d21d5bbb45cc56e804b6b2ef33cf8c2",
+  "checks": [
+    {
+      "name": "summary.json",
+      "exact": true,
+      "blob": "43959a52e5b94abe11e6a68ae6da92acce5f80fd"
+    },
+    {
+      "name": "forecast.svg",
+      "exact": true,
+      "blob": "a55a37fc2b15ae17da4db74d7a58e83de6385e23"
+    },
+    {
+      "name": "trials-0.json",
+      "exact": true,
+      "blob": "19b7bc160ac6996f20e282e221987d77d0e7a053"
+    },
+    {
+      "name": "trials-1.json",
+      "exact": true,
+      "blob": "4ed426784c15b1e0b254ce6bf41ee1ea29d0bcd8"
+    },
+    {
+      "name": "trials-2.json",
+      "exact": true,
+      "blob": "4a4f03f046c3ee714aa753c063c1db86cbaffda5"
+    },
+    {
+      "name": "trials-3.json",
+      "exact": true,
+      "blob": "a77e46aef8cb6320c602c4f0391adf006d6fd148"
+    },
+    {
+      "name": "trials-4.json",
+      "exact": true,
+      "blob": "680097c99d5a2b3636016559e10dd445b57e3848"
+    },
+    {
+      "name": "trials-5.json",
+      "exact": true,
+      "blob": "2bb7f3e37b33c1af33c45eb66048935fc0437e6c"
+    },
+    {
+      "name": "trials-6.json",
+      "exact": true,
+      "blob": "2209e97d4255d0c8beadb6c6039596a70caed9e2"
+    }
+  ],
+  "execution": "refetched JS executed via Function; no standalone Node CLI or rendered SVG check",
+  "leakage": "forecast ignores target argument; repeated forecast check is only a narrow smoke test, not independent end-to-end mutation",
+  "certificates": "floating point; tolerance 1e-10"
+}
