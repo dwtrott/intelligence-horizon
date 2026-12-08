@@ -1,0 +1,12 @@
+{
+  "sourceBlob": "e043c7b52c10e86560a656eecaf8e90c6e36d077",
+  "resultBlob": "a6a5bb51cb9b09711744be7a6aacb8d695bc47df",
+  "figureBlob": "0a68d73df05cc0fde42daafd6fe2d2010b4cee27",
+  "repeatedJSON": true,
+  "repeatedSVG": true,
+  "committedJSON": true,
+  "committedSVG": true,
+  "standaloneNodeTested": false,
+  "visualRenderingTested": false,
+  "intervalArithmetic": false
+}
